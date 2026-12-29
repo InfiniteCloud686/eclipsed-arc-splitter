@@ -74,10 +74,14 @@
         </select></div>
       <button id="run" disabled>Split into arcs</button>
       <button id="abort" class="ghost" hidden>Abort</button>
+      <button id="importIndex" class="ghost">Import scene index</button>
+      <input type="file" id="indexFile" accept=".json,application/json" hidden>
+      <button id="dlPermanent" class="ghost">Download permanent transcript</button>
+      <button id="clearPermanent" class="ghost">Clear permanent transcript</button>
     </div>
   </div>
 
-  <div class="card" id="statusCard" hidden><div id="status"></div></div>
+  <div class="card" id="statusCard" hidden><div id="status"></div><div id="indexStatus" class="meta"></div></div>
 
   <div class="card" id="tools" hidden>
     <div class="row">
@@ -113,7 +117,7 @@
 "use strict";
 const STOP=new Set(("the and for with that this from were was are had has have her she him his they them their then than into over under after before when where which while about would could should there here what been being your just like eyes hand hands voice look looks looked says said turn turns turned take takes took feel feels felt still back even upon every first one two three something anything nothing really actually almost already against through around between without within toward towards himself herself themselves another other others same such only also very much more most many well now once again ever never always").split(" "));
 const KNOWN=[[1,"Original Timeline"],[75411,"Widowers"],[98499,"Replay Timeline"],[150777,"Guoshi era"],[178081,"Cang Lan"],[224969,"Aetheris"]];
-let doc=null, arcs=[], tree=[];
+let doc=null, arcs=[], tree=[], sceneIndex=null;
 
 const $=id=>document.getElementById(id);
 $("drop").onclick=()=>$("file").click();
@@ -122,15 +126,158 @@ $("drop").ondragleave=()=>$("drop").classList.remove("over");
 $("drop").ondrop=e=>{e.preventDefault();$("drop").classList.remove("over");if(e.dataTransfer.files[0])load(e.dataTransfer.files[0])};
 $("file").onchange=e=>{if(e.target.files[0])load(e.target.files[0])};
 
+// ---- Permanent transcript (IndexedDB) + permanent scene index ----
+const IDB_NAME="eclipsed-arc-splitter",IDB_STORE="kv",IDB_KEY="permanentTranscript";
+function idbOpen(){return new Promise((res,rej)=>{
+  if(!window.indexedDB)return rej(new Error("IndexedDB unavailable"));
+  const r=indexedDB.open(IDB_NAME,1);
+  r.onupgradeneeded=()=>{r.result.createObjectStore(IDB_STORE)};
+  r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);
+});}
+async function idbGet(){const db=await idbOpen();return new Promise((res,rej)=>{
+  const rq=db.transaction(IDB_STORE,"readonly").objectStore(IDB_STORE).get(IDB_KEY);
+  rq.onsuccess=()=>res(rq.result||null);rq.onerror=()=>rej(rq.error);});}
+async function idbSet(v){const db=await idbOpen();return new Promise((res,rej)=>{
+  const tx=db.transaction(IDB_STORE,"readwrite");
+  tx.objectStore(IDB_STORE).put(v,IDB_KEY);
+  tx.oncomplete=()=>res();tx.onerror=()=>rej(tx.error);});}
+async function idbClear(){const db=await idbOpen();return new Promise((res,rej)=>{
+  const tx=db.transaction(IDB_STORE,"readwrite");
+  tx.objectStore(IDB_STORE).delete(IDB_KEY);
+  tx.oncomplete=()=>res();tx.onerror=()=>rej(tx.error);});}
+
+// Longest suffix of storedLines that is a prefix of newLines (line-based, capped).
+function lineOverlap(storedLines,newLines,cap){
+  const maxK=Math.min(cap||5000,storedLines.length,newLines.length);
+  // KMP over lines: pattern = first maxK lines of new text.
+  const pat=newLines.slice(0,maxK),fail=new Array(maxK).fill(0);
+  for(let i=1,j=0;i<maxK;i++){while(j>0&&pat[i]!==pat[j])j=fail[j-1];
+    if(pat[i]===pat[j])j++;fail[i]=j;}
+  let j=0;
+  for(let i=0;i<storedLines.length;i++){
+    while(j>0&&storedLines[i]!==pat[j])j=fail[j-1];
+    if(storedLines[i]===pat[j])j++;
+    if(j===maxK){ // full pattern matched; only counts if it ends at stored end
+      if(i===storedLines.length-1)return maxK;
+      j=fail[j-1];
+    }
+  }
+  return j;
+}
+function mergeTranscript(storedText,newText){
+  if(!storedText)return{text:newText,appendedChars:newText.length,
+    appendedLines:newText.split("\n").length,overlapLines:0,contained:false};
+  if(storedText.includes(newText))return{text:storedText,appendedChars:0,
+    appendedLines:0,overlapLines:newText.split("\n").length,contained:true};
+  if(newText.startsWith(storedText)){
+    const rest=newText.slice(storedText.length);
+    return{text:newText,appendedChars:rest.length,
+      appendedLines:rest?rest.split("\n").length- (rest.startsWith("\n")?1:0):0,
+      overlapLines:storedText.split("\n").length,contained:false};
+  }
+  const sLines=storedText.split("\n"),nLines=newText.split("\n");
+  if(sLines.length>1&&sLines[sLines.length-1]==="")sLines.pop();
+  const base=sLines.join("\n");
+  const k=lineOverlap(sLines,nLines,5000);
+  if(k>0){
+    const rest=nLines.slice(k);
+    if(!rest.length)return{text:storedText,appendedChars:0,appendedLines:0,
+      overlapLines:k,contained:true};
+    const addition="\n"+rest.join("\n");
+    return{text:base+addition,appendedChars:addition.length,
+      appendedLines:rest.length,overlapLines:k,contained:false};
+  }
+  const sep=storedText.endsWith("\n")?"":"\n";
+  const addition=sep+newText;
+  return{text:storedText+addition,appendedChars:addition.length,
+    appendedLines:nLines.length,overlapLines:0,contained:false};
+}
+function setDoc(name,text,note){
+  const lines=text.split("\n");
+  doc={name,text,lines};arcs=[];tree=[];window._sceneCache=null;
+  $("statusCard").hidden=false;
+  $("status").textContent=name+"\nPermanent transcript: "+
+    lines.length.toLocaleString()+" lines, "+text.length.toLocaleString()+
+    " chars."+(note?"\n"+note:"")+"\nReady.";
+  $("run").disabled=false;
+}
 async function load(f){
   $("statusCard").hidden=false;
   $("status").textContent="Reading "+f.name+" ("+(f.size/1048576).toFixed(1)+" MB) locally...";
   const text=await f.text();
-  const lines=text.split("\n");
-  doc={name:f.name,text,lines};
-  $("status").textContent=f.name+"\n"+lines.length.toLocaleString()+" lines, "+"Ready.";
-  $("run").disabled=false;
+  let stored=null;
+  try{stored=await idbGet();}catch(e){}
+  const merged=mergeTranscript(stored?stored.text:"",text);
+  try{await idbSet({name:f.name,text:merged.text,updated:Date.now()});}catch(e){}
+  const note=merged.contained
+    ?"Upload already contained in permanent transcript; nothing appended."
+    :"Appended "+merged.appendedLines.toLocaleString()+" line(s), "+
+     merged.appendedChars.toLocaleString()+" chars"+
+     (merged.overlapLines?" (overlap deduped: "+merged.overlapLines.toLocaleString()+" line(s))":"")+".";
+  setDoc(f.name,merged.text,note);
 }
+$("dlPermanent").onclick=async()=>{
+  let stored=null;try{stored=await idbGet();}catch(e){}
+  const text=(stored&&stored.text)||(doc&&doc.text);
+  if(!text){$("statusCard").hidden=false;
+    $("status").textContent="No permanent transcript stored yet. Upload a .txt first.";return;}
+  save("Eclipsed-permanent-transcript.txt",text);
+};
+$("clearPermanent").onclick=async()=>{
+  if(!confirm("Clear the permanent transcript stored in this browser?"))return;
+  try{await idbClear();}catch(e){}
+  doc=null;arcs=[];tree=[];window._sceneCache=null;$("run").disabled=true;
+  $("statusCard").hidden=false;
+  $("status").textContent="Permanent transcript cleared. Upload a .txt to start a new one.";
+};
+function cleanSceneIndex(data){
+  const arr=Array.isArray(data)?data:(Array.isArray(data&&data.scenes)?data.scenes:null);
+  if(!arr)throw new Error("expected a JSON array of scene entries");
+  const clean=arr.filter(x=>x&&Number.isFinite(+x.startLine)&&Number.isFinite(+x.endLine)&&+x.endLine>=+x.startLine)
+    .map(x=>({lifetime:String(x.lifetime||""),arc:+x.arc||0,title:String(x.title||"Untitled scene"),
+      startLine:+x.startLine,endLine:+x.endLine,
+      types:(Array.isArray(x.types)?x.types:[]).map(t=>String(t).toLowerCase()).filter(t=>["explicit","smutty","tension"].includes(t)),
+      main:Array.isArray(x.main)?x.main.map(String):[],
+      around:Array.isArray(x.around)?x.around.map(String):[],
+      themes:Array.isArray(x.themes)?x.themes.map(String):[],
+      note:x.note?String(x.note):""}));
+  if(!clean.length)throw new Error("no valid entries (need startLine/endLine)");
+  return clean;
+}
+async function restorePermanent(){
+  // Permanent scene index shipped with the site (manual import overrides).
+  try{
+    const r=await fetch("scene-index.json",{cache:"no-cache"});
+    if(r.ok){
+      const clean=cleanSceneIndex(await r.json());
+      sceneIndex=clean;window._sceneCache=null;
+      $("statusCard").hidden=false;
+      $("indexStatus").textContent="Permanent scene index loaded: "+clean.length+
+        " labeled scene(s). Find scenes will use the index instead of keyword scoring.";
+    }
+  }catch(e){/* no shipped index (e.g. standalone file): keyword mode */}
+  try{
+    const stored=await idbGet();
+    if(stored&&stored.text)setDoc(stored.name||"Permanent transcript",stored.text,
+      "Restored from this browser's permanent transcript.");
+  }catch(e){}
+}
+restorePermanent();
+
+$("importIndex").onclick=()=>$("indexFile").click();
+$("indexFile").onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;
+  $("statusCard").hidden=false;
+  try{
+    const clean=cleanSceneIndex(JSON.parse(await f.text()));
+    sceneIndex=clean;window._sceneCache=null;
+    $("indexStatus").textContent="Scene index imported: "+clean.length+" labeled scene(s) from "+f.name+". Find scenes will use the index instead of keyword scoring.";
+  }catch(err){
+    sceneIndex=null;
+    $("indexStatus").textContent="Scene index import failed: "+err.message;
+  }
+  e.target.value="";
+};
 
 function timelineCutoff(lines){
   // Known Eclipsed era starts, used only when the document is long enough
@@ -323,8 +470,8 @@ $("run").onclick=async()=>{aborted=false;$("abort").hidden=false;$("run").disabl
 
 let filterSceneTypes=new Set();
 let filterLifetimes=new Set(),filterArcs=new Set(),filterCharacters=new Set(),filterThemes=new Set(),customKeywords=[];
-const THEMES={"Impregnation":["impregnat","breed me","fill me","seed"],"Pregnancy":["pregnan","with child","expecting"],
-"Currently pregnant":["is pregnant","was pregnant","months pregnant","pregnant belly","swollen belly","rounded belly","carrying his child","carrying their child","carrying the child","with child","her pregnancy","the pregnancy","unborn"],"Lactation":["lactat","milk"],"Milking":["milking","milked"],"Breeding":["breeding","breed"],"Possessive":["possessive","mine","claim"],"Jealousy":["jealous"],"Praise":["good girl","praise","proud of you"],"Dominance":["dominant","obey","kneel","command"],"Submission":["submit","submission","surrender"],
+const THEMES={"Impregnation":["impregnat","breed me","fill me","seed"],"Pregnancy":["pregnan","with child","expecting","months pregnant","pregnant belly","swollen belly","rounded belly","carrying his child","carrying their child","unborn"],
+"Lactation":["lactat","milk"],"Milking":["milking","milked"],"Breeding":["breeding","breed"],"Possessive":["possessive","mine","claim"],"Jealousy":["jealous"],"Praise":["good girl","praise","proud of you"],"Dominance":["dominant","obey","kneel","command"],"Submission":["submit","submission","surrender"],
 "I dominate":["kneel for me","obey me","beg me","good boy","on your knees","you belong to me","my husband, kneel","crawl to me"],
 "I'm submissive":["good girl","obey you","please, master","yes, master","kneel before","at his mercy","at their mercy","begging him","begging them"],
 "Mind break":["mind break","mind-break","mind broken","mindbroken","can't think","cannot think","thoughts scattered","incoherent","babbling","eyes unfocused","unfocused eyes","blank stare","overwhelmed","too much","drool","ahegao"],"Restraint":["tied","bound","restraint","held down","pinned"],"Blindfold":["blindfold"],"Bath":["bath","bathtub","soaking"],"Massage":["massage"],"Wedding / marriage":["wedding","marriage","married","vows"],"First time":["first time"],"Confession":["confess","i love you"],"Reunion":["reunion","returned","came back"],"Separation":["separation","apart","left behind"],"Festival":["festival"],"Tournament":["tournament","duel"],"Gala":["gala","banquet","ball"],"War / battle":["battle","war","siege","ambush"],"Rescue":["rescue","rescued","saved her","saved him"],"Stasis / freeze":["stasis","freeze","frozen"],"Coronation":["coronation","crowned"],"Exam / graduation":["exam","graduation","exhibition"]};
@@ -363,7 +510,7 @@ function renderFilters(){
   if(present.length){
     h+='<details style="margin-top:10px"><summary style="cursor:pointer">Themes / keywords'+(filterThemes.size?" ("+filterThemes.size+" selected)":"")+'</summary>';
     h+='<div class="meta" style="margin:6px 0">All selected themes must appear.</div>';
-    const EXPLICIT_THEMES=["Impregnation","Pregnancy","Currently pregnant","Lactation","Milking","Breeding","Possessive","Praise","Dominance","Submission","I dominate","I'm submissive","Mind break","Restraint","Blindfold","First time"];
+    const EXPLICIT_THEMES=["Impregnation","Pregnancy","Lactation","Milking","Breeding","Possessive","Praise","Dominance","Submission","I dominate","I'm submissive","Mind break","Restraint","Blindfold","First time"];
     for(const [g,list] of [["Explicit themes",EXPLICIT_THEMES],["Non-explicit themes",Object.keys(THEMES).filter(t=>!EXPLICIT_THEMES.includes(t))]]){
       h+='<details '+(g==="Explicit themes"?"open":"")+' style="margin-top:8px"><summary style="cursor:pointer;font-weight:bold">'+g+'</summary>';
       h+=list.filter(t=>THEMES[t]).map(t=>'<label style="display:block;font-size:15px;color:var(--ink);margin:4px 0;cursor:pointer"><input type="checkbox" '+(filterThemes.has(t)?"checked":"")+' onchange="toggleThemeFilter(\''+t.replace(/'/g,"\\'")+'\')"> '+esc(t)+'</label>').join("");
@@ -547,6 +694,16 @@ function sceneMerge(segments){
 }
 
 window.findScenes=async()=>{aborted=false;$("abort").hidden=false;
+  if(sceneIndex){
+    if(!doc){alert("Choose your .txt file first, then Find scenes.");$("abort").hidden=true;return;}
+    scenes=sceneIndex.map(x=>({lifetime:x.lifetime,arc:x.arc,title:x.title,start:x.startLine,end:x.endLine,
+      body:doc.lines.slice(x.startLine-1,x.endLine).join("\n"),
+      types:x.types,main:x.main,around:x.around,themes:x.themes,note:x.note,indexed:true,
+      density:0,explicit:x.types.includes("explicit")?1:0,smutty:x.types.includes("smutty")?1:0,
+      tension:x.types.includes("tension")?1:0,explicitHits:[],smuttyHits:[],tensionHits:[]}))
+      .filter(sc=>scenePasses(sc));
+    $("abort").hidden=true;renderScenes();return;
+  }
   if(window._sceneCache){scenes=window._sceneCache.filter(sc=>scenePasses(sc));renderScenes();return;}
   if(!arcs.length&&doc)await $("run").onclick();
   if(!arcs.length){alert("Choose your .txt file first.");return;}
@@ -599,25 +756,38 @@ window.findScenes=async()=>{aborted=false;$("abort").hidden=false;
 function scenePasses(sc){
   if(filterLifetimes.size&&!filterLifetimes.has(sc.lifetime))return false;
   if(filterArcs.size&&!filterArcs.has(sc.lifetime+"|"+sc.arc))return false;
+  if(sc.indexed){
+    if(filterCharacters.size&&![...filterCharacters].every(n=>sc.main.includes(n)))return false;
+    if(filterThemes.size&&![...filterThemes].every(t=>sc.themes.some(x=>x.toLowerCase()===t.toLowerCase())||sc.body.toLowerCase().includes(t.toLowerCase())))return false;
+    if(filterSceneTypes.size&&![...filterSceneTypes].some(t=>sc.types.includes(t)))return false;
+    return true;
+  }
   if(filterCharacters.size&&![...filterCharacters].every(n=>castIn(sc.body).main.includes(n)))return false;
   if(filterThemes.size&&!themeMatch(sc.body))return false;
   if(filterSceneTypes.size&&![...filterSceneTypes].some(t=>sc.catDensity?sc.catDensity[t]>=(t==="explicit"?5:t==="smutty"?11:9)&&(t!=="explicit"||sc.explicit>=5):sc[t]>=4))return false;
   return true;
 }
 function renderScenes(){
-  scenes.sort((x,y)=>y.density-x.density);
+  const indexed=scenes.length&&scenes[0].indexed;
+  if(indexed)scenes.sort((x,y)=>x.lifetime.localeCompare(y.lifetime)||x.arc-y.arc||x.start-y.start);
+  else scenes.sort((x,y)=>y.density-x.density);
   const totalFound=scenes.length;
   scenes=scenes.slice(0,300);
   $("backArcs").hidden=false;
   $("results").innerHTML='<div class="card"><h2 style="margin:0 0 4px;font-weight:normal">Explicit / smutty / tension scenes</h2>'+
-     '<div class="meta">Showing strongest '+scenes.length+' of '+totalFound+' matching scene(s), strongest first. Age-marked segments are skipped. Adjacent pieces are merged back into one scene unless there is a real time, place, or cast shift. Scores are signal density, not a quality ranking.</div></div>'+
+     '<div class="meta">'+(indexed?'Showing '+scenes.length+' of '+totalFound+' indexed scene(s) matching the filters, in transcript order. Boundaries, types, cast, and themes come from the imported scene index.':'Showing strongest '+scenes.length+' of '+totalFound+' matching scene(s), strongest first. Age-marked segments are skipped. Adjacent pieces are merged back into one scene unless there is a real time, place, or cast shift. Scores are signal density, not a quality ranking.')+'</div></div>'+
     scenes.map((sc,i)=>{
       const cats=[["explicit",sc.explicit],["smutty",sc.smutty],["tension",sc.tension]].filter(x=>x[1]>0)
         .sort((a,b)=>b[1]-a[1]).map(x=>x[0]+" "+x[1]).join(" · ");
       const signals=[...sc.explicitHits,...sc.smuttyHits,...sc.tensionHits].slice(0,8).join(", ");
       return '<div class="arc"><h3>'+esc(sc.lifetime)+" · Arc "+sc.arc+": "+esc(sc.title)+'</h3>'+
-      '<div class="meta">around line '+sc.start.toLocaleString()+" · "+sc.body.length.toLocaleString()+" chars · density "+sc.density+" · "+cats+"</div>"+
-      '<div class="meta">signals: '+esc(signals)+'</div>'+castHtml(sc.body)+
+      (sc.indexed
+        ? '<div class="meta">lines '+sc.start.toLocaleString()+"-"+sc.end.toLocaleString()+" · "+sc.body.length.toLocaleString()+" chars · "+esc(sc.types.join(", ")||"unlabeled")+"</div>"+
+          (sc.themes.length?'<div class="meta">themes: '+esc(sc.themes.join(", "))+"</div>":"")+
+          '<div class="meta">main: '+esc(sc.main.join(", ")||"—")+(sc.around.length?"<br>around: "+esc(sc.around.join(", ")):"")+"</div>"+
+          (sc.note?'<div class="meta">'+esc(sc.note)+"</div>":"")
+        : '<div class="meta">around line '+sc.start.toLocaleString()+" · "+sc.body.length.toLocaleString()+" chars · density "+sc.density+" · "+cats+"</div>"+
+          '<div class="meta">signals: '+esc(signals)+'</div>'+castHtml(sc.body))+
       '<div class="open">opens: '+esc((sc.body.split("\n").find(l=>l.trim())||"").trim().slice(0,160))+'</div>'+
       '<div class="btns"><button onclick="downloadScene('+i+')">Download scene</button>'+
       '<button class="ghost" onclick="copyScene('+i+',this)">Copy scene</button></div>'+
