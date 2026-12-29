@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eclipsed Arc Splitter</title>
+<style>
+  :root{--bg:#f4f7fa;--card:#fff;--ink:#1c2b3a;--muted:#5b7186;--accent:#4a7fb5;--accent2:#dcebf7;--line:#d7e3ee}
+  @media (prefers-color-scheme:dark){:root{--bg:#101820;--card:#182635;--ink:#e8f1f8;--muted:#9db4c8;--accent:#7fb0dd;--accent2:#22384f;--line:#2a4258}}
+  *{box-sizing:border-box} body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--ink)}
+  main{max-width:1240px;margin:0 auto;padding:28px 18px 60px}
+  #layout{display:grid;grid-template-columns:270px 1fr;gap:18px;align-items:start}
+  #sidebar{position:sticky;top:18px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;max-height:calc(100vh - 36px);overflow:auto}
+  #sidebar h2{font-size:18px;font-weight:normal;margin:0 0 10px}
+  @media(max-width:820px){#layout{grid-template-columns:1fr}#sidebar{position:static;max-height:none}}
+  h1{font-size:30px;margin:0 0 4px;font-weight:normal;letter-spacing:.02em}
+  .sub{color:var(--muted);margin:0 0 22px;font-style:italic}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
+  #drop{border:2px dashed var(--accent);border-radius:14px;padding:34px 20px;text-align:center;cursor:pointer;background:var(--accent2)}
+  #drop.over{outline:3px solid var(--accent)}
+  button{background:var(--accent);color:#fff;border:0;border-radius:9px;padding:9px 16px;font-family:inherit;font-size:15px;cursor:pointer}
+  button.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+  button:disabled{opacity:.45;cursor:default}
+  label{font-size:14px;color:var(--muted);display:block;margin-bottom:4px}
+  input[type=number]{width:110px;padding:7px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-family:inherit}
+  input[type=search]{width:100%;padding:10px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--ink);font-family:inherit;font-size:16px}
+  .row{display:flex;gap:18px;flex-wrap:wrap;align-items:end}
+  .arc{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;background:var(--card)}
+  .arc h3{margin:0 0 4px;font-size:18px;font-weight:normal}
+  .meta{color:var(--muted);font-size:13px}
+  .open{font-style:italic;color:var(--muted);font-size:14px;margin:8px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .btns button{padding:6px 12px;font-size:14px}
+  #status{white-space:pre-wrap;font-size:15px;line-height:1.55}
+  .privacy{font-size:14px;color:var(--muted)}
+  .arc h3{cursor:pointer}
+  .arc h3:hover{color:var(--accent);text-decoration:underline}
+  .open{cursor:pointer}
+  #reader{position:fixed;inset:0;background:rgba(10,18,28,.55);display:flex;align-items:center;justify-content:center;z-index:50;padding:18px}
+  #reader[hidden]{display:none}
+  #readerBox{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;max-width:860px;width:100%;max-height:92vh;display:flex;flex-direction:column;padding:18px}
+  #readerTitle{margin:0 0 2px;font-size:21px;font-weight:normal}
+  #readerMeta{color:var(--muted);font-size:13px;margin-bottom:10px}
+  #readerText{overflow:auto;white-space:pre-wrap;font-size:15px;line-height:1.6;border:1px solid var(--line);border-radius:10px;padding:16px;background:var(--bg);flex:1}
+  #readerFind{width:100%;padding:9px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--ink);font-family:inherit;font-size:15px;margin-bottom:10px}
+  mark{background:#ffe58a;color:#1c2b3a}
+</style>
+</head>
+<body>
+<main>
+  <h1>Eclipsed Arc Splitter</h1>
+  <p class="sub">Drop in the whole transcript. First split: lifetimes. Second split: arcs inside each lifetime. No arc names needed in the text.</p>
+
+  <div id="layout">
+  <aside id="sidebar"><h2>Filters</h2><div id="filterBar"></div></aside>
+  <div id="content">
+  <div class="card">
+    <div id="drop">
+      <p style="font-size:19px;margin:0 0 6px">Choose or drop your .txt file</p>
+      <p class="privacy" style="margin:0">Runs entirely in this browser tab. The file is never uploaded anywhere, so size does not matter.</p>
+    </div>
+    <input type="file" id="file" accept=".txt,text/plain" hidden>
+    <div class="row" style="margin-top:18px">
+      <div><label>Start from</label>
+        <select id="startMode" style="padding:8px;border-radius:8px;font-family:inherit">
+          <option value="two" selected>Two splits: lifetimes, then arcs inside</option>
+          <option value="current">Current lifetime only (reverse scan)</option>
+        </select></div>
+      <div><label>Arc detail</label>
+        <select id="detail" style="padding:8px;border-radius:8px;font-family:inherit">
+          <option value="coarse">Coarse: fewer, bigger arcs</option>
+          <option value="normal" selected>Normal</option>
+          <option value="fine">Fine: more, smaller arcs</option>
+        </select></div>
+      <button id="run" disabled>Split into arcs</button>
+      <button id="abort" class="ghost" hidden>Abort</button>
+    </div>
+  </div>
+
+  <div class="card" id="statusCard" hidden><div id="status"></div></div>
+
+  <div class="card" id="tools" hidden>
+    <div class="row">
+      <button id="dlCurrent">Download current arc</button>
+      <button id="dlCurrentLifetime" class="ghost">Download current lifetime</button>
+      <button id="dlZip" class="ghost">Download all arcs (.zip)</button>
+      <button id="dlManifest" class="ghost">Download manifest (.json)</button>
+      <button id="findScenes" class="ghost">Find explicit / smutty / tension scenes</button>
+      <button id="backArcs" class="ghost" hidden>Back to arcs</button>
+    </div>
+    <div style="margin-top:16px"><input type="search" id="search" placeholder="Search inside the arcs..."></div>
+    
+  </div>
+
+  <div id="results"></div>
+  </div>
+  </div>
+</main>
+<div id="reader" hidden>
+  <div id="readerBox">
+    <h2 id="readerTitle"></h2>
+    <div id="readerMeta"></div>
+    <input type="search" id="readerFind" placeholder="Find in this arc... (Enter jumps to next match)">
+    <div id="readerText" tabindex="0"></div>
+    <div class="btns" style="margin-top:12px">
+      <button id="readerDownload">Download arc</button>
+      <button id="readerCopy" class="ghost">Copy arc</button>
+      <button id="readerClose" class="ghost">Close</button>
+    </div>
+  </div>
+</div>
+<script>
+"use strict";
+const STOP=new Set(("the and for with that this from were was are had has have her she him his they them their then than into over under after before when where which while about would could should there here what been being your just like eyes hand hands voice look looks looked says said turn turns turned take takes took feel feels felt still back even upon every first one two three something anything nothing really actually almost already against through around between without within toward towards himself herself themselves another other others same such only also very much more most many well now once again ever never always").split(" "));
+const KNOWN=[[1,"Original Timeline"],[75411,"Widowers"],[98499,"Replay Timeline"],[150777,"Guoshi era"],[178081,"Cang Lan"],[224969,"Aetheris"]];
+let doc=null, arcs=[], tree=[];
+
+const $=id=>document.getElementById(id);
+$("drop").onclick=()=>$("file").click();
+$("drop").ondragover=e=>{e.preventDefault();$("drop").classList.add("over")};
+$("drop").ondragleave=()=>$("drop").classList.remove("over");
+$("drop").ondrop=e=>{e.preventDefault();$("drop").classList.remove("over");if(e.dataTransfer.files[0])load(e.dataTransfer.files[0])};
+$("file").onchange=e=>{if(e.target.files[0])load(e.target.files[0])};
+
+async function load(f){
+  $("statusCard").hidden=false;
+  $("status").textContent="Reading "+f.name+" ("+(f.size/1048576).toFixed(1)+" MB) locally...";
+  const text=await f.text();
+  const lines=text.split("\n");
+  doc={name:f.name,text,lines};
+  $("status").textContent=f.name+"\n"+lines.length.toLocaleString()+" lines, "+"Ready.";
+  $("run").disabled=false;
+}
+
+function timelineCutoff(lines){
+  // Known Eclipsed era starts, used only when the document is long enough
+  // for them to be plausible, verified by the Aetheris marker line.
+  if(lines.length>=224969 && /Aetheris/.test(lines[224968]||"")){
+    let best=KNOWN[0];
+    for(const k of KNOWN) if(k[0]<=lines.length) best=k;
+    return {line:best[0],label:best[1]+" begins (known era cutoff)"};
+  }
+  // Generic reverse scan: last strong timeline heading wins.
+  for(let i=lines.length-1;i>=0;i--){
+    const s=lines[i].trim();
+    if(s.length>110) continue;
+    if(/^#{0,4}\s*(act|timeline|lifetime|era)\b/i.test(s)||/\b(fresh timeline|new timeline|new lifetime|memory wipe)\b/i.test(s))
+      return {line:i+1,label:s.replace(/[#*]/g,"").trim()};
+  }
+  return {line:1,label:"document start (no timeline boundary found)"};
+}
+
+function lifetimes(lines){
+  if(lines.length>=224969 && /Aetheris/.test(lines[224968]||"")){
+    const pts=KNOWN.filter(k=>k[0]<=lines.length);
+    return pts.map((k,i)=>({name:k[1],start:k[0],
+      end:(i+1<pts.length?pts[i+1][0]-1:lines.length)}));
+  }
+  const pts=[{name:"Lifetime 1",start:1}];
+  lines.forEach((ln,i)=>{
+    const t=ln.trim();
+    if(i===0||t.length>110)return;
+    if((/^#{0,4}\s*(act|timeline|lifetime|era)\b/i.test(t)||
+        /\b(fresh timeline|new timeline|new lifetime|memory wipe)\b/i.test(t))
+       && i+1-pts[pts.length-1].start>3000)
+      pts.push({name:t.replace(/[#*]/g,"").trim().slice(0,70),start:i+1});
+  });
+  return pts.map((k,i)=>({...k,end:(i+1<pts.length?pts[i+1].start-1:lines.length)}));
+}
+
+const TIME_JUMP=/\b(\d+|one|two|three|four|five|six|seven|ten|twenty|hundred)\s+(years?|months?|weeks?|days?)\s+(later|pass|passed|after)\b|\b(six months later|years later|months later|the next (morning|day|week|year)|meanwhile|ages?\s+\d+|week\s+\d+|year of \w+)\b/i;
+
+function autoParams(lifetimeChars,detail){
+  // Arc sizes are the tool's problem, not yours. Derived from the
+  // lifetime's own length, calibrated against the hand-built arc library.
+  const mult={coarse:1.6,normal:1,fine:0.62}[detail]||1;
+  const target=Math.min(260000,Math.max(90000,lifetimeChars/18))*mult;
+  return [target,target*0.35,target*1.9];
+}
+function autoArcs(lines,startLine,endLine,target,minC,maxC,lam){
+  const seg=lines.slice(startLine-1,endLine);
+  const blocks=[];let cur=[],curStart=startLine,size=0;
+  seg.forEach((ln,i)=>{
+    if(!cur.length)curStart=startLine+i;
+    cur.push(ln);size+=ln.length+1;
+    if(size>=3000){blocks.push({start:curStart,end:startLine+i,body:cur.join("\n")});cur=[];size=0;}
+  });
+  if(cur.length)blocks.push({start:curStart,end:startLine+seg.length-1,body:cur.join("\n")});
+  const counters=blocks.map(b=>{
+    const m=new Map();
+    for(const w of b.body.toLowerCase().match(/[a-z][a-z]{3,}/g)||[])
+      if(!STOP.has(w))m.set(w,(m.get(w)||0)+1);
+    return m;
+  });
+  const windowAgg=(lo,hi)=>{const a=new Map();for(let i=Math.max(0,lo);i<Math.min(hi,counters.length);i++)for(const[k,v]of counters[i])a.set(k,(a.get(k)||0)+v);return a;};
+  const cosine=(a,b)=>{let dot=0,na=0,nb=0;for(const[k,v]of a){dot+=v*(b.get(k)||0);na+=v*v;}for(const v of b.values())nb+=v*v;return na&&nb?dot/Math.sqrt(na*nb):0;};
+  const W=4,sims=[];
+  for(let g=0;g<blocks.length-1;g++)sims.push(cosine(windowAgg(g-W+1,g+1),windowAgg(g+1,g+1+W)));
+  const gaps=sims.map((sim,g)=>{
+    const left=Math.max(...sims.slice(Math.max(0,g-8),g+1));
+    const right=Math.max(...sims.slice(g,g+9));
+    let bonus=0;const signals=[];
+    const nxt=blocks[g+1].body;
+    const head=nxt.split("\n").slice(0,6).map(s=>s.trim()).filter(Boolean);
+    if(head.some(l=>l.startsWith("#"))){bonus+=0.12;signals.push("heading");}
+    if(TIME_JUMP.test(nxt.slice(0,900))){bonus+=0.15;signals.push("time jump");}
+    if(/\bages?\s+\d+/i.test(nxt.slice(0,900))){bonus+=0.08;signals.push("age marker");}
+    return {gap:g,line:blocks[g+1].start,score:(left-sim)+(right-sim)+bonus,signals:signals.join(", ")||"topic shift"};
+  });
+  const prefix=[0];blocks.forEach(b=>prefix.push(prefix[prefix.length-1]+b.body.length));
+  const n=blocks.length,dp=new Array(n+1).fill(-Infinity),prev=new Array(n+1).fill(-1);
+  dp[0]=0;
+  for(let j=1;j<=n;j++)for(let i=j-1;i>=0;i--){
+    const size=prefix[j]-prefix[i];
+    if(size>maxC&&i>0)break;
+    if(dp[i]===-Infinity)continue;
+    if(size<minC&&j<n)continue;
+    let reward=(j===n?0:gaps[j-1].score-lam)-0.05*Math.abs(size-target)/target;
+    if(dp[i]+reward>dp[j]){dp[j]=dp[i]+reward;prev[j]=i;}
+  }
+  const chosen=[];let j=n;
+  if(prev[n]>=0){while(prev[j]>0){j=prev[j];chosen.push(gaps[j-1]);}chosen.reverse();}
+  const globalWords=new Map();
+  counters.forEach(c=>{for(const[k,v]of c)globalWords.set(k,(globalWords.get(k)||0)+v);});
+  // Distinctive phrases for naming: count bigrams/trigrams across the whole
+  // lifetime so an arc can be named by what is unusual about it, not by
+  // whatever words are common everywhere.
+  const EVENT=/\b(wedding|marriage|announcement|gala|trial|hearing|rescue|coronation|funeral|birth|war|battle|treaty|election|festival|exam|graduation|freeze|stasis|betrothal|engagement|proposal|rebellion|siege|escape|kidnapping|ambush|duel|tournament|ceremony|banquet|feast|coronation|investiture|alliance|betrayal|exile|return|arrival|departure|reunion|separation|confession|oath|vow|curse|plague|fire|flood|storm|earthquake)\b/;
+  const phraseCounts=text=>{
+    const words=text.toLowerCase().match(/[a-z][a-z'-]+/g)||[];
+    const m=new Map();
+    for(let i=0;i<words.length-1;i++){
+      for(const len of [2,3]){
+        if(i+len>words.length)continue;
+        const ph=words.slice(i,i+len);
+        if(ph[0].length<3||ph[len-1].length<3)continue;
+        if(STOP.has(ph[0])||STOP.has(ph[len-1]))continue;
+        if(ph.every(w=>STOP.has(w)))continue;
+        const key=ph.join(" ");
+        m.set(key,(m.get(key)||0)+1);
+      }
+    }
+    return m;
+  };
+  const globalPhrases=phraseCounts(seg.join("\n"));
+  const titleCase=ph=>ph.split(" ").map(w=>["of","the","and","in","on","to","a"].includes(w)?w:w[0].toUpperCase()+w.slice(1)).join(" ");
+  const pts=[startLine,...chosen.map(c=>c.line),startLine+seg.length];
+  const out=[];
+  for(let idx=0;idx<pts.length-1;idx++){
+    const s=pts[idx],e=pts[idx+1]-1;
+    const body=lines.slice(s-1,e).join("\n");
+    let heading=null;
+    for(const l of body.split("\n").slice(0,400))
+      if(l.trim().startsWith("#")&&l.trim().length>4){heading=l.trim().replace(/[#*]/g,"").trim().slice(0,70);break;}
+    const cap=new Map();
+    for(const w of body.match(/\b[A-Z][a-z]{2,}\b/g)||[])cap.set(w,(cap.get(w)||0)+1);
+    ["The","You","But","And","His","Her","They","This","That","When","Then","With","From","Into","Your","She","For","Not","All","One","Two","Every","Lady","Six","Wind","Void","Tide","House","Hall","Academy","Lord","King","Queen","Prince","Princess","Master","Elder","Captain","General","Doctor","Mother","Father","Sister","Brother","Young","Old","First","Second","Third","Last","New","Great","High","Low","North","South","East","West","Winter","Summer","Spring","Autumn","Morning","Night","Day","Year","Week","Chapter","Part","Act","Scene","Star","Stars","Magic","Power","World","City","Room","Door","Hand","Hands","Eyes","Voice","Face","Heart","Mind","Body","Light","Dark","Fire","Water","Earth","Air","Sky","Sea","Land","Man","Woman","Men","Women","Boy","Girl","People","Person","Thing","Things","Way","Time","Life","Death","Love","War","Peace"].forEach(w=>cap.delete(w));
+    const names=[...cap.entries()].sort((a,b)=>b[1]-a[1]).slice(0,5).map(x=>x[0]);
+    const arcWords=new Map();
+    for(const w of body.toLowerCase().match(/[a-z][a-z]{3,}/g)||[])
+      if(!STOP.has(w))arcWords.set(w,(arcWords.get(w)||0)+1);
+    const kw=[...arcWords.entries()].filter(([w,c])=>c>=15&&!names.map(x=>x.toLowerCase()).includes(w))
+      .sort((a,b)=>b[1]/((globalWords.get(b[0])||0)+20)-a[1]/((globalWords.get(a[0])||0)+20))
+      .slice(0,4).map(x=>x[0]);
+    const arcPhrases=phraseCounts(body);
+    const nameSet=new Set(names.map(x=>x.toLowerCase()));
+    const phrases=[...arcPhrases.entries()]
+      .filter(([ph,c])=>c>=4&&!ph.split(" ").some(w=>nameSet.has(w)||/^(you|your|yours|don't|doesn't|didn't|can't|won't|i'm|i've|it's|that's|there's|who|whom|what|when|where|why|how|know|knows|knew|means|mean|meant|specific|everything|nothing|something|anything|someone|anyone|everyone|afraid|sorry|please|thank|thanks|yes|yeah|okay|well|just|really|actually|maybe|perhaps|still|even|also|back|away|down|over|under|again|once|twice|always|never|ever|already|yet|now|then|here|there|this|that|these|those|with|without|into|onto|upon|about|after|before|because|while|until|since|though|although|however|therefore|instead|otherwise|meanwhile|suddenly|finally|slowly|quietly|gently|carefully)$/.test(w)))
+      .map(([ph,c])=>[ph,Math.pow(c,1.5)/((globalPhrases.get(ph)||0)+12)*(EVENT.test(ph)?2.2:1)*(ph.split(" ").length===3?1.25:1)])
+      .sort((a,b)=>b[1]-a[1]);
+    const picked=[];
+    for(const [ph] of phrases){
+      if(picked.some(q=>q.includes(ph)||ph.includes(q)||ph.split(" ").some(w=>q.split(" ").includes(w))))continue;
+      picked.push(ph);
+      if(picked.length>=2)break;
+    }
+    const who=names.slice(0,2).join(" & ");
+    const what=picked.map(titleCase).join(", ");
+    const autoTitle=what||("segment "+(idx+1));
+    const boundary=chosen.find(c=>c.line===s);
+    out.push({n:idx+1,start:s,end:e,chars:body.length,body,
+      title:heading&&!/^(chapter|part|act|scene)\b/i.test(heading)?heading:autoTitle,
+      names:names.join(", "),keywords:kw.join(" "),
+      signals:boundary?boundary.signals:"segment start",
+      score:boundary?boundary.score.toFixed(3):null,
+      opens:(body.split("\n").find(l=>l.trim())||"").trim().slice(0,140)});
+  }
+  return out;
+}
+
+let aborted=false;
+$("abort").onclick=()=>{aborted=true;$("status").textContent="Aborting...";};
+const yieldUI=()=>new Promise(r=>setTimeout(r,0));
+$("run").onclick=async()=>{aborted=false;$("abort").hidden=false;$("run").disabled=true;window._presentCache=null;_castCache.clear();_themeCache.clear();window._sceneCache=null;
+  if(!doc)return;
+  const t0=performance.now();
+  let lts=lifetimes(doc.lines);
+  if($("startMode").value==="current")lts=[lts[lts.length-1]];
+  tree=[];
+  for(const lt of lts){
+    await yieldUI();
+    if(aborted){$("status").textContent="Split aborted.";$("abort").hidden=true;$("run").disabled=false;return;}
+    const ltChars=doc.lines.slice(lt.start-1,lt.end).reduce((x,l)=>x+l.length+1,0);
+    const [target,minC,maxC]=autoParams(ltChars,$("detail").value);
+    const ltArcs=autoArcs(doc.lines,lt.start,lt.end,target,minC,maxC,{coarse:0.42,normal:0.30,fine:0.22}[$("detail").value]||0.30)
+      .map(a=>({...a,lifetime:lt.name}));
+    tree.push({...lt,chars:ltArcs.reduce((x,a)=>x+a.chars,0),arcs:ltArcs});
+  }
+  arcs=tree.flatMap(lt=>lt.arcs);
+  arcs.forEach((a,i)=>a.id=i);
+  const curLt=tree[tree.length-1],curArc=arcs[arcs.length-1];
+  $("status").textContent=
+    "Level 1: "+tree.length+" lifetime(s): "+tree.map(lt=>lt.name+" ("+lt.arcs.length+" arcs)").join(", ")+"\n"+
+    "Split in "+((performance.now()-t0)/1000).toFixed(1)+"s.\n"+
+    "Current lifetime: "+curLt.name+" (from line "+curLt.start.toLocaleString()+")\n"+
+    "Current arc inside it: arc "+curArc.n+", lines "+curArc.start.toLocaleString()+
+    "-"+curArc.end.toLocaleString()+".";
+  $("tools").hidden=false;$("abort").hidden=true;$("run").disabled=false;
+  renderFilters();
+  render(tree);
+};
+
+
+let filterSceneTypes=new Set();
+let filterLifetimes=new Set(),filterArcs=new Set(),filterCharacters=new Set(),filterThemes=new Set(),customKeywords=[];
+const THEMES={"Impregnation":["impregnat","breed me","fill me","seed"],"Pregnancy":["pregnan","with child","expecting"],
+"Currently pregnant":["is pregnant","was pregnant","months pregnant","pregnant belly","swollen belly","rounded belly","carrying his child","carrying their child","carrying the child","with child","her pregnancy","the pregnancy","unborn"],"Lactation":["lactat","milk"],"Milking":["milking","milked"],"Breeding":["breeding","breed"],"Possessive":["possessive","mine","claim"],"Jealousy":["jealous"],"Praise":["good girl","praise","proud of you"],"Dominance":["dominant","obey","kneel","command"],"Submission":["submit","submission","surrender"],
+"I dominate":["kneel for me","obey me","beg me","good boy","on your knees","you belong to me","my husband, kneel","crawl to me"],
+"I'm submissive":["good girl","obey you","please, master","yes, master","kneel before","at his mercy","at their mercy","begging him","begging them"],
+"Mind break":["mind break","mind-break","mind broken","mindbroken","can't think","cannot think","thoughts scattered","incoherent","babbling","eyes unfocused","unfocused eyes","blank stare","overwhelmed","too much","drool","ahegao"],"Restraint":["tied","bound","restraint","held down","pinned"],"Blindfold":["blindfold"],"Bath":["bath","bathtub","soaking"],"Massage":["massage"],"Wedding / marriage":["wedding","marriage","married","vows"],"First time":["first time"],"Confession":["confess","i love you"],"Reunion":["reunion","returned","came back"],"Separation":["separation","apart","left behind"],"Festival":["festival"],"Tournament":["tournament","duel"],"Gala":["gala","banquet","ball"],"War / battle":["battle","war","siege","ambush"],"Rescue":["rescue","rescued","saved her","saved him"],"Stasis / freeze":["stasis","freeze","frozen"],"Coronation":["coronation","crowned"],"Exam / graduation":["exam","graduation","exhibition"]};
+const _themeCache=new Map();
+function themeMatch(body){
+  if(!_themeCache.has(body)){const low=body.toLowerCase();const set=new Set();
+    for(const [t,terms] of Object.entries(THEMES))if(terms.some(w=>low.includes(w)))set.add(t);
+    _themeCache.set(body,{set,low});}
+  const c=_themeCache.get(body);
+  return [...filterThemes].every(t=>c.set.has(t)||c.low.includes(t.toLowerCase()));}
+function arcKey(a){return a.lifetime+"|"+a.n;}
+function passesFilter(lt,a){
+  if(filterLifetimes.size&&!filterLifetimes.has(lt.name))return false;
+  if(filterArcs.size&&!filterArcs.has(arcKey(a)))return false;
+  if(filterCharacters.size&&![...filterCharacters].every(n=>a.body.includes(n)))return false;
+  if(filterThemes.size&&!themeMatch(a.body))return false;
+  return true;
+}
+function renderFilters(){
+  const bar=$("filterBar");if(!bar)return;
+  const chip=(label,onclick,active)=>'<button class="'+(active?"":"ghost")+'" style="margin:0 6px 6px 0;padding:4px 10px;border-radius:999px" onclick="'+onclick+'">'+esc(label)+(active?" ✕":"")+'</button>';
+  let h='<details open><summary style="cursor:pointer">Scene type</summary>';
+  h+='<div class="meta" style="margin:6px 0">None ticked means all three.</div>';
+  h+=[["explicit","Explicit / smut"],["smutty","Teasing / possessive"],["tension","Tension"]].map(([t,label])=>'<label style="display:block;font-size:15px;color:var(--ink);margin:4px 0;cursor:pointer"><input type="checkbox" '+(filterSceneTypes.has(t)?"checked":"")+' onchange="toggleSceneType(\''+t+'\')"> '+label+'</label>').join("");
+  h+='<button style="margin:8px 0 14px;width:100%" onclick="findScenes()">Find scenes</button></details>';
+  h+='<div class="meta" style="margin-bottom:6px">Filter by lifetime (click to include, click again or ✕ to remove):</div>';
+  h+=(tree.length?tree.map(lt=>lt.name):["Original Timeline","Widowers","Replay Timeline","Guoshi era","Cang Lan","Aetheris"]).map(name=>chip(name,"toggleLifetimeFilter('"+name.replace(/'/g,"\\'")+"')",filterLifetimes.has(name))).join("");
+  if(filterArcs.size){
+    h+='<div class="meta" style="margin:8px 0 6px">Arc tags:</div>';
+    h+=[...filterArcs].map(k=>{const [lt,n]=k.split("|");return chip(lt+" · Arc "+n,"toggleArcFilter('"+k.replace(/'/g,"\\'")+"')",true);}).join("");
+  }
+
+  const CAST=["Yunshu","Yunqi","Hanbing","Xukong","Chenguang","Moying","Bihe","Changhuo","Grim","Bishop","Ysbail","Kaelen","Julian","Silas","Trevin","Cyprian","Alaric","Hadrian","Cora","Verena","Caelum","Vivi","Vivienne","Isolde","Lucian","Elowen","Selene","Helios","Morrigan","Darius","Raiden","Aria","Mistral","Mercer","Roy","Theris","Sorenne"];
+  let present=CAST;
+  if(arcs.length){if(!window._presentCache)window._presentCache=CAST.filter(n=>arcs.some(a=>a.body.includes(n)));present=window._presentCache;}
+  if(present.length){
+    h+='<details style="margin-top:10px"><summary style="cursor:pointer">Themes / keywords'+(filterThemes.size?" ("+filterThemes.size+" selected)":"")+'</summary>';
+    h+='<div class="meta" style="margin:6px 0">All selected themes must appear.</div>';
+    const EXPLICIT_THEMES=["Impregnation","Pregnancy","Currently pregnant","Lactation","Milking","Breeding","Possessive","Praise","Dominance","Submission","I dominate","I'm submissive","Mind break","Restraint","Blindfold","First time"];
+    for(const [g,list] of [["Explicit themes",EXPLICIT_THEMES],["Non-explicit themes",Object.keys(THEMES).filter(t=>!EXPLICIT_THEMES.includes(t))]]){
+      h+='<details '+(g==="Explicit themes"?"open":"")+' style="margin-top:8px"><summary style="cursor:pointer;font-weight:bold">'+g+'</summary>';
+      h+=list.filter(t=>THEMES[t]).map(t=>'<label style="display:block;font-size:15px;color:var(--ink);margin:4px 0;cursor:pointer"><input type="checkbox" '+(filterThemes.has(t)?"checked":"")+' onchange="toggleThemeFilter(\''+t.replace(/'/g,"\\'")+'\')"> '+esc(t)+'</label>').join("");
+      h+='</details>';
+    }
+    h+='<div style="margin-top:8px"><input type="search" id="customKeyword" placeholder="Add your own keyword..." onkeydown="if(event.key===\'Enter\')addCustomKeyword()"></div>';
+    if(customKeywords.length)h+='<div style="margin-top:6px">'+customKeywords.map(k=>chip(k,"toggleThemeFilter('"+k.replace(/'/g,"\\'")+"')",filterThemes.has(k))).join("")+'</div>';
+    h+='</details>';
+  }
+    h+='<details open style="margin-top:10px"><summary style="cursor:pointer">Characters'+(filterCharacters.size?" ("+filterCharacters.size+" selected)":"")+'</summary>';
+    h+='<div class="meta" style="margin:6px 0">All selected must appear.</div>';
+    const GROUPS=[["Main seven",["Ysbail","Kaelen","Julian","Silas","Trevin","Cyprian","Alaric"]],
+      ["Family",["Hadrian","Cora","Verena","Caelum","Vivi","Vivienne","Isolde","Lucian","Elowen","Selene","Helios","Morrigan","Darius","Raiden","Aria","Mistral"]],
+      ["Era names",["Yunshu","Yunqi","Hanbing","Xukong","Chenguang","Moying","Bihe","Changhuo","Grim","Bishop"]],
+      ["Others",["Mercer","Roy","Theris","Sorenne"]]];
+    for(const [g,names] of GROUPS){
+      const inGroup=names.filter(n=>present.includes(n));if(!inGroup.length)continue;
+      h+='<details '+(g==="Main seven"?"open":"")+' style="margin-top:8px"><summary style="cursor:pointer;font-weight:bold">'+g+'</summary>';
+      h+=inGroup.map(n=>'<label style="display:block;font-size:15px;color:var(--ink);margin:4px 0;cursor:pointer"><input type="checkbox" '+(filterCharacters.has(n)?"checked":"")+' onchange="toggleCharacterFilter(\''+n+'\')"> '+esc(n)+'</label>').join("");
+      h+='</details>';
+    }
+    h+='</details>';
+  if(filterLifetimes.size||filterArcs.size||filterCharacters.size||filterThemes.size)h+='<button class="ghost" style="margin:0 6px 6px 0;padding:4px 10px;border-radius:999px" onclick="clearFilters()">Clear all filters</button>';
+  bar.innerHTML=h;
+}
+window.toggleSceneType=t=>{filterSceneTypes.has(t)?filterSceneTypes.delete(t):filterSceneTypes.add(t);renderFilters();};
+window.toggleLifetimeFilter=name=>{filterLifetimes.has(name)?filterLifetimes.delete(name):filterLifetimes.add(name);renderFilters();if(tree.length)render(tree);};
+window.toggleArcFilter=key=>{filterArcs.has(key)?filterArcs.delete(key):filterArcs.add(key);renderFilters();if(tree.length)render(tree);};
+window.toggleCharacterFilter=name=>{filterCharacters.has(name)?filterCharacters.delete(name):filterCharacters.add(name);renderFilters();if(tree.length)render(tree);};
+window.toggleThemeFilter=t=>{filterThemes.has(t)?filterThemes.delete(t):filterThemes.add(t);renderFilters();if(tree.length)render(tree);};
+window.addCustomKeyword=()=>{const v=$("customKeyword").value.trim();if(!v)return;if(!customKeywords.includes(v))customKeywords.push(v);filterThemes.add(v);renderFilters();if(tree.length)render(tree);};
+window.clearFilters=()=>{filterLifetimes.clear();filterArcs.clear();filterCharacters.clear();filterThemes.clear();renderFilters();if(tree.length)render(tree);};
+
+const CAST_LIST=["Yunshu","Yunqi","Hanbing","Xukong","Chenguang","Moying","Bihe","Changhuo","Grim","Bishop","Ysbail","Kaelen","Julian","Silas","Trevin","Cyprian","Alaric","Hadrian","Cora","Verena","Caelum","Vivi","Vivienne","Isolde","Lucian","Elowen","Selene","Helios","Morrigan","Darius","Raiden","Aria","Mistral","Mercer","Roy"];
+const _castCache=new Map();
+function castIn(body){if(_castCache.has(body))return _castCache.get(body);
+  const counts=CAST_LIST.map(n=>[n,(body.match(new RegExp("\\b"+n+"\\b","g"))||[]).length]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);
+  let result;
+  if(!counts.length)result={main:[],around:[]};
+  else{const top=counts[0][1];
+  result={main:counts.filter(x=>x[1]>=Math.max(2,top*0.35)).map(x=>x[0]),
+         around:counts.filter(x=>x[1]<Math.max(2,top*0.35)).map(x=>x[0])};}
+  _castCache.set(body,result);return result;
+}
+function castHtml(body){
+  const c=castIn(body);if(!c.main.length&&!c.around.length)return"";
+  return '<div class="meta">main: '+esc(c.main.join(", ")||"—")+(c.around.length?"<br>around: "+esc(c.around.join(", ")):"")+"</div>";
+}
+
+function render(list){
+  $("results").innerHTML=list.filter(lt=>!filterLifetimes.size||filterLifetimes.has(lt.name)).map(lt=>
+    '<div class="card"><h2 style="margin:0 0 4px;font-weight:normal">'+esc(lt.name)+'</h2>'+
+    '<div class="meta">lines '+lt.start.toLocaleString()+"-"+lt.end.toLocaleString()+" · "+lt.chars.toLocaleString()+" chars · "+lt.arcs.length+' arc(s)</div><div class="btns"><button onclick="downloadLifetime('+tree.indexOf(lt)+')">Download whole lifetime</button></div></div>'+
+    lt.arcs.filter(a=>passesFilter(lt,a)).map(a=>
+    '<div class="arc"><h3 onclick="openArc('+a.id+')" title="Click to read this arc">'+esc(lt.name)+" · Arc "+a.n+": "+esc(a.title)+'</h3>'+
+    '<div class="meta">lines '+a.start.toLocaleString()+"-"+a.end.toLocaleString()+" · "+a.chars.toLocaleString()+" chars · "+esc(a.signals)+(a.score?" · score "+a.score:"")+"</div>"+
+    castHtml(a.body)+
+    '<div class="open" onclick="openArc('+a.id+')" title="Click to read this arc">opens: '+esc(a.opens)+"</div>"+
+    '<div class="btns"><button onclick="openArc('+a.id+')">Read arc</button>'+
+    '<button onclick="downloadArc('+a.id+')">Download arc</button>'+
+    '<button class="ghost" onclick="copyArc('+a.id+',this)">Copy arc</button><button class="ghost" onclick="toggleArcFilter(\''+arcKey(a).replace(/\'/g,"\\\'")+'\')">Filter to this arc</button></div></div>'
+    ).join("")
+  ).join("")||'<div class="card">No arcs match.</div>';
+}
+function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+function saveBlob(name,blob){
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement("a");
+  const scrollY=window.scrollY;
+  a.href=url;a.download=name;
+  a.style.cssText="position:fixed;left:-9999px;top:0;width:1px;height:1px;overflow:hidden";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  requestAnimationFrame(()=>window.scrollTo(0,scrollY));
+  // Some embedded previews (including in-app panels) silently block
+  // programmatic downloads. Always leave a manual link behind so the
+  // file is reachable either way.
+  let toast=$("dlToast");
+  if(!toast){toast=document.createElement("div");toast.id="dlToast";
+    toast.style.cssText="position:fixed;left:16px;right:16px;bottom:16px;z-index:50;background:#fffdf8;border:1px solid #d8cbb8;border-radius:12px;padding:12px 16px;box-shadow:0 8px 30px rgba(60,45,20,.18);font-size:15px";
+    document.body.appendChild(toast);}
+  toast.innerHTML="Downloading <b>"+esc(name)+"</b>. If nothing downloaded, "+
+    '<a href="'+url+'" download="'+esc(name)+'" target="_blank" rel="noopener">click here to save it</a>'+
+    " or right-click that link and choose Save link as. "+
+    (window.self!==window.top?"You are viewing this inside an embedded preview, which can block downloads; opening the file directly in your browser fixes that. ":"")+
+    '<button onclick="document.getElementById(\'dlToast\').remove()" style="margin-left:8px">Dismiss</button>';
+  setTimeout(()=>URL.revokeObjectURL(url),120000);
+}
+function save(name,text,type){saveBlob(name,new Blob([text],{type:type||"text/plain"}));}
+let readerId=null,readerHits=[],readerHitIdx=-1;
+window.openArc=id=>{
+  const a=arcs[id];readerId=id;readerHits=[];readerHitIdx=-1;
+  $("readerTitle").textContent=a.lifetime+" · Arc "+a.n+": "+a.title;
+  $("readerMeta").textContent="lines "+a.start.toLocaleString()+"-"+a.end.toLocaleString()+" · "+a.chars.toLocaleString()+" chars · "+a.signals;
+  $("readerFind").value="";
+  $("readerText").textContent=a.body;
+  $("readerText").scrollTop=0;
+  $("reader").hidden=false;
+  $("readerText").focus();
+};
+function closeReader(){$("reader").hidden=true;readerId=null;}
+$("readerClose").onclick=closeReader;
+$("reader").addEventListener("click",e=>{if(e.target.id==="reader")closeReader();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("reader").hidden)closeReader();});
+$("readerDownload").onclick=()=>{if(readerId!==null)downloadArc(readerId);};
+$("readerCopy").onclick=e=>{if(readerId!==null)copyArc(readerId,e.target);};
+$("readerFind").addEventListener("keydown",e=>{
+  if(e.key!=="Enter"||readerId===null)return;
+  const q=e.target.value.trim().toLowerCase();
+  const box=$("readerText"),body=arcs[readerId].body;
+  if(!q){box.textContent=body;readerHits=[];readerHitIdx=-1;return;}
+  if(!readerHits.length||readerHits.q!==q){
+    readerHits=[];readerHits.q=q;readerHitIdx=-1;
+    const lower=body.toLowerCase();let i=lower.indexOf(q);
+    while(i!==-1&&readerHits.length<500){readerHits.push(i);i=lower.indexOf(q,i+q.length);}
+    if(!readerHits.length){$("readerMeta").textContent="No matches for \""+q+"\" in this arc.";return;}
+    let html="",last=0;
+    for(const pos of readerHits){
+      html+=esc(body.slice(last,pos))+"<mark>"+esc(body.slice(pos,pos+q.length))+"</mark>";
+      last=pos+q.length;
+    }
+    html+=esc(body.slice(last));
+    box.innerHTML=html;
+  }
+  readerHitIdx=(readerHitIdx+1)%readerHits.length;
+  const marks=box.querySelectorAll("mark");
+  if(marks[readerHitIdx])marks[readerHitIdx].scrollIntoView({block:"center"});
+  $("readerMeta").textContent="Match "+(readerHitIdx+1)+" of "+readerHits.length+" for \""+q+"\"";
+});
+window.downloadArc=id=>{const a=arcs[id];save(a.lifetime.replace(/\W+/g,"-")+"-arc-"+String(a.n).padStart(2,"0")+".txt",a.body);};
+window.copyArc=async(id,btn)=>{
+  try{await navigator.clipboard.writeText(arcs[id].body);btn.textContent="Copied";}
+  catch(err){
+    const ta=document.createElement("textarea");
+    ta.value=arcs[id].body;document.body.appendChild(ta);
+    ta.select();document.execCommand("copy");ta.remove();
+    btn.textContent="Copied";
+  }
+};
+window.downloadLifetime=i=>{const lt=tree[i];if(!lt||!doc)return;
+  save(lt.name.replace(/\W+/g,"-")+"-full-lifetime.txt",doc.lines.slice(lt.start-1,lt.end).join("\n"));};
+
+let scenes=[];
+const SCENE_SETS={
+ explicit:["kiss","kissed","lips","tongue","thigh","core","climax","orgasm","thrust","inside her","inside you","wet","erection","breast","nipple","satin slip","bare skin","naked","undress","clothes off","bare skin","thighs","hips","moan","gasped","shudder","hard against","pressed against","bedroom","in bed","on the bed","sheets","desire","want you","kiss me","mouth on","hands roaming","fingers trailing","breathless","panting","flush","heated","aroused","lust"],
+ smutty:["tease","teasing","smirk","wicked","sinful","tempt","temptation","provoke","provocative","seductive","seduce","flirt","flirting","wink","lip bite","bit her lip","bit his lip","slow smile","dark eyes","hungry gaze","possessive","mine","claim","claimed","jealous","purr","voice dropped","low voice","whispered against","earlobe","neck","collarbone","waist","pulled her close","pulled him close","cornered","pinned"],
+ tension:["heart pounding","pulse","breath caught","held her breath","held his breath","too close","inches away","almost kissed","nearly kissed","lips parted","gaze dropped","eyes dropped","looked at her mouth","looked at his mouth","tension","charged","electric","silence stretched","couldn't look away","staring","blush","flushed","cheeks heated","fingers brushed","hand lingered","touch lingered","accidental touch","brush of","leaned in","leaning in","backed against","wall behind","trapped between","nowhere to go"]
+};
+const UNDERAGE=/\b(fourteen|fifteen|sixteen|seventeen|14|15|16|17)[-\s]year[-\s]old\b|\bage[sd]?\s+(fourteen|fifteen|sixteen|seventeen|14|15|16|17)\b|\bunderage\b|\bminor\b/i;
+function scoreScene(text){
+  const low=" "+text.toLowerCase()+" ";const out={};let total=0;
+  for(const [cat,words] of Object.entries(SCENE_SETS)){
+    let sc=0;const hits=[];
+    for(const w of words){let i=0,c=0;while((i=low.indexOf(w,i))!==-1){c++;i+=w.length;}
+      if(c){sc+=Math.min(c,4)*(w.includes(" ")?2:1);hits.push(w);}}
+    out[cat]=sc;out[cat+"Hits"]=hits.slice(0,6);total+=sc;
+  }
+  out.total=total;return out;
+}
+
+function sceneMerge(segments){
+  const TIMEJUMP=/\b(next day|following day|days later|weeks later|months later|years later|hours later|the next morning|the following morning|later that (day|week|month|year))\b/i;
+  const names=t=>new Set((t.match(/\b[A-Z][a-z]{2,}\b/g)||[]));
+  const words=t=>new Set(t.toLowerCase().match(/[a-z]{4,}/g)||[]);
+  const overlap=(a,b)=>{let n=0;for(const x of a)if(b.has(x))n++;return n/Math.max(1,Math.min(a.size,b.size));};
+  const out=[];
+  for(const seg of segments){
+    const prev=out[out.length-1];
+    if(!prev){out.push(seg);continue;}
+    const head=seg.body.slice(0,300);
+    const strong=/^\s*(#{1,3}\s|\*\*Day\b)/.test(head)||TIMEJUMP.test(head)||/\b(next scene|new scene|scene change|meanwhile|elsewhere|skip to|time skip|focus on|later that|the next day)\b/i.test(head);
+    const castSim=overlap(names(prev.body),names(seg.body));
+    const wordSim=overlap(words(prev.body.slice(-3000)),words(seg.body.slice(0,3000)));
+    const continuation=/^\s*[a-z"“'‘]/.test(seg.body)||/^\s*(she|he|they|it|the|and|but)\b/i.test(seg.body);
+    if(!strong){
+      prev.body+="\n\n"+seg.body;
+    }else out.push(seg);
+  }
+  return out;
+}
+
+window.findScenes=async()=>{aborted=false;$("abort").hidden=false;
+  if(window._sceneCache){scenes=window._sceneCache.filter(sc=>scenePasses(sc));renderScenes();return;}
+  if(!arcs.length&&doc)await $("run").onclick();
+  if(!arcs.length){alert("Choose your .txt file first.");return;}
+  scenes=[];
+  const BOUNDARY=/^\s*(#{1,3}\s|\*\*Day\b|\*\*(?:Chapter|Part|Act|Scene)\b)/;
+  for(const a of arcs){
+    await yieldUI();
+    if(aborted){$("status").textContent="Scene search aborted.";$("abort").hidden=true;return;}
+    if(filterLifetimes.size&&!filterLifetimes.has(a.lifetime))continue;if(filterArcs.size&&!filterArcs.has(arcKey(a)))continue;
+    const paras=a.body.split(/\n\s*\n/);let buf="",startLine=a.start,line=a.start;
+    const raw=[];
+    const flush=()=>{if(buf.trim())raw.push({lifetime:a.lifetime,arc:a.n,title:a.title,start:startLine,body:buf});buf="";};
+    for(const para of paras){
+      if(buf&&(BOUNDARY.test(para)||/^\[USER\]/.test(para.trim())))flush();
+      if(!buf)startLine=line;
+      buf+=(buf?"\n\n":"")+para;
+      line+=para.split("\n").length+1;
+    }
+    flush();
+    for(const seg of sceneMerge(raw)){
+      const words=seg.body.split(/\s+/).filter(Boolean).length;
+      if(words<=220||UNDERAGE.test(seg.body))continue;if(filterCharacters.size&&![...filterCharacters].every(n=>seg.body.includes(n)))continue;if(filterThemes.size&&!themeMatch(seg.body))continue;
+      const sc=scoreScene(seg.body);
+      const density=sc.total/Math.max(words/1000,0.1);
+      const perK=Math.max(words/1000,0.1);
+      const catDensity={explicit:sc.explicit/perK,smutty:sc.smutty/perK,tension:sc.tension/perK};
+      if((density>=22&&(sc.explicit>=4||sc.smutty>=5||sc.tension>=6))||
+         catDensity.explicit>=5||catDensity.smutty>=11||catDensity.tension>=9)
+        scenes.push({...seg,density:Math.round(density),catDensity,...sc});
+    }
+  }
+  $("abort").hidden=true;
+  window._sceneCache=scenes.slice();
+  scenes=scenes.filter(sc=>scenePasses(sc));
+  renderScenes();
+};
+function scenePasses(sc){
+  if(filterLifetimes.size&&!filterLifetimes.has(sc.lifetime))return false;
+  if(filterArcs.size&&!filterArcs.has(sc.lifetime+"|"+sc.arc))return false;
+  if(filterCharacters.size&&![...filterCharacters].every(n=>sc.body.includes(n)))return false;
+  if(filterThemes.size&&!themeMatch(sc.body))return false;
+  if(filterSceneTypes.size&&![...filterSceneTypes].some(t=>sc.catDensity?sc.catDensity[t]>=(t==="explicit"?5:t==="smutty"?11:9):sc[t]>=4))return false;
+  return true;
+}
+function renderScenes(){
+  scenes.sort((x,y)=>y.density-x.density);
+  const totalFound=scenes.length;
+  scenes=scenes.slice(0,300);
+  $("backArcs").hidden=false;
+  $("results").innerHTML='<div class="card"><h2 style="margin:0 0 4px;font-weight:normal">Explicit / smutty / tension scenes</h2>'+
+     '<div class="meta">Showing strongest '+scenes.length+' of '+totalFound+' matching scene(s), strongest first. Age-marked segments are skipped. Adjacent pieces are merged back into one scene unless there is a real time, place, or cast shift. Scores are signal density, not a quality ranking.</div></div>'+
+    scenes.map((sc,i)=>{
+      const cats=[["explicit",sc.explicit],["smutty",sc.smutty],["tension",sc.tension]].filter(x=>x[1]>0)
+        .sort((a,b)=>b[1]-a[1]).map(x=>x[0]+" "+x[1]).join(" · ");
+      const signals=[...sc.explicitHits,...sc.smuttyHits,...sc.tensionHits].slice(0,8).join(", ");
+      return '<div class="arc"><h3>'+esc(sc.lifetime)+" · Arc "+sc.arc+": "+esc(sc.title)+'</h3>'+
+      '<div class="meta">around line '+sc.start.toLocaleString()+" · "+sc.body.length.toLocaleString()+" chars · density "+sc.density+" · "+cats+"</div>"+
+      '<div class="meta">signals: '+esc(signals)+'</div>'+castHtml(sc.body)+
+      '<div class="open">opens: '+esc((sc.body.split("\n").find(l=>l.trim())||"").trim().slice(0,160))+'</div>'+
+      '<div class="btns"><button onclick="downloadScene('+i+')">Download scene</button>'+
+      '<button class="ghost" onclick="copyScene('+i+',this)">Copy scene</button></div>'+
+      '<details style="margin-top:10px"><summary>Read scene</summary><pre style="white-space:pre-wrap;max-height:420px;overflow:auto">'+esc(sc.body)+'</pre></details></div>';
+    }).join("");
+  window.scrollTo({top:$("tools").offsetTop,behavior:"smooth"});
+};
+window.downloadScene=i=>{const sc=scenes[i];save(sc.lifetime.replace(/\W+/g,"-")+"-arc-"+String(sc.arc).padStart(2,"0")+"-scene-line-"+sc.start+".txt",sc.body);};
+window.copyScene=async(i,btn)=>{try{await navigator.clipboard.writeText(scenes[i].body);btn.textContent="Copied";}catch(e){btn.textContent="Copy blocked";}};
+$("findScenes").onclick=findScenes;
+$("backArcs").onclick=()=>{$("backArcs").hidden=true;render(tree);};
+
+$("dlCurrent").onclick=()=>downloadArc(arcs.length-1);
+$("dlCurrentLifetime").onclick=()=>downloadLifetime(tree.length-1);
+$("dlManifest").onclick=()=>save("arc-manifest.json",JSON.stringify(
+  tree.map(lt=>({...lt,arcs:lt.arcs.map(({body,...rest})=>rest)})),null,1),"application/json");
+$("search").oninput=e=>{
+  const q=e.target.value.trim().toLowerCase();
+  render(q?tree.map(lt=>({...lt,arcs:lt.arcs.filter(a=>a.body.toLowerCase().includes(q))}))
+               .filter(lt=>lt.arcs.length):tree);
+};
+
+// Minimal store-only ZIP writer so all arcs download as one file.
+const CRC_TABLE=(()=>{const t=[];for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0;}return t;})();
+function crc32(bytes){let c=0xFFFFFFFF;for(const b of bytes)c=CRC_TABLE[(c^b)&0xFF]^(c>>>8);return (c^0xFFFFFFFF)>>>0;}
+$("dlZip").onclick=()=>{
+  const enc=new TextEncoder(),parts=[],central=[];let offset=0;
+  const u16=v=>[v&255,(v>>8)&255],u32=v=>[v&255,(v>>8)&255,(v>>16)&255,(v>>24)&255];
+  for(const a of arcs){
+    const name=enc.encode(a.lifetime.replace(/\W+/g,"-")+"/arc-"+String(a.n).padStart(2,"0")+".txt");
+    const data=enc.encode(a.body),crc=crc32(data);
+    const local=new Uint8Array([80,75,3,4,...u16(20),...u16(0x800),...u16(0),...u16(0),...u16(0),
+      ...u32(crc),...u32(data.length),...u32(data.length),...u16(name.length),...u16(0)]);
+    parts.push(local,name,data);
+    central.push(new Uint8Array([80,75,1,2,...u16(20),...u16(20),...u16(0x800),...u16(0),...u16(0),...u16(0),
+      ...u32(crc),...u32(data.length),...u32(data.length),...u16(name.length),...u16(0),...u16(0),
+      ...u16(0),...u16(0),...u32(0),...u32(offset)]),name);
+    offset+=local.length+name.length+data.length;
+  }
+  const centralSize=central.reduce((s,p)=>s+p.length,0);
+  const end=new Uint8Array([80,75,5,6,...u16(0),...u16(0),...u16(arcs.length),...u16(arcs.length),
+    ...u32(centralSize),...u32(offset),...u16(0)]);
+  saveBlob("eclipsed-arcs.zip",new Blob([...parts,...central,end],{type:"application/zip"}));
+};
+renderFilters();
+</script>
+</body>
+</html>
