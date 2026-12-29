@@ -556,9 +556,9 @@ $("run").onclick=async()=>{aborted=false;$("abort").hidden=false;$("run").disabl
 let filterSceneTypes=new Set();
 let filterLifetimes=new Set(),filterArcs=new Set(),filterCharacters=new Set(),filterThemes=new Set(),customKeywords=[];
 const THEMES={"Impregnation":["impregnat","breed me","fill me","seed"],"Pregnancy":["pregnan","with child","expecting","months pregnant","pregnant belly","swollen belly","rounded belly","carrying his child","carrying their child","unborn"],
-"Lactation":["lactat","milk"],"Milking":["milking","milked"],"Breeding":["breeding","breed"],"Possessive":["possessive","mine","claim"],"Jealousy":["jealous"],"Praise":["good girl","praise","proud of you"],"Dominance":["dominant","obey","kneel","command"],"Submission":["submit","submission","surrender"],
-"I dominate":["kneel for me","obey me","beg me","good boy","on your knees","you belong to me","my husband, kneel","crawl to me"],
-"I'm submissive":["good girl","obey you","please, master","yes, master","kneel before","at his mercy","at their mercy","begging him","begging them"],
+"Lactation":["lactat","milk"],"Milking":["milking","milked"],"Breeding":["breeding","breed"],"Possessive":["possessive","mine","claim"],"Jealousy":["jealous"],"Praise":["good girl","praise","proud of you"],
+"Dominant":["kneel for me","obey me","beg me","good boy","on your knees","you belong to me","my husband, kneel","crawl to me"],
+"Submissive":["good girl","obey you","please, master","yes, master","kneel before","at his mercy","at their mercy","begging him","begging them"],
 "Mind break":["mind break","mind-break","mind broken","mindbroken","can't think","cannot think","thoughts scattered","incoherent","babbling","eyes unfocused","unfocused eyes","blank stare","overwhelmed","too much","drool","ahegao"],"Restraint":["tied","bound","restraint","held down","pinned"],"Blindfold":["blindfold"],"Bath":["bath","bathtub","soaking"],"Massage":["massage"],"Wedding / marriage":["wedding","marriage","married","vows"],"First time":["first time"],"Confession":["confess","i love you"],"Reunion":["reunion","returned","came back"],"Separation":["separation","apart","left behind"],"Festival":["festival"],"Tournament":["tournament","duel"],"Gala":["gala","banquet","ball"],"War / battle":["battle","war","siege","ambush"],"Rescue":["rescue","rescued","saved her","saved him"],"Stasis / freeze":["stasis","freeze","frozen"],"Coronation":["coronation","crowned"],"Exam / graduation":["exam","graduation","exhibition"]};
 const _themeCache=new Map();
 function themeMatch(body){
@@ -612,7 +612,7 @@ function renderFilters(){
   if(present.length){
     h+='<details style="margin-top:10px"><summary style="cursor:pointer">Themes / keywords'+(filterThemes.size?" ("+filterThemes.size+" selected)":"")+'</summary>';
     h+='<div class="meta" style="margin:6px 0">All selected themes must appear.</div>';
-    const EXPLICIT_THEMES=["Impregnation","Pregnancy","Lactation","Milking","Breeding","Possessive","Praise","Dominance","Submission","I dominate","I'm submissive","Mind break","Restraint","Blindfold","First time"];
+    const EXPLICIT_THEMES=["Impregnation","Pregnancy","Lactation","Milking","Breeding","Possessive","Praise","Dominant","Submissive","Mind break","Restraint","Blindfold","First time"];
     for(const [g,list] of [["Explicit themes",EXPLICIT_THEMES],["Non-explicit themes",Object.keys(THEMES).filter(t=>!EXPLICIT_THEMES.includes(t))]]){
       h+='<details '+(g==="Explicit themes"?"open":"")+' style="margin-top:8px"><summary style="cursor:pointer;font-weight:bold">'+g+'</summary>';
       h+=list.filter(t=>THEMES[t]).map(t=>'<label style="display:block;font-size:15px;color:var(--ink);margin:4px 0;cursor:pointer"><input type="checkbox" '+(filterThemes.has(t)?"checked":"")+' onchange="toggleThemeFilter(\''+t.replace(/'/g,"\\'")+'\')"> '+esc(t)+'</label>').join("");

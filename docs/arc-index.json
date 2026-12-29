@@ -168,9 +168,8 @@
     "Breeding",
     "Pregnancy",
     "Possessive",
-    "Dominance",
-    "Submission",
-    "I'm submissive",
+    "Dominant",
+    "Submissive",
     "War / battle",
     "Rescue"
    ],
@@ -196,8 +195,7 @@
    ],
    "themes": [
     "Possessive",
-    "Dominance",
-    "I dominate",
+    "Dominant",
     "Jealousy",
     "Praise"
    ],
@@ -348,9 +346,8 @@
    "themes": [
     "Festival",
     "Praise",
-    "Dominance",
-    "I dominate",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Restraint",
     "Jealousy"
    ],
@@ -425,9 +422,8 @@
    "themes": [
     "Mind break",
     "Possessive",
-    "Dominance",
-    "I dominate",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Restraint",
     "Separation",
     "Coronation",
@@ -514,7 +510,7 @@
     "Pregnancy",
     "Bath",
     "Possessive",
-    "Submission",
+    "Submissive",
     "Separation",
     "Rescue",
     "Confession"
@@ -542,9 +538,8 @@
     "Jealousy",
     "Separation",
     "Praise",
-    "Submission",
-    "Dominance",
-    "I'm submissive"
+    "Submissive",
+    "Dominant"
    ],
    "summary": "Yunshu flees to the Gobi and Amalfi, is followed by both men, and enters a West Spire captivity of shifting power games before breaking free."
   },
@@ -572,8 +567,7 @@
     "Wedding / marriage",
     "Pregnancy",
     "Impregnation",
-    "Dominance",
-    "I dominate",
+    "Dominant",
     "Mind break",
     "Restraint",
     "Praise",
@@ -736,9 +730,8 @@
     "Lyra"
    ],
    "themes": [
-    "Dominance",
-    "Submission",
-    "I dominate",
+    "Dominant",
+    "Submissive",
     "Jealousy",
     "Bath",
     "Exam / graduation",
@@ -820,7 +813,7 @@
    "themes": [
     "Possessive",
     "Jealousy",
-    "Dominance",
+    "Dominant",
     "Bath",
     "Massage"
    ],
@@ -843,8 +836,8 @@
     "Yaolan"
    ],
    "themes": [
-    "Dominance",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Mind break",
     "Possessive"
    ],
@@ -870,8 +863,8 @@
    "themes": [
     "Possessive",
     "Jealousy",
-    "Dominance",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Mind break"
    ],
    "summary": "Lowering the loop lets the husbands' perfection curdle toward madness while she torments them through a puppet and a Consulate lockdown ends with an exile in the Ganges."
@@ -953,8 +946,8 @@
     "Restraint",
     "Rescue",
     "Possessive",
-    "Dominance",
-    "Submission"
+    "Dominant",
+    "Submissive"
    ],
    "summary": "Debate over godhood turns to panic, capture, and rescue, ending with a twelfth Loom beacon and a proposal to transform all five of them."
   },
@@ -981,8 +974,7 @@
     "Breeding",
     "Lactation",
     "Possessive",
-    "Dominance",
-    "I dominate",
+    "Dominant",
     "Praise"
    ],
    "summary": "Transformed into new bodies, the four husbands each carry and bear an heir, and soul-shard rings bind the enlarged family."
@@ -1036,8 +1028,8 @@
    ],
    "themes": [
     "Possessive",
-    "Dominance",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Separation",
     "Reunion",
     "Stasis / freeze"
@@ -1081,7 +1073,7 @@
    ],
    "themes": [
     "Rescue",
-    "Dominance",
+    "Dominant",
     "Possessive"
    ],
    "summary": "A late-night summons leads through a key-holder's room into a non-existent fourth floor, a confrontation with echoes, and a narrow escape back to the dorms."
@@ -1128,7 +1120,7 @@
     "Gala",
     "Jealousy",
     "Possessive",
-    "Dominance",
+    "Dominant",
     "Restraint"
    ],
    "summary": "To survive the investigator's scrutiny she trains an empty pulse, builds a false core, adopts a frail wheelchair cover, and swaps a blood-key before a medical scan."
@@ -1151,8 +1143,8 @@
     "Rescue",
     "Restraint",
     "Possessive",
-    "Dominance",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Jealousy",
     "Wedding / marriage",
     "Confession"
@@ -1286,8 +1278,7 @@
     "Possessive",
     "Jealousy",
     "Wedding / marriage",
-    "Dominance",
-    "I dominate"
+    "Dominant"
    ],
    "summary": "Hidden listening ends in face-to-face disqualifications and a promising interview, then a Friday date escalates into sovereign severance and its aftermath."
   },
@@ -1313,9 +1304,8 @@
    "themes": [
     "Possessive",
     "Jealousy",
-    "Dominance",
-    "Submission",
-    "I'm submissive",
+    "Dominant",
+    "Submissive",
     "Confession",
     "Reunion"
    ],
@@ -1342,9 +1332,8 @@
     "Breeding",
     "Impregnation",
     "Possessive",
-    "Dominance",
-    "Submission",
-    "I'm submissive",
+    "Dominant",
+    "Submissive",
     "Jealousy",
     "Confession"
    ],
@@ -1401,8 +1390,7 @@
     "Jealousy",
     "Possessive",
     "Praise",
-    "Dominance",
-    "I dominate"
+    "Dominant"
    ],
    "summary": "A three-tailed mountain spirit grants a mountain heart, the weakest companion is empowered as lord of the tides, and a sub-basement map surfaces."
   },
@@ -1433,11 +1421,10 @@
     "Restraint",
     "Bath",
     "Possessive",
-    "Dominance",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Praise",
-    "Jealousy",
-    "I dominate"
+    "Jealousy"
    ],
    "summary": "A bathhouse trance-loom episode matures and restores her body before her other self intervenes and puts the hounds on a trial run."
   },
@@ -1464,8 +1451,7 @@
     "Jealousy",
     "Possessive",
     "Restraint",
-    "I dominate",
-    "Dominance",
+    "Dominant",
     "Tournament"
    ],
    "summary": "Arriving at the institute with her other self sparks twin-lovers rumours, a public betrothal hairpin, a bound-hands duel, and fall gala build-up."
@@ -1517,9 +1503,8 @@
     "Gala",
     "Possessive",
     "Praise",
-    "Dominance",
-    "I dominate",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Jealousy",
     "Bath",
     "Confession"
@@ -1550,8 +1535,8 @@
     "Confession",
     "Possessive",
     "Jealousy",
-    "Dominance",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Blindfold",
     "Wedding / marriage"
    ],
@@ -1579,7 +1564,7 @@
     "Rescue",
     "War / battle",
     "Possessive",
-    "Dominance"
+    "Dominant"
    ],
    "summary": "Infested loom roots and a mimic wearing her face precede an outside audit fleet being consumed and the earth gaining a core heart-storage."
   },
@@ -1602,8 +1587,7 @@
     "Cyprian"
    ],
    "themes": [
-    "I dominate",
-    "Dominance",
+    "Dominant",
     "Praise",
     "Jealousy",
     "Restraint",
@@ -1629,9 +1613,8 @@
     "Alaric"
    ],
    "themes": [
-    "Dominance",
-    "Submission",
-    "I'm submissive",
+    "Dominant",
+    "Submissive",
     "Possessive",
     "Praise",
     "Massage",
@@ -1661,12 +1644,11 @@
    ],
    "themes": [
     "Bath",
-    "Submission",
-    "I'm submissive",
+    "Submissive",
     "Possessive",
     "Praise",
     "Rescue",
-    "Dominance"
+    "Dominant"
    ],
    "summary": "Aftermath and corrections settle into class, an audit of her decentralised network, an arctic ping answered, and a parasite classmate devoured."
   },
@@ -1720,9 +1702,8 @@
     "Vance"
    ],
    "themes": [
-    "Dominance",
-    "I dominate",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Mind break",
     "Impregnation",
     "Jealousy",
@@ -1752,12 +1733,10 @@
     "Yaolan"
    ],
    "themes": [
-    "Dominance",
-    "I dominate",
+    "Dominant",
     "Possessive",
     "Jealousy",
-    "Submission",
-    "I'm submissive",
+    "Submissive",
     "Mind break",
     "Restraint",
     "Impregnation",
@@ -1787,8 +1766,8 @@
    "themes": [
     "Restraint",
     "Possessive",
-    "Dominance",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Mind break",
     "Jealousy"
    ],
@@ -1818,9 +1797,8 @@
    ],
    "themes": [
     "Bath",
-    "I dominate",
-    "Dominance",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Possessive",
     "Massage",
     "Jealousy",
@@ -1851,8 +1829,7 @@
    ],
    "themes": [
     "War / battle",
-    "Dominance",
-    "I dominate",
+    "Dominant",
     "Possessive",
     "Jealousy",
     "Separation"
@@ -1881,8 +1858,7 @@
    ],
    "themes": [
     "Coronation",
-    "Dominance",
-    "I dominate",
+    "Dominant",
     "Possessive",
     "Restraint",
     "Confession"
@@ -1986,9 +1962,8 @@
    ],
    "around": [],
    "themes": [
-    "Dominance",
-    "Submission",
-    "I'm submissive",
+    "Dominant",
+    "Submissive",
     "Restraint",
     "Separation",
     "Confession",
@@ -2114,7 +2089,7 @@
    "around": [],
    "themes": [
     "Praise",
-    "Dominance"
+    "Dominant"
    ],
    "summary": "Yunshu makes a grand entrance at court with her disciples, exposes and destroys the eunuch-mimic and two more infiltrators, then rewards the boys with a night-market outing."
   },
@@ -2396,7 +2371,7 @@
     "Bath",
     "Restraint",
     "Confession",
-    "I'm submissive"
+    "Submissive"
    ],
    "summary": "Returning after seven years to grown disciples, Yunshu is courted by all seven men, deflects them through a hot-springs trip, and is finally collared and kept in a domestic prison when she tries to leave."
   },
@@ -2480,7 +2455,7 @@
     "Wen"
    ],
    "themes": [
-    "I dominate",
+    "Dominant",
     "War / battle",
     "Bath",
     "Restraint",
@@ -2568,7 +2543,7 @@
     "Possessive",
     "Restraint",
     "Separation",
-    "I dominate"
+    "Dominant"
    ],
    "summary": "In an amnesiac high-fantasy roleplay, Yunshu flees a cathedral order's possessive pillars, finds shelter with an imperial envoy, and publicly humiliates her pursuers at the palace gates."
   },
@@ -2595,7 +2570,7 @@
     "Bath",
     "Restraint",
     "Praise",
-    "I dominate"
+    "Dominant"
    ],
    "summary": "Yunshu reconciles with three of the pillars, tries the fourth before the High Court, negotiates with a western architect over dangerous suturing technology, and ends the simulation on a high note."
   },
@@ -2967,9 +2942,8 @@
     "Possessive",
     "Jealousy",
     "Praise",
-    "Dominance",
-    "Submission",
-    "I'm submissive"
+    "Dominant",
+    "Submissive"
    ],
    "summary": "The sentence ends and the six take Yunshu to the Year 81 dinner as a woman rather than a goddess, and the Metronome's arrival raises a return she chooses to postpone."
   },
@@ -3028,7 +3002,7 @@
    "themes": [
     "Possessive",
     "Jealousy",
-    "Dominance",
+    "Dominant",
     "Bath",
     "Separation"
    ],
@@ -3122,8 +3096,7 @@
     "Praise",
     "Possessive",
     "Jealousy",
-    "I dominate",
-    "Dominance"
+    "Dominant"
    ],
    "summary": "After a bath and seven-day sleep Yunshu tours the restored valley incognito, drafts protective law, names the first valley-born child, and leads a wolf-form chase back to the nest."
   },
@@ -3246,10 +3219,8 @@
     "Bath",
     "Possessive",
     "Praise",
-    "Dominance",
-    "Submission",
-    "I'm submissive",
-    "I dominate"
+    "Dominant",
+    "Submissive"
    ],
    "summary": "Hot springs and a returning memory drip lead into super-limpet governance, with Yunshu clinging to the six while still trying to work."
   },
@@ -3277,10 +3248,8 @@
    "around": [],
    "themes": [
     "Possessive",
-    "Dominance",
-    "Submission",
-    "I dominate",
-    "I'm submissive",
+    "Dominant",
+    "Submissive",
     "Praise",
     "Bath",
     "Mind break"
@@ -3312,9 +3281,8 @@
    "themes": [
     "Restraint",
     "Possessive",
-    "Dominance",
-    "Submission",
-    "I'm submissive",
+    "Dominant",
+    "Submissive",
     "Mind break",
     "Praise"
    ],
@@ -3346,9 +3314,8 @@
    ],
    "themes": [
     "Restraint",
-    "Dominance",
-    "Submission",
-    "I'm submissive",
+    "Dominant",
+    "Submissive",
     "Mind break",
     "Separation",
     "Rescue"
@@ -3410,8 +3377,7 @@
    ],
    "themes": [
     "Rescue",
-    "I dominate",
-    "Dominance",
+    "Dominant",
     "Coronation",
     "Separation"
    ],
@@ -3482,9 +3448,8 @@
    ],
    "themes": [
     "Rescue",
-    "I dominate",
-    "Dominance",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Restraint",
     "Possessive",
     "Confession"
@@ -4207,7 +4172,7 @@
     "Possessive",
     "Separation",
     "Confession",
-    "Dominance"
+    "Dominant"
    ],
    "summary": "Over three years of travel, wind-corridor proposals, and opening the pavilion to the public while the pack builds institutional and magical power, the marriage announcement finally goes out, suitors are sorted, she clarifies the real reason for the freeze, and she beats down four of the pack in person."
   },
@@ -4231,7 +4196,7 @@
     "Hadrian"
    ],
    "themes": [
-    "I dominate",
+    "Dominant",
     "Praise",
     "Wedding / marriage",
     "War / battle",
@@ -4263,10 +4228,10 @@
     "Reunion",
     "First time",
     "Praise",
-    "Submission",
+    "Submissive",
     "Possessive",
     "Confession",
-    "Dominance",
+    "Dominant",
     "Pregnancy",
     "Bath"
    ],
@@ -4294,8 +4259,8 @@
     "Dara"
    ],
    "themes": [
-    "Dominance",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Pregnancy",
     "Impregnation",
     "Possessive",
@@ -4421,7 +4386,7 @@
     "Separation",
     "Praise",
     "Stasis / freeze",
-    "Submission"
+    "Submissive"
    ],
    "summary": "Recognition of her husbands deepens through baths, gifts, and another rescue before she reclaims her full wind authority and their wedding trauma resurfaces; after the hunt, the husbands quietly clear the western border of targets and tighten an invisible perimeter around their amnesiac, pregnant wife. A playful morning of wind-made music gives way to affection, a heat-like crisis and a long explicit night and day in the nest, then a pampered montage; when her parents see how far the pregnancy has advanced and her compliance cracks, she bolts for the window and the open sky."
   },
@@ -4475,7 +4440,7 @@
    "themes": [
     "Pregnancy",
     "Confession",
-    "I dominate",
+    "Dominant",
     "Separation",
     "Rescue"
    ],
@@ -4561,7 +4526,7 @@
    ],
    "themes": [
     "Pregnancy",
-    "I dominate",
+    "Dominant",
     "Confession",
     "Praise",
     "Possessive"
@@ -4676,9 +4641,8 @@
     "Confession",
     "Possessive",
     "Pregnancy",
-    "Dominance",
-    "Submission",
-    "I'm submissive",
+    "Dominant",
+    "Submissive",
     "Mind break",
     "Rescue"
    ],
@@ -4743,7 +4707,7 @@
     "Milking",
     "Possessive",
     "Festival",
-    "I dominate"
+    "Dominant"
    ],
    "summary": "A family dinner and a daughter's birth lead to a postpartum milk rotation, a restored baseline, and a women-only dance hall opening whose scandalous reveal the husbands watch from a window."
   },
@@ -4772,9 +4736,8 @@
     "Pregnancy",
     "Lactation",
     "Milking",
-    "Dominance",
-    "Submission",
-    "I'm submissive",
+    "Dominant",
+    "Submissive",
     "Mind break",
     "Confession"
    ],
@@ -4797,9 +4760,8 @@
    ],
    "around": [],
    "themes": [
-    "Dominance",
-    "Submission",
-    "I'm submissive",
+    "Dominant",
+    "Submissive",
     "Mind break",
     "Pregnancy",
     "Lactation",
@@ -4838,8 +4800,8 @@
     "Possessive",
     "Jealousy",
     "Pregnancy",
-    "Dominance",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Mind break",
     "Reunion"
    ],
@@ -4897,8 +4859,7 @@
     "Bath",
     "Pregnancy",
     "Possessive",
-    "Dominance",
-    "I dominate",
+    "Dominant",
     "Jealousy"
    ],
    "summary": "A pregnant beast hunt and fierce kiss lead to bath teasing and sleep, then morning keystone banter escalates into a scheduled post-birth marathon threat."
@@ -4923,9 +4884,8 @@
     "Pregnancy",
     "Breeding",
     "Possessive",
-    "Dominance",
-    "Submission",
-    "I'm submissive",
+    "Dominant",
+    "Submissive",
     "Mind break",
     "Lactation",
     "Milking",
@@ -4961,8 +4921,8 @@
     "Breeding",
     "Impregnation",
     "Pregnancy",
-    "I dominate",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Praise",
     "Separation"
    ],
@@ -4989,9 +4949,8 @@
     "Pregnancy",
     "Possessive",
     "Praise",
-    "Dominance",
-    "Submission",
-    "I'm submissive",
+    "Dominant",
+    "Submissive",
     "Mind break",
     "Jealousy"
    ],
@@ -5022,10 +4981,9 @@
     "Possessive",
     "Praise",
     "Massage",
-    "Submission",
-    "I'm submissive",
+    "Submissive",
     "Mind break",
-    "Dominance",
+    "Dominant",
     "Pregnancy"
    ],
    "summary": "A secret assassination request reveals a trafficking cult targeting women; a discreet killing and barge rescue follow, the consorts learn the truth on her return, and a joint assault frees more captives, after which total obedience, praise, and massage turn into a slow claiming, morning reconciliation, and a market outing with all six wives."
@@ -5052,8 +5010,8 @@
     "First time",
     "Breeding",
     "Impregnation",
-    "I dominate",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Praise",
     "Confession"
    ],
@@ -5087,12 +5045,12 @@
     "Pregnancy",
     "Confession",
     "Possessive",
-    "I dominate",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Separation",
     "Wedding / marriage"
    ],
-   "summary": "Tailored first nights follow for the remaining four wives — blindfolded worship, a restrained hunt, a wolf-eared bath hunt, and a forced-marriage audit ending in a rare love confession — but the tenderness shown only to female forms curdles into disgust, a hollow male performance, an audit audience, and a confrontation over the resulting pregnancies."
+   "summary": "Tailored first nights follow for the remaining four wives \u2014 blindfolded worship, a restrained hunt, a wolf-eared bath hunt, and a forced-marriage audit ending in a rare love confession \u2014 but the tenderness shown only to female forms curdles into disgust, a hollow male performance, an audit audience, and a confrontation over the resulting pregnancies."
   },
   {
    "lifetime": "Aetheris",
@@ -5170,9 +5128,8 @@
     "Lactation",
     "Milking",
     "Possessive",
-    "Dominance",
-    "Submission",
-    "I'm submissive",
+    "Dominant",
+    "Submissive",
     "Mind break",
     "Praise"
    ],
@@ -5195,9 +5152,8 @@
    ],
    "around": [],
    "themes": [
-    "Dominance",
-    "I dominate",
-    "Submission",
+    "Dominant",
+    "Submissive",
     "Lactation",
     "Milking",
     "Mind break",

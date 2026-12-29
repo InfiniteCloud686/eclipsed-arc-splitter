@@ -17,7 +17,7 @@
   ],
   "themes": [
    "Possessive",
-   "Dominance"
+   "Dominant"
   ],
   "note": "missed"
  },
@@ -147,9 +147,8 @@
    "Breeding",
    "Impregnation",
    "Possessive",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break"
   ],
   "note": "Candidates 0-3 merged; continuous first encounter through mark aftermath."
@@ -172,9 +171,8 @@
   "themes": [
    "Breeding",
    "Possessive",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break"
   ],
   "note": "Candidate 4; next-morning continuation, separate wake-up scene."
@@ -198,13 +196,12 @@
   "themes": [
    "Breeding",
    "Confession",
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Impregnation",
    "Mind break",
    "Possessive",
-   "Pregnancy",
-   "Submission"
+   "Pregnancy"
   ],
   "note": "boundary correction: labeled 12293-12920 cut short before post-scene pregnancy talk and formal courtship ask"
  },
@@ -227,13 +224,11 @@
   "themes": [
    "Breeding",
    "Pregnancy",
-   "Dominance",
-   "I dominate",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Possessive",
-   "Restraint",
-   "Submission"
+   "Restraint"
   ],
   "note": "boundary correction: labeled 14761-15249 cut short; bed dominance struggle and consummation continue"
  },
@@ -255,7 +250,7 @@
   "themes": [
    "Possessive",
    "Jealousy",
-   "Dominance"
+   "Dominant"
   ],
   "note": "missed"
  },
@@ -277,9 +272,8 @@
   "around": [],
   "themes": [
    "Breeding",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Possessive"
   ],
@@ -302,11 +296,10 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
-   "Possessive",
-   "Submission"
+   "Possessive"
   ],
   "note": "boundary correction: labeled 22201-22537 cut short; market teasing, possessive chase and pin lead in"
  },
@@ -329,12 +322,11 @@
   "themes": [
    "Bath",
    "Breeding",
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Impregnation",
    "Mind break",
-   "Possessive",
-   "Submission"
+   "Possessive"
   ],
   "note": "boundary correction: labeled 22630-22976 cut short before morning-after carrying and teasing"
  },
@@ -398,7 +390,7 @@
   "themes": [
    "Wedding / marriage",
    "Possessive",
-   "Dominance",
+   "Dominant",
    "Separation"
   ],
   "note": "missed"
@@ -442,13 +434,12 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "Mind break",
    "Possessive",
    "Praise",
    "Restraint",
-   "Submission"
+   "Submissive"
   ],
   "note": "boundary correction: labeled 28401-29780 cut short before collar conditioning and mirror aftermath"
  },
@@ -472,7 +463,7 @@
   "themes": [
    "Jealousy",
    "Possessive",
-   "I dominate",
+   "Dominant",
    "Pregnancy",
    "Praise"
   ],
@@ -495,8 +486,7 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "Possessive",
    "Restraint"
   ],
@@ -519,8 +509,7 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "Mind break",
    "Restraint",
    "Praise",
@@ -547,8 +536,8 @@
    "Julian"
   ],
   "themes": [
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Jealousy",
    "Possessive",
    "Restraint"
@@ -594,7 +583,7 @@
   "around": [],
   "themes": [
    "Possessive",
-   "Dominance"
+   "Dominant"
   ],
   "note": "missed"
  },
@@ -640,7 +629,7 @@
   "themes": [
    "Jealousy",
    "Possessive",
-   "Submission"
+   "Submissive"
   ],
   "note": "missed"
  },
@@ -664,7 +653,7 @@
   "themes": [
    "Possessive",
    "Jealousy",
-   "Dominance"
+   "Dominant"
   ],
   "note": "missed"
  },
@@ -732,14 +721,13 @@
    "Silas"
   ],
   "themes": [
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Impregnation",
    "Mind break",
    "Possessive",
    "Praise",
-   "Pregnancy",
-   "Submission"
+   "Pregnancy"
   ],
   "note": "boundary correction: labeled 46580-46946 cut short; conditioning, library conception and rejection continue"
  },
@@ -762,13 +750,12 @@
   "around": [],
   "themes": [
    "Breeding",
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Jealousy",
    "Mind break",
    "Possessive",
-   "Restraint",
-   "Submission"
+   "Restraint"
   ],
   "note": "boundary correction: labeled 48299-49037 cut short before marks, aftermath teasing and planetary fallout talk"
  },
@@ -789,12 +776,11 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Possessive",
-   "Restraint",
-   "Submission"
+   "Restraint"
   ],
   "note": "boundary correction: labeled 49616-49714 cut short; balcony possessive prelude leads in"
  },
@@ -817,8 +803,8 @@
   "themes": [
    "Possessive",
    "Jealousy",
-   "Submission",
-   "I dominate"
+   "Submissive",
+   "Dominant"
   ],
   "note": "missed"
  },
@@ -840,9 +826,8 @@
   ],
   "around": [],
   "themes": [
-   "I dominate",
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Praise",
    "Restraint",
    "Possessive",
@@ -869,13 +854,12 @@
   "around": [],
   "themes": [
    "Breeding",
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Impregnation",
    "Mind break",
    "Possessive",
-   "Restraint",
-   "Submission"
+   "Restraint"
   ],
   "note": "boundary correction: labeled 51860-52467 cut short; chained calibration and mark purge continue"
  },
@@ -897,8 +881,7 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "Possessive",
    "Jealousy",
    "Praise"
@@ -925,7 +908,7 @@
   "themes": [
    "Possessive",
    "Jealousy",
-   "Submission",
+   "Submissive",
    "Separation"
   ],
   "note": "missed"
@@ -972,8 +955,7 @@
   "around": [],
   "themes": [
    "Possessive",
-   "Dominance",
-   "I dominate"
+   "Dominant"
   ],
   "note": "Candidate 25; possessive courtship intensification, not explicit on page."
  },
@@ -996,8 +978,7 @@
   "around": [],
   "themes": [
    "Pregnancy",
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "Impregnation",
    "Jealousy",
    "Massage",
@@ -1005,7 +986,7 @@
    "Possessive",
    "Praise",
    "Reunion",
-   "Submission"
+   "Submissive"
   ],
   "note": "boundary correction: labeled slices 56242-56444 and 57047-57087 cut short; chase, collar penalty, lap scenes and dual impregnation/pregnancy saturation form one arc"
  },
@@ -1029,8 +1010,7 @@
   "themes": [
    "Lactation",
    "Milking",
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "Mind break",
    "Bath",
    "Jealousy"
@@ -1057,7 +1037,7 @@
    "Possessive",
    "Jealousy",
    "Confession",
-   "Dominance"
+   "Dominant"
   ],
   "note": "missed"
  },
@@ -1085,15 +1065,14 @@
   "themes": [
    "Breeding",
    "Pregnancy",
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Impregnation",
    "Lactation",
    "Milking",
    "Mind break",
    "Possessive",
-   "Restraint",
-   "Submission"
+   "Restraint"
   ],
   "note": "boundary correction: labeled 58161-58958 cut short before sober pregnant aftermath and separation decision"
  },
@@ -1141,13 +1120,12 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "Mind break",
    "Possessive",
    "Praise",
    "Restraint",
-   "Submission"
+   "Submissive"
   ],
   "note": "boundary correction: labeled 62714-63005 cut short; kitchen continuation follows"
  },
@@ -1171,13 +1149,12 @@
    "Leo II"
   ],
   "themes": [
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "Jealousy",
    "Mind break",
    "Possessive",
    "Restraint",
-   "Submission"
+   "Submissive"
   ],
   "note": "boundary correction: labeled 63445-63680 cut short at both ends"
  },
@@ -1248,11 +1225,10 @@
   ],
   "themes": [
    "Bath",
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "Jealousy",
    "Possessive",
-   "Submission",
+   "Submissive",
    "Wedding / marriage"
   ],
   "note": "boundary correction: labeled 66827-67345 cut short; kiss and possessive prelude lead in"
@@ -1276,14 +1252,12 @@
   "around": [],
   "themes": [
    "Breeding",
-   "Dominance",
-   "I dominate",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Jealousy",
    "Mind break",
    "Possessive",
-   "Restraint",
-   "Submission"
+   "Restraint"
   ],
   "note": "Candidates 33-34 merged; relic imprint fixation, submission reversal, second partner pulled in, degradation and final drain."
  },
@@ -1411,7 +1385,7 @@
   "around": [],
   "themes": [
    "Possessive",
-   "Dominance",
+   "Dominant",
    "Reunion"
   ],
   "note": "missed"
@@ -1436,7 +1410,7 @@
    "Silas"
   ],
   "themes": [
-   "Dominance",
+   "Dominant",
    "Mind break",
    "Possessive",
    "Rescue",
@@ -1515,8 +1489,8 @@
   "around": [],
   "themes": [
    "Possessive",
-   "Dominance",
-   "Submission"
+   "Dominant",
+   "Submissive"
   ],
   "note": "Missed; pleasure-frequency sync with all four, kissing and tangled sensory overload in terrace nest; no explicit act described."
  },
@@ -1566,9 +1540,8 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "I dominate",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Possessive",
    "Mind break"
   ],
@@ -1596,8 +1569,7 @@
   "themes": [
    "Jealousy",
    "Possessive",
-   "Dominance",
-   "I dominate"
+   "Dominant"
   ],
   "note": "Missed; after penance she considers choosing one, jaw/collar touching, hunger and jealousy among four; stops before younger-version audit segment, which is excluded."
  },
@@ -1651,12 +1623,11 @@
    "Zala"
   ],
   "themes": [
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "Possessive",
    "Reunion",
    "Separation",
-   "Submission",
+   "Submissive",
    "Wedding / marriage"
   ],
   "note": "CORRECTED wider end for existing label 81529-81710; adds slipping out before illusion breaks, grief avatar, and unlocking his memories of the night."
@@ -1682,9 +1653,8 @@
    "Bishop"
   ],
   "themes": [
-   "Dominance",
-   "I dominate",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Jealousy",
    "Possessive"
   ],
@@ -1711,9 +1681,8 @@
   "around": [],
   "themes": [
    "Possessive",
-   "Dominance",
-   "I dominate",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Praise"
   ],
@@ -1740,9 +1709,8 @@
    "Aurelius"
   ],
   "themes": [
-   "Dominance",
-   "I dominate",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Possessive",
    "Jealousy",
    "Bath",
@@ -1773,7 +1741,7 @@
   "themes": [
    "Possessive",
    "Jealousy",
-   "Submission",
+   "Submissive",
    "Separation"
   ],
   "note": "Missed; aftermath suffering through bond while she ignores them for guests/children, metaphor fable as audit, they rot in garden overnight. Children present only in nonsexual family framing."
@@ -1799,9 +1767,8 @@
    "Dara"
   ],
   "themes": [
-   "Dominance",
-   "I dominate",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Massage",
    "Jealousy",
    "Possessive"
@@ -1830,8 +1797,8 @@
   "themes": [
    "Possessive",
    "Jealousy",
-   "Submission",
-   "Dominance"
+   "Submissive",
+   "Dominant"
   ],
   "note": "Missed; reward night in grove, husbands rotate/switch while she is mentally elsewhere, suspicion distracted by manufactured vulnerability and kiss."
  },
@@ -1857,8 +1824,7 @@
    "Possessive",
    "Jealousy",
    "Bath",
-   "Submission",
-   "I'm submissive",
+   "Submissive",
    "Restraint"
   ],
   "note": "Missed; age/teasing challenge, pink-hanfu chase through spire and roof jump, hunt and capture in oasis, carried back, zero-point bath night implied in blur, morning mistake."
@@ -1914,15 +1880,14 @@
   "around": [],
   "themes": [
    "Bath",
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "Jealousy",
    "Milking",
    "Mind break",
    "Possessive",
    "Praise",
    "Restraint",
-   "Submission"
+   "Submissive"
   ],
   "note": "CORRECTED wider start for existing label 87281-87764; adds performance-review summons and explicit invitation/tension before baths."
  },
@@ -1949,9 +1914,8 @@
    "Impregnation",
    "Pregnancy",
    "Breeding",
-   "Dominance",
-   "I dominate",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Jealousy",
    "Possessive",
    "Mind break",
@@ -2003,7 +1967,7 @@
   "themes": [
    "Pregnancy",
    "Possessive",
-   "Submission"
+   "Submissive"
   ],
   "note": "Missed; she floods sync, reads each husband's deepest possessive desire, wakes them and they affirm keeping pregnancies as ownership/collar."
  },
@@ -2028,9 +1992,8 @@
   "around": [],
   "themes": [
    "Pregnancy",
-   "Dominance",
-   "I dominate",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Jealousy",
    "Possessive",
    "Praise",
@@ -2140,8 +2103,8 @@
   "themes": [
    "Jealousy",
    "Possessive",
-   "Dominance",
-   "Submission"
+   "Dominant",
+   "Submissive"
   ],
   "note": "Missed; dynasty/stallion joke exposed, husbands pin/tease her in bed, wrists pinned and tryst anticipation before observer interrupts."
  },
@@ -2192,9 +2155,8 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Possessive",
    "Restraint",
    "Jealousy"
@@ -2221,9 +2183,8 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Possessive",
    "Restraint",
    "Jealousy"
@@ -2251,11 +2212,10 @@
   "around": [],
   "themes": [
    "Blindfold",
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Possessive",
-   "Restraint",
-   "Submission"
+   "Restraint"
   ],
   "note": "Candidate 39; gender-flipped blindfold chase reverses into her submission to all four; explicit, ends morning after in the wrecked library."
  },
@@ -2282,12 +2242,11 @@
    "Lyra"
   ],
   "themes": [
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Jealousy",
    "Possessive",
-   "Restraint",
-   "Submission"
+   "Restraint"
   ],
   "note": "CORRECTED wider start for existing label 93621-93833; adds male-form flirting with aide before delegates, husbands' jealous reveal and claim that triggers flight."
  },
@@ -2339,9 +2298,8 @@
   ],
   "themes": [
    "Exam / graduation",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Possessive",
    "Praise"
   ],
@@ -2369,7 +2327,7 @@
    "Jealousy",
    "Possessive",
    "Confession",
-   "Dominance"
+   "Dominant"
   ],
   "note": "Missed; lunar wine in nesting bed, older husbands renamed, past-fling revelation and ancestral jealousy, lap/crawl teasing, wine kiss, possessive reaction to universal-love claim. Kaelen/Cyprian are Vane/Aurelius."
  },
@@ -2391,9 +2349,8 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "I dominate",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Separation",
    "Possessive"
   ],
@@ -2422,8 +2379,8 @@
   ],
   "themes": [
    "Possessive",
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Confession"
   ],
   "note": "Missed; comfort in male self, hand-holding/embrace, then exploring own body from other gender perspective, binary sync night and morning pin/kiss."
@@ -2453,8 +2410,8 @@
    "Possessive",
    "Jealousy",
    "Bath",
-   "Dominance",
-   "Submission"
+   "Dominant",
+   "Submissive"
   ],
   "note": "Missed; husbands witness commander/mother possessive display, sanctuary intimacy, evening self-indulgence and binary playground bath/mirrored forms."
  },
@@ -2509,8 +2466,8 @@
   "themes": [
    "Possessive",
    "Jealousy",
-   "Dominance",
-   "Submission"
+   "Dominant",
+   "Submissive"
   ],
   "note": "Missed; commander shows off mother on oasis date, erotic kiss before husbands, library-door intimacy after, city walk and oasis feedback."
  },
@@ -2565,9 +2522,8 @@
   "around": [],
   "themes": [
    "Possessive",
-   "Dominance",
-   "I dominate",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Restraint",
    "Jealousy",
    "Reunion"
@@ -2595,8 +2551,8 @@
   "around": [],
   "themes": [
    "Possessive",
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Jealousy",
    "Gala"
   ],
@@ -2623,8 +2579,8 @@
   "around": [],
   "themes": [
    "Possessive",
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Jealousy",
    "Praise",
    "Confession"
@@ -2686,7 +2642,7 @@
    "Restraint",
    "Mind break",
    "Rescue",
-   "Dominance"
+   "Dominant"
   ],
   "note": "Missed; commander catches yandere virus, pins husbands, mental siege/quarantine, seductive gambit embrace, heir rescue and exorcism/re-sync."
  },
@@ -2713,8 +2669,8 @@
   "themes": [
    "Possessive",
    "Reunion",
-   "Dominance",
-   "Submission"
+   "Dominant",
+   "Submissive"
   ],
   "note": "Missed; purer peace vow, private farewell lesson, all five husbands plus commander linked in blissful night circuit, morning council."
  },
@@ -2767,7 +2723,7 @@
    "Gala",
    "Jealousy",
    "Possessive",
-   "Dominance"
+   "Dominant"
   ],
   "note": "Missed; dance on escort's arm, boudoir confrontation, held in arms and shadow-grafting aftermath; teasing/possessive, not explicit."
  },
@@ -2792,8 +2748,8 @@
   ],
   "themes": [
    "Possessive",
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Restraint",
    "Rescue",
    "Jealousy",
@@ -2849,7 +2805,7 @@
    "Possessive",
    "Wedding / marriage",
    "Bath",
-   "Dominance"
+   "Dominant"
   ],
   "note": "Missed; cheek kiss fallout, night collar confrontation, accidental engagement talk and shower-door teasing; not explicit."
  },
@@ -3022,7 +2978,7 @@
    "Silas"
   ],
   "themes": [
-   "Dominance",
+   "Dominant",
    "Gala",
    "Jealousy",
    "Possessive"
@@ -3050,11 +3006,11 @@
    "Leo"
   ],
   "themes": [
-   "Dominance",
+   "Dominant",
    "Gala",
    "Jealousy",
    "Possessive",
-   "Submission"
+   "Submissive"
   ],
   "note": "Candidate 42; she hides in her escort's arms to break the audit stone, jealous rivals leave claiming marks, retreat through the VIP room to transport; teasing/possessive, not explicit."
  },
@@ -3106,8 +3062,7 @@
   ],
   "themes": [
    "Confession",
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "Jealousy",
    "Possessive",
    "Wedding / marriage"
@@ -3180,11 +3135,10 @@
   ],
   "themes": [
    "Confession",
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Jealousy",
-   "Possessive",
-   "Submission"
+   "Possessive"
   ],
   "note": "Corrected wider start (was 113937-114117); gate distress, hug and steaming lounge confrontation lead directly into labeled making-out scene."
  },
@@ -3231,11 +3185,10 @@
   ],
   "themes": [
    "Confession",
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Jealousy",
-   "Possessive",
-   "Submission"
+   "Possessive"
   ],
   "note": "Candidate 45; possessive teasing escalates to pinned making out, interrupted by Leo; not explicit."
  },
@@ -3288,13 +3241,11 @@
   "themes": [
    "Breeding",
    "Confession",
-   "Dominance",
+   "Dominant",
    "First time",
-   "I dominate",
-   "I'm submissive",
+   "Submissive",
    "Impregnation",
-   "Possessive",
-   "Submission"
+   "Possessive"
   ],
   "note": "Candidates 46-47 merged; one continuous first-time scene, adult (twenty-four stated), his memories return mid-scene, ends in sleep with bond reaction from the others."
  },
@@ -3321,11 +3272,10 @@
   ],
   "themes": [
    "Confession",
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Jealousy",
-   "Possessive",
-   "Submission"
+   "Possessive"
   ],
   "note": "Candidate 48; separate morning scene after sleep, jealousy through the bond, second round, ends in sleep."
  },
@@ -3351,9 +3301,8 @@
   "themes": [
    "Jealousy",
    "Possessive",
-   "Dominance",
-   "Submission",
-   "I'm submissive"
+   "Dominant",
+   "Submissive"
   ],
   "note": "Missed; amnesiac student summoned, scent/jealousy interrogation, remembered kiss, rivals fight over her."
  },
@@ -3434,8 +3383,7 @@
   "around": [],
   "themes": [
    "Bath",
-   "I dominate",
-   "Dominance",
+   "Dominant",
    "Possessive",
    "Jealousy",
    "Praise"
@@ -3489,8 +3437,7 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "Jealousy",
    "Possessive",
    "Praise"
@@ -3522,16 +3469,15 @@
   "themes": [
    "Bath",
    "Breeding",
-   "Dominance",
+   "Dominant",
    "First time",
-   "I'm submissive",
+   "Submissive",
    "Impregnation",
    "Mind break",
    "Possessive",
    "Praise",
    "Pregnancy",
-   "Restraint",
-   "Submission"
+   "Restraint"
   ],
   "note": "Candidate 51; wishes lead to explicit group sleepover with trance framing, distension/maturation and bathhouse grooming, flight and Commander scolding aftermath; pregnancy is visual/simulated, not confirmed actual."
  },
@@ -3558,11 +3504,11 @@
    "Silas"
   ],
   "themes": [
-   "Dominance",
+   "Dominant",
    "Jealousy",
    "Possessive",
    "Praise",
-   "Submission"
+   "Submissive"
   ],
   "note": "Corrected wider end (was 123084-123347); kiss with commander-self, control/fertility talk and terrace trial of jealous rivals continue same scene."
  },
@@ -3592,7 +3538,7 @@
    "Jealousy",
    "Possessive",
    "Restraint",
-   "I dominate"
+   "Dominant"
   ],
   "note": "Missed; student and mirror-self courtship rumors, library betrothal pin, wedding robes, tied-hands arena send-off and intimate unbinding."
  },
@@ -3648,12 +3594,11 @@
    "Yunqi"
   ],
   "themes": [
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "Jealousy",
    "Possessive",
    "Praise",
-   "Submission"
+   "Submissive"
   ],
   "note": "Corrected wider end (was 125372-125865); morning-after tangle and possessive privacy talk are the scene aftermath."
  },
@@ -3680,8 +3625,7 @@
    "Gala",
    "Jealousy",
    "Possessive",
-   "Dominance",
-   "I dominate"
+   "Dominant"
   ],
   "note": "Missed; gala entrance and dances, jealous handoffs, rivals compete to help her out of wedding robes."
  },
@@ -3708,11 +3652,10 @@
   ],
   "themes": [
    "Bath",
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Jealousy",
-   "Possessive",
-   "Submission"
+   "Possessive"
   ],
   "note": "Corrected wider both ends (was 126802-127066); innocent sleepover escalation the night before and carry/bath aftercare after are same continuous arc."
  },
@@ -3764,9 +3707,8 @@
    "Lyra"
   ],
   "themes": [
-   "I dominate",
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Possessive",
    "Blindfold",
    "Wedding / marriage"
@@ -3797,7 +3739,7 @@
   "themes": [
    "Jealousy",
    "Possessive",
-   "Dominance"
+   "Dominant"
   ],
   "note": "Missed; explicit private grotto romp watched and interrupted by jealous rival, predator clash."
  },
@@ -3821,9 +3763,8 @@
    "Yunqi"
   ],
   "themes": [
-   "Dominance",
+   "Dominant",
    "Exam / graduation",
-   "I dominate",
    "Jealousy",
    "Praise"
   ],
@@ -3849,8 +3790,7 @@
   ],
   "themes": [
    "Restraint",
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "Possessive",
    "Praise"
   ],
@@ -3878,13 +3818,12 @@
    "Silas"
   ],
   "themes": [
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Jealousy",
    "Massage",
    "Possessive",
-   "Praise",
-   "Submission"
+   "Praise"
   ],
   "note": "Corrected wider end (was 130569-133246); aftercare, cheek kiss, jealous mirror-self lap/massage and purring settle continue past labeled end, before class resumes."
  },
@@ -3909,8 +3848,7 @@
   ],
   "themes": [
    "Bath",
-   "Submission",
-   "I'm submissive",
+   "Submissive",
    "Possessive",
    "Praise",
    "Rescue"
@@ -3969,12 +3907,11 @@
    "Yunling"
   ],
   "themes": [
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "Impregnation",
    "Jealousy",
    "Mind break",
-   "Submission"
+   "Submissive"
   ],
   "note": "Corrected wider start (was 137964-139202); picnic snuggle and initiation teasing lead directly into labeled conquest."
  },
@@ -4003,7 +3940,7 @@
    "Yunqi"
   ],
   "themes": [
-   "Dominance",
+   "Dominant",
    "Jealousy",
    "Possessive"
   ],
@@ -4032,7 +3969,7 @@
   ],
   "themes": [
    "Possessive",
-   "Dominance",
+   "Dominant",
    "Jealousy"
   ],
   "note": "Teasing/provocation, not explicit within bounds."
@@ -4061,12 +3998,11 @@
    "Yunling"
   ],
   "themes": [
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Possessive",
-   "Restraint",
-   "Submission"
+   "Restraint"
   ],
   "note": "Corrected wider both ends (was 140853-142812); den-building and patient possessive waiting before, wolves invited in and trial bargain after, are same continuous scene."
  },
@@ -4095,8 +4031,8 @@
   "themes": [
    "Restraint",
    "Possessive",
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Jealousy"
   ],
@@ -4126,9 +4062,8 @@
   "around": [],
   "themes": [
    "Bath",
-   "I dominate",
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Possessive",
    "Massage"
   ],
@@ -4158,9 +4093,8 @@
   ],
   "around": [],
   "themes": [
-   "I dominate",
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Possessive",
    "Jealousy"
   ],
@@ -4188,9 +4122,8 @@
    "Yunqi"
   ],
   "themes": [
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Restraint"
   ],
   "note": "Missed; planned priest/novice amnesia roleplay, kneeling discipline, close touching and tea; power-imbalance tension, not explicit, she dislikes the cruelty turn."
@@ -4357,7 +4290,7 @@
   "themes": [
    "Bath",
    "Possessive",
-   "Dominance"
+   "Dominant"
   ],
   "note": "Adult disciples; teasing/tension, no explicit act in bounds."
  },
@@ -4382,9 +4315,8 @@
   "themes": [
    "Restraint",
    "Possessive",
-   "Dominance",
-   "Submission",
-   "I'm submissive"
+   "Dominant",
+   "Submissive"
   ],
   "title": "Cloud Escape to Collar",
   "types": [
@@ -4493,9 +4425,8 @@
    "Breeding",
    "Impregnation",
    "Possessive",
-   "Dominance",
-   "Submission",
-   "I'm submissive"
+   "Dominant",
+   "Submissive"
   ],
   "title": "Heat Nest, First Claims",
   "types": [
@@ -4523,9 +4454,8 @@
   "themes": [
    "Mind break",
    "Breeding",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Restraint",
    "Bath"
   ],
@@ -4555,9 +4485,8 @@
   "themes": [
    "Restraint",
    "Possessive",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Bath"
   ],
   "title": "Kept Fox, Leash and Rewards",
@@ -4636,8 +4565,7 @@
   "note": "Alternate-version teasing activation and hand-off; hunger transferred, no explicit act in bounds.",
   "startLine": 163298,
   "themes": [
-   "I dominate",
-   "Dominance",
+   "Dominant",
    "Possessive"
   ],
   "title": "Activating the Shadow, Hand-Off",
@@ -4663,8 +4591,7 @@
   "note": "Male commander form; dominance display and terror-attraction from adult disciples.",
   "startLine": 163458,
   "themes": [
-   "I dominate",
-   "Dominance",
+   "Dominant",
    "Possessive"
   ],
   "title": "Wolf Commander, Terrified Attraction",
@@ -4691,8 +4618,7 @@
   "themes": [
    "Bath",
    "Pregnancy",
-   "I dominate",
-   "Dominance"
+   "Dominant"
   ],
   "title": "Commander's Bath, Pregnant Fox",
   "types": [
@@ -4722,8 +4648,7 @@
    "Alaric"
   ],
   "themes": [
-   "I dominate",
-   "Dominance",
+   "Dominant",
    "Praise"
   ],
   "note": "Provocative dance/teasing."
@@ -4750,8 +4675,7 @@
    "Cyprian"
   ],
   "themes": [
-   "I dominate",
-   "Dominance",
+   "Dominant",
    "Praise",
    "Possessive"
   ],
@@ -4858,7 +4782,7 @@
   "note": "Wardrobe change and teasing demand to rate the earlier explicit period; lead-in to labeled prudes scene.",
   "startLine": 167377,
   "themes": [
-   "I dominate",
+   "Dominant",
    "Possessive"
   ],
   "title": "Homecoming Wardrobe, Rating Tease",
@@ -4891,9 +4815,8 @@
   ],
   "themes": [
    "Mind break",
-   "Dominance",
-   "Submission",
-   "I'm submissive"
+   "Dominant",
+   "Submissive"
   ],
   "note": "Explicit scene with distressed aftermath included."
  },
@@ -4942,8 +4865,7 @@
   "note": "Corrected adult-rival framing only; scheming tease reverses into locked-door cornering and struggle, no explicit act.",
   "startLine": 169135,
   "themes": [
-   "I dominate",
-   "Dominance",
+   "Dominant",
    "Possessive",
    "Restraint"
   ],
@@ -4969,7 +4891,7 @@
   "startLine": 169486,
   "themes": [
    "Possessive",
-   "Dominance",
+   "Dominant",
    "Rescue"
   ],
   "title": "Hedge Hunt, Frenzy Choice",
@@ -4994,8 +4916,7 @@
   "note": "Failed wooing mocked, courtship gifts accepted with praise/dressing-down, cheek pat reward.",
   "startLine": 170528,
   "themes": [
-   "I dominate",
-   "Dominance",
+   "Dominant",
    "Praise",
    "Jealousy"
   ],
@@ -5078,7 +4999,7 @@
   "themes": [
    "First time",
    "Praise",
-   "Submission",
+   "Submissive",
    "Confession"
   ],
   "note": "Roleplay first-time framing, adult participants."
@@ -5131,8 +5052,8 @@
   ],
   "themes": [
    "Bath",
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Praise"
   ],
   "note": "Explicit pool scene."
@@ -5181,7 +5102,7 @@
   "themes": [
    "Festival",
    "Jealousy",
-   "I dominate"
+   "Dominant"
   ],
   "title": "Admiral, Guard and Magistrate",
   "types": [
@@ -5360,11 +5281,9 @@
   "note": "Explicit adult library sequence reversing from shy request to dominant praise/denial; interruption included.",
   "startLine": 175885,
   "themes": [
-   "I dominate",
-   "Dominance",
-   "Submission",
-   "Praise",
-   "I'm submissive"
+   "Dominant",
+   "Submissive",
+   "Praise"
   ],
   "title": "Library Request, Good Boy",
   "types": [
@@ -5390,9 +5309,8 @@
   "note": "Explicit dominant sequence through all six consorts, ending in petting, grooming and pile sleep.",
   "startLine": 176870,
   "themes": [
-   "I dominate",
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Possessive",
    "Restraint"
   ],
@@ -5569,9 +5487,8 @@
   "themes": [
    "First time",
    "Milking",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Praise",
    "Confession",
    "Festival"
@@ -5711,12 +5628,11 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Possessive",
    "Praise",
-   "Restraint",
-   "Submission"
+   "Restraint"
   ],
   "note": "Teasing escalates to explicit; ends before morning."
  },
@@ -5772,9 +5688,8 @@
   "themes": [
    "Jealousy",
    "Possessive",
-   "I dominate",
-   "Dominance",
-   "Submission"
+   "Dominant",
+   "Submissive"
   ],
   "note": "NEW. Adult originals' night pile and jealousy, then dominant judgment of adult doubles."
  },
@@ -5854,10 +5769,9 @@
   "around": [],
   "themes": [
    "Bath",
-   "I'm submissive",
+   "Submissive",
    "Possessive",
-   "Praise",
-   "Submission"
+   "Praise"
   ],
   "note": "CORRECTED wider: replaces labeled 197432-197546; praise-ask prelude was cut off."
  },
@@ -5908,7 +5822,7 @@
   "around": [],
   "themes": [
    "Possessive",
-   "Dominance"
+   "Dominant"
   ],
   "note": "Candidate 82."
  },
@@ -5935,13 +5849,11 @@
   "around": [],
   "themes": [
    "Breeding",
-   "Dominance",
-   "I dominate",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Impregnation",
    "Possessive",
-   "Restraint",
-   "Submission"
+   "Restraint"
   ],
   "note": "CORRECTED wider: replaces labeled 198026-198150; breeding attempt and chase prelude were cut off."
  },
@@ -6078,11 +5990,10 @@
   "around": [],
   "themes": [
    "Bath",
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "Possessive",
    "Praise",
-   "Submission"
+   "Submissive"
   ],
   "note": "CORRECTED wider: replaces labeled 199974-201599; hot-springs entry and dual-cultivation limpet prelude were cut off."
  },
@@ -6108,13 +6019,12 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Possessive",
    "Praise",
-   "Restraint",
-   "Submission"
+   "Restraint"
   ],
   "note": "CORRECTED wider: replaces labeled 201643-203073; taunt trigger before and morning inspection/feeding ritual after were cut off."
  },
@@ -6141,9 +6051,8 @@
   "themes": [
    "Mind break",
    "Restraint",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Possessive",
    "Praise"
   ],
@@ -6173,9 +6082,8 @@
    "Possessive",
    "Separation",
    "Wedding / marriage",
-   "I dominate",
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Confession"
   ],
   "note": "NEW. Amnesiac escape, possessive chase, marriage reveal and kink/roleplay confrontation."
@@ -6204,9 +6112,8 @@
   ],
   "themes": [
    "Praise",
-   "I dominate",
-   "Dominance",
-   "Submission"
+   "Dominant",
+   "Submissive"
   ],
   "note": "NEW. Adult consorts in animal forms; petting/belly-rub/praise montage only."
  },
@@ -6232,8 +6139,8 @@
   "around": [],
   "themes": [
    "Praise",
-   "I dominate",
-   "Submission"
+   "Dominant",
+   "Submissive"
   ],
   "note": "NEW. Repeat animal-form petting montage and boneless recovery morning."
  },
@@ -6289,9 +6196,8 @@
    "Jealousy",
    "Wedding / marriage",
    "Confession",
-   "Dominance",
-   "Submission",
-   "I'm submissive"
+   "Dominant",
+   "Submissive"
   ],
   "note": "NEW. Six-husbands reveal, flirt-and-run, door confrontation, animal-form revenge petting, shirtless morning kitchen tension."
  },
@@ -6317,15 +6223,14 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Jealousy",
    "Mind break",
    "Possessive",
    "Praise",
    "Restraint",
-   "Stasis / freeze",
-   "Submission"
+   "Stasis / freeze"
   ],
   "note": "CORRECTED wider: replaces labeled 216172-216563; fruit/cage/suggestible-nest sequence and novel-reading prelude were cut off."
  },
@@ -6380,15 +6285,14 @@
   ],
   "themes": [
    "Breeding",
-   "Dominance",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Impregnation",
    "Mind break",
    "Possessive",
    "Praise",
    "Rescue",
-   "Restraint",
-   "Submission"
+   "Restraint"
   ],
   "note": "CORRECTED wider: replaces labeled 217682-220923; omega/alpha possessive onset and heat trigger/rescue were cut off."
  },
@@ -6633,8 +6537,7 @@
    "Trevin"
   ],
   "themes": [
-   "Dominance",
-   "I dominate",
+   "Dominant",
    "War / battle"
   ],
   "note": "Adult; she flies to four pack members in turn and beats each down, broadcasting the challenge through the tether and ending exultant on the manor roof."
@@ -6661,8 +6564,7 @@
    "Trevin"
   ],
   "themes": [
-   "I dominate",
-   "Dominance",
+   "Dominant",
    "Jealousy",
    "Possessive",
    "Praise"
@@ -6717,10 +6619,9 @@
   ],
   "around": [],
   "themes": [
-   "I'm submissive",
-   "Submission",
+   "Submissive",
    "Praise",
-   "Dominance",
+   "Dominant",
    "War / battle",
    "Rescue"
   ],
@@ -6780,7 +6681,7 @@
    "Praise",
    "Jealousy",
    "Possessive",
-   "Dominance"
+   "Dominant"
   ],
   "note": "Adult; in bed she spies on the tether as the pack argues over the twins' conduct and realizes how much she enjoys praise and being fought over. Non-explicit."
  },
@@ -6838,8 +6739,7 @@
   "themes": [
    "First time",
    "Praise",
-   "I'm submissive",
-   "Submission",
+   "Submissive",
    "Possessive",
    "Jealousy"
   ],
@@ -6872,8 +6772,8 @@
    "Confession",
    "Possessive",
    "Jealousy",
-   "Submission",
-   "Dominance"
+   "Submissive",
+   "Dominant"
   ],
   "note": "Adult; aftercare and consent discussion, the next partner is chosen, the group is invited in, and an explicit, praise-heavy scene with the shadow partner is still continuing at the range end. Continues across former range boundary; merged with following segment. Tail of a scene that began before the assigned range; tender afterglow and an invitation to return in future."
  },
@@ -6899,8 +6799,8 @@
    "Trevin"
   ],
   "themes": [
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Praise"
   ],
   "note": "Competitive banter turns into a dominant, bratty encounter watched through the shared bond."
@@ -6980,7 +6880,7 @@
   "around": [],
   "themes": [
    "Possessive",
-   "Dominance",
+   "Dominant",
    "Confession"
   ],
   "note": "Possessive closeness in bed turns into interrogation about her secret work, which she refuses to reveal."
@@ -7007,8 +6907,8 @@
    "Trevin"
   ],
   "themes": [
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Possessive",
    "Praise"
   ],
@@ -7036,8 +6936,8 @@
    "Trevin"
   ],
   "themes": [
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Pregnancy",
    "Impregnation",
    "Breeding",
@@ -7093,8 +6993,8 @@
    "Kaelen"
   ],
   "themes": [
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Praise",
    "Impregnation",
    "Breeding",
@@ -7123,8 +7023,8 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Breeding",
    "Impregnation",
    "Praise",
@@ -7182,8 +7082,8 @@
    "Breeding",
    "Impregnation",
    "Pregnancy",
-   "Submission",
-   "Dominance",
+   "Submissive",
+   "Dominant",
    "Praise"
   ],
   "note": "A lazy, fully delegated second round leaves her overwhelmed by how quickly her life has changed."
@@ -7324,9 +7224,8 @@
   "themes": [
    "Pregnancy",
    "Possessive",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Praise",
    "Breeding"
   ],
@@ -7356,9 +7255,8 @@
   "themes": [
    "Pregnancy",
    "Possessive",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Restraint",
    "Mind break",
    "Milking"
@@ -7387,7 +7285,7 @@
    "Alaric"
   ],
   "themes": [
-   "I dominate",
+   "Dominant",
    "Jealousy",
    "Possessive",
    "Pregnancy"
@@ -7417,7 +7315,7 @@
    "Alaric"
   ],
   "themes": [
-   "I dominate",
+   "Dominant",
    "Jealousy",
    "Pregnancy"
   ],
@@ -7444,7 +7342,7 @@
   ],
   "around": [],
   "themes": [
-   "I dominate",
+   "Dominant",
    "Praise",
    "Possessive",
    "Jealousy",
@@ -7501,7 +7399,7 @@
   ],
   "around": [],
   "themes": [
-   "I dominate",
+   "Dominant",
    "Praise",
    "Possessive",
    "Pregnancy"
@@ -7530,9 +7428,9 @@
    "Alaric"
   ],
   "themes": [
-   "I dominate",
+   "Dominant",
    "Praise",
-   "Submission",
+   "Submissive",
    "Pregnancy"
   ],
   "note": "Morning-after teasing: grinding on the frost husband for smugness, a deep kiss and praise until she dresses for the day."
@@ -7559,9 +7457,8 @@
   ],
   "around": [],
   "themes": [
-   "I dominate",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Pregnancy",
    "Possessive",
    "Mind break",
@@ -7641,9 +7538,8 @@
   "themes": [
    "Pregnancy",
    "Praise",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Confession"
   ],
   "note": "She asks outright, works through feeling heavy and unattractive, then an explicit montage through the husbands and weeks of constant sex into month eight."
@@ -7673,9 +7569,8 @@
    "Pregnancy",
    "Lactation",
    "Milking",
-   "I dominate",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Praise"
   ],
   "note": "Dawn sparring taunts become an explicit morning; chest pressure and abundant lactation follow, relieved by each husband in turn before the gelato comedy."
@@ -7742,7 +7637,7 @@
   "around": [],
   "themes": [
    "Possessive",
-   "I dominate",
+   "Dominant",
    "Praise"
   ],
   "note": "Hidden husbands are called out after the performance and assemble sheepishly at the clearing edge."
@@ -7798,9 +7693,8 @@
    "Bath",
    "Reunion",
    "Possessive",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Breeding",
    "Impregnation"
   ],
@@ -7885,8 +7779,8 @@
    "Confession",
    "Possessive",
    "Pregnancy",
-   "Dominance",
-   "Submission"
+   "Dominant",
+   "Submissive"
   ],
   "note": "Polite dinner collapses into begging and breakdown, then the pack carries her to bed and takes turns while overthinking."
  },
@@ -7966,7 +7860,7 @@
    "Possessive",
    "Pregnancy",
    "Restraint",
-   "I dominate"
+   "Dominant"
   ],
   "note": "Overprotective dance-hall negotiation dissolves into laughter over the husbands secretly studying a romance novel."
  },
@@ -7992,8 +7886,7 @@
    "Alaric"
   ],
   "themes": [
-   "I dominate",
-   "Dominance",
+   "Dominant",
    "Possessive",
    "Pregnancy"
   ],
@@ -8021,9 +7914,8 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Possessive",
    "Pregnancy",
@@ -8087,7 +7979,7 @@
    "Confession",
    "Possessive",
    "Pregnancy",
-   "I dominate"
+   "Dominant"
   ],
   "note": "She mocks the returning pursuers, ignores them in the nursery, states red lines, then permits them into the bed while they grieve her mortality."
  },
@@ -8168,7 +8060,7 @@
   "themes": [
    "Lactation",
    "Milking",
-   "I dominate",
+   "Dominant",
    "Possessive",
    "Praise",
    "Massage"
@@ -8200,7 +8092,7 @@
   ],
   "themes": [
    "Festival",
-   "I dominate",
+   "Dominant",
    "Possessive",
    "Jealousy",
    "Praise"
@@ -8231,7 +8123,7 @@
    "Lady Theris"
   ],
   "themes": [
-   "I dominate",
+   "Dominant",
    "Possessive",
    "Praise"
   ],
@@ -8265,9 +8157,8 @@
    "Pregnancy",
    "Lactation",
    "Milking",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Possessive",
    "Praise"
@@ -8300,9 +8191,8 @@
    "Breeding",
    "Lactation",
    "Milking",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Possessive"
   ],
@@ -8329,8 +8219,8 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Restraint",
    "Pregnancy",
@@ -8359,8 +8249,8 @@
   "around": [],
   "themes": [
    "Confession",
-   "Dominance",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Possessive",
    "Pregnancy"
   ],
@@ -8389,9 +8279,8 @@
   "around": [],
   "themes": [
    "Restraint",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Pregnancy",
    "Lactation",
@@ -8422,9 +8311,8 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Pregnancy",
    "Lactation",
@@ -8456,9 +8344,8 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Pregnancy",
    "Lactation",
@@ -8488,9 +8375,8 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Pregnancy",
    "Lactation",
@@ -8519,7 +8405,7 @@
   "around": [],
   "themes": [
    "Confession",
-   "I dominate",
+   "Dominant",
    "Possessive",
    "Pregnancy"
   ],
@@ -8712,9 +8598,8 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Pregnancy",
    "Lactation",
@@ -8828,7 +8713,7 @@
    "Kaelen"
   ],
   "themes": [
-   "I dominate",
+   "Dominant",
    "Praise",
    "Possessive",
    "Pregnancy"
@@ -8857,10 +8742,9 @@
   "around": [],
   "themes": [
    "War / battle",
-   "I dominate",
+   "Dominant",
    "Possessive",
-   "Pregnancy",
-   "Dominance"
+   "Pregnancy"
   ],
   "note": "She demands a hunt, eradicates the beast wave for pelts, kisses Trevin in snow, teases a wyrm, and is pinned and bitten back."
  },
@@ -8914,11 +8798,10 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
+   "Dominant",
    "Possessive",
    "Pregnancy",
-   "Jealousy",
-   "I dominate"
+   "Jealousy"
   ],
   "note": "Morning teasing about fraternal intimacy and keystone love escalates into a ledgered post-birth marathon she taunts them over."
  },
@@ -8947,9 +8830,8 @@
    "Pregnancy",
    "Breeding",
    "Possessive",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Lactation",
    "Milking",
@@ -9037,9 +8919,8 @@
    "Milking",
    "Breeding",
    "Possessive",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Jealousy"
   ],
@@ -9216,8 +9097,8 @@
   "around": [],
   "themes": [
    "Bath",
-   "I dominate",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Praise",
    "Possessive"
   ],
@@ -9246,8 +9127,8 @@
    "Impregnation",
    "Possessive",
    "Confession",
-   "I dominate",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Praise",
    "Restraint"
   ],
@@ -9332,9 +9213,8 @@
   "around": [],
   "themes": [
    "Possessive",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Praise",
    "Pregnancy"
@@ -9394,9 +9274,8 @@
   "themes": [
    "Jealousy",
    "Possessive",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Praise",
    "Pregnancy"
   ],
@@ -9426,9 +9305,8 @@
   "themes": [
    "Confession",
    "Possessive",
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Mind break",
    "Praise",
    "Jealousy"
@@ -9563,7 +9441,7 @@
    "Rescue",
    "War / battle",
    "Possessive",
-   "Submission",
+   "Submissive",
    "Praise"
   ],
   "note": "Countermeasures tested, command surrendered to the tactical consorts, and a stratospheric assault freeing captive women; no captive is cast here."
@@ -9593,10 +9471,9 @@
   "themes": [
    "Praise",
    "Massage",
-   "Submission",
-   "I'm submissive",
+   "Submissive",
    "Mind break",
-   "Dominance",
+   "Dominant",
    "Possessive"
   ],
   "note": "Open-tether obedience and praise, accent giggles through a massage, a lesson for laughing, and a slow five-consort claiming."
@@ -9682,7 +9559,7 @@
    "Pregnancy",
    "Rescue",
    "War / battle",
-   "Dominance"
+   "Dominant"
   ],
   "note": "A parasite-flask attack on the wives is stopped and punished with prolonged protective cruelty while the pack's arousal builds through the tether."
  },
@@ -9712,8 +9589,8 @@
    "Pregnancy",
    "Breeding",
    "Possessive",
-   "I dominate",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Praise",
    "Confession"
   ],
@@ -9745,8 +9622,8 @@
    "First time",
    "Breeding",
    "Impregnation",
-   "I dominate",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Praise",
    "Jealousy"
   ],
@@ -9805,7 +9682,7 @@
   "themes": [
    "First time",
    "Praise",
-   "I dominate"
+   "Dominant"
   ],
   "note": "Continuation of the brainstorm for each wife's tailored first night, capped at this arc's start."
  },
@@ -9836,8 +9713,8 @@
    "First time",
    "Breeding",
    "Impregnation",
-   "I dominate",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Praise",
    "Possessive"
   ],
@@ -9870,9 +9747,8 @@
    "First time",
    "Breeding",
    "Impregnation",
-   "I dominate",
-   "Submission",
-   "Dominance",
+   "Dominant",
+   "Submissive",
    "Praise"
   ],
   "note": "Uniform, head start, mountain hunt, wrist restraints, disciplinary roleplay, and a first night she seizes on her own terms, then aftercare."
@@ -9929,9 +9805,8 @@
    "Trevin"
   ],
   "themes": [
-   "Dominance",
-   "Submission",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Possessive",
    "Praise"
   ],
@@ -9993,8 +9868,8 @@
    "First time",
    "Breeding",
    "Impregnation",
-   "I dominate",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Praise",
    "Possessive"
   ],
@@ -10028,8 +9903,8 @@
    "Breeding",
    "Impregnation",
    "Confession",
-   "I dominate",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Possessive",
    "Praise",
    "Jealousy"
@@ -10161,7 +10036,7 @@
   "themes": [
    "Confession",
    "Possessive",
-   "Dominance"
+   "Dominant"
   ],
   "note": "At the women's dance hall she dances veiled for herself, trades a truth for an open-ended boon with a fascinated stranger, and dissolves away, leaving the stranger to realize her grandest claim was not a joke. No explicit act."
  },
@@ -10244,10 +10119,8 @@
   "themes": [
    "Lactation",
    "Milking",
-   "Dominance",
-   "Submission",
-   "I dominate",
-   "I'm submissive",
+   "Dominant",
+   "Submissive",
    "Possessive",
    "Praise"
   ],
@@ -10278,11 +10151,10 @@
    "Lactation",
    "Milking",
    "Mind break",
-   "Submission",
-   "I'm submissive",
+   "Submissive",
    "Possessive",
    "Praise",
-   "Dominance"
+   "Dominant"
   ],
   "note": "She returns to find all six consorts in maid uniforms, faints from arousal, and while mind-melted and nursing greedily agrees to three binding concessions before falling asleep."
  },
@@ -10308,9 +10180,8 @@
   ],
   "around": [],
   "themes": [
-   "Dominance",
-   "I dominate",
-   "Submission",
+   "Dominant",
+   "Submissive",
    "Lactation",
    "Milking",
    "Mind break",
@@ -10363,7 +10234,7 @@
   "around": [],
   "themes": [
    "Possessive",
-   "Dominance",
+   "Dominant",
    "Jealousy"
   ],
   "note": "Reverted to male forms, the consorts descend on the orchard announcing a reversal of earlier roleplays and carry her toward the carriage, predatory and possessive, before careless words turn the mood."
