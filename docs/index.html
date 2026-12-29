@@ -585,6 +585,7 @@ function passesFilter(lt,a){
 }
 function renderFilters(){
   const bar=$("filterBar");if(!bar)return;
+  const _open=new Set([...bar.querySelectorAll("details")].filter(d=>d.open).map(d=>d.querySelector("summary").textContent.replace(/ \(\d+ selected\)$/,"")));
   const chip=(label,onclick,active)=>'<button class="'+(active?"":"ghost")+'" style="margin:0 6px 6px 0;padding:4px 10px;border-radius:999px" onclick="'+onclick+'">'+esc(label)+(active?" ✕":"")+'</button>';
   let h='<details open><summary style="cursor:pointer">Scene type</summary>';
   h+='<div class="meta" style="margin:6px 0">None ticked means all three.</div>';
@@ -629,6 +630,7 @@ function renderFilters(){
     h+='</details>';
   if(filterLifetimes.size||filterArcs.size||filterCharacters.size||filterThemes.size)h+='<button class="ghost" style="margin:0 6px 6px 0;padding:4px 10px;border-radius:999px" onclick="clearFilters()">Clear all filters</button>';
   bar.innerHTML=h;
+  if(_open.size)bar.querySelectorAll("details").forEach(d=>{const k=d.querySelector("summary").textContent.replace(/ \(\d+ selected\)$/,"");if(_open.has(k))d.open=true;});
 }
 window.toggleSceneType=t=>{filterSceneTypes.has(t)?filterSceneTypes.delete(t):filterSceneTypes.add(t);renderFilters();};
 window.toggleLifetimeFilter=name=>{filterLifetimes.has(name)?filterLifetimes.delete(name):filterLifetimes.add(name);renderFilters();if(tree.length)render(tree);};
