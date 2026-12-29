@@ -31,10 +31,10 @@
    "summary": "Amnesiac Elder Yunshu raises six dragon-rooted calamity stars into gods, survives the Nullification and hell realm, and then governs, transmigrates through story worlds, and designs the next shared reincarnation. It is a lifetime of found family, possessive devotion, and saving worlds by following her heart."
   },
   {
-   "endLine": 261947,
+   "endLine": 423639,
    "name": "Aetheris",
    "startLine": 224969,
-   "summary": "This file covers only the opening portion of the Aetheris lifetime: a reincarnation into a five-kingdom world is designed and begun, the seven prophesied stars are gathered as children at an academy, and the story follows them through hiding, family and political maneuvering, a public gala reveal, and a negotiated separation, ending in the mid-teens with an unresolved crystal threat. The remainder of the lifetime is not present in this transcript."
+   "summary": "The seven prophesied stars are reborn into a five-kingdom world, gathered as children, and grow through academy politics, a public debut, marriage, death and stasis, amnesia, children, genderbent wives, and a regression that leaves the protagonist biologically seventeen with adult memories blocked. It ends at the Theris festival carousel with the family together and the next move unchosen."
   }
  ],
  "arcs": [
@@ -3546,13 +3546,13 @@
     "Leo"
    ],
    "startLine": 224969,
-   "summary": "Before reincarnation, the five kingdoms, magic system, and seven-stars prophecy of the new world are designed, the consorts learn of the plan and set a one-household condition for the cycle after, and the group says its farewells before entering the wheel without memories.",
+   "summary": "Before reincarnation, the five kingdoms, magic system, and seven-stars prophecy of the chosen new world are prepared, the consorts learn of the plan and set a one-household condition for the cycle after, and the group says its farewells before entering the wheel without memories.",
    "themes": [
     "Possessive",
     "Confession",
     "Separation"
    ],
-   "title": "Designing a World to Be Reborn In"
+   "title": "Choosing a World to Be Reborn In"
   },
   {
    "arc": 2,
@@ -3667,13 +3667,13 @@
     "Cora"
    ],
    "startLine": 235306,
-   "summary": "A winter festival break takes all seven children home to the mountain manor, where the parents welcome the boys, a ward anomaly raises alarms, and the children reveal the Chancellor's illegal machine and their own identities to seal a family pact.",
+   "summary": "A spring festival break takes all seven children home to the mountain manor, where the parents welcome the boys, a ward anomaly raises alarms, and the children reveal the Chancellor's illegal machine and their own identities to seal a family pact.",
    "themes": [
     "Festival",
     "Confession",
     "Possessive"
    ],
-   "title": "The Winter Homecoming and the Truth Told"
+   "title": "The Spring Festival Homecoming and the Truth Told"
   },
   {
    "arc": 7,
@@ -3786,10 +3786,6 @@
   {
    "arc": 11,
    "around": [
-    "Silas",
-    "Julian",
-    "Alaric",
-    "Trevin",
     "Hadrian",
     "Cora",
     "Cassian",
@@ -3799,8 +3795,12 @@
    "lifetime": "Aetheris",
    "main": [
     "Ysbail",
-    "Kaelen",
-    "Cyprian"
+    "Trevin",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Alaric",
+    "Kaelen"
    ],
    "startLine": 243373,
    "summary": "A gradual montage through ages twelve to fourteen covers suitors entertained as cover, court filings researched in secret, a suitor's departure, and the group adjusting as everyone grows and their arrangement must stay discreet.",
@@ -4062,13 +4062,1339 @@
     "Hadrian"
    ],
    "startLine": 260118,
-   "summary": "With days left before the crystal becomes critical, she seeks expert advice on what a void mage could do to it, weighs her fear of approaching him after the separation, and plans the approach with her father as the file ends mid-preparation.",
+   "summary": "With days left before the crystal becomes critical, she seeks expert advice on what a void mage could do to it, weighs her fear of approaching him after the separation, and plans the approach with her father, closing with a surname and background correction.",
    "themes": [
     "Rescue",
     "Possessive",
     "Separation"
    ],
    "title": "Whether to Ask the Void"
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 22,
+   "title": "The Crystal, Held and Killed",
+   "startLine": 261948,
+   "endLine": 267081,
+   "main": [
+    "Ysbail",
+    "Kaelen",
+    "Cora",
+    "Hadrian"
+   ],
+   "around": [
+    "Verena",
+    "Theris",
+    "Vendt"
+   ],
+   "themes": [
+    "Rescue",
+    "Separation",
+    "Possessive",
+    "Confession"
+   ],
+   "summary": "She tells her mother everything, tracks down the void mage after five months apart, travels with him to the warehouse, holds the field while he destroys the magic-eating crystal, and leaves him with a farewell pointed at her twenty-first birthday."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 23,
+   "title": "The Maker Hunted, the Body Questioned",
+   "startLine": 267082,
+   "endLine": 271680,
+   "main": [
+    "Ysbail",
+    "Cora",
+    "Hadrian",
+    "Verena",
+    "Vendt"
+   ],
+   "around": [
+    "Kaelen",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Trevin"
+   ],
+   "themes": [
+    "Rescue",
+    "Stasis / freeze",
+    "Separation"
+   ],
+   "summary": "Turning seventeen, she hunts and kills the crystal's maker, arranges a document extraction, pushes her dissolution research into internal arts and dominion expansion, and discovers the aging, template, and pregnancy implications that make warning the pack urgent."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 24,
+   "title": "Pulling Them Back From the Edge",
+   "startLine": 271681,
+   "endLine": 276098,
+   "main": [
+    "Ysbail",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Trevin"
+   ],
+   "around": [
+    "Cora",
+    "Hadrian"
+   ],
+   "themes": [
+    "Rescue",
+    "Confession",
+    "Separation",
+    "Possessive"
+   ],
+   "summary": "She flies to each pack member in turn, briefs and forcibly rescues those merging dangerously with their roots, scolds the roots themselves, collapses at home, and through recovery confronts the pack over their ingratitude before expelling them."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 25,
+   "title": "A Castle in the Sky, a Season Offered",
+   "startLine": 276099,
+   "endLine": 279257,
+   "main": [
+    "Ysbail",
+    "Cora",
+    "Hadrian",
+    "Theris"
+   ],
+   "around": [
+    "Trevin",
+    "Kaelen",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Maren",
+    "Verena"
+   ],
+   "themes": [
+    "Gala",
+    "Wedding / marriage",
+    "Jealousy",
+    "Possessive"
+   ],
+   "summary": "Recovering and bonding with her root, she turns her approaching adulthood and marriageability into a political instrument, builds a sky pavilion and wards for her eighteenth-birthday debut, and agrees to delay the marriage announcement three years."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 26,
+   "title": "Three Years, Then the Announcement",
+   "startLine": 279258,
+   "endLine": 283002,
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Kaelen",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric"
+   ],
+   "around": [
+    "Cora",
+    "Hadrian",
+    "Theris",
+    "Dara"
+   ],
+   "themes": [
+    "Wedding / marriage",
+    "Jealousy",
+    "Possessive",
+    "Separation",
+    "Confession",
+    "Dominance"
+   ],
+   "summary": "Over three years of travel, wind-corridor proposals, and opening the pavilion to the public while the pack builds institutional and magical power, the marriage announcement finally goes out, suitors are sorted, she clarifies the real reason for the freeze, and she beats down four of the pack in person."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 27,
+   "title": "Torment by Tether, Praise in Battle",
+   "startLine": 283003,
+   "endLine": 286371,
+   "main": [
+    "Ysbail",
+    "Julian",
+    "Cyprian",
+    "Kaelen",
+    "Silas",
+    "Alaric"
+   ],
+   "around": [
+    "Trevin",
+    "Cora",
+    "Hadrian"
+   ],
+   "themes": [
+    "I dominate",
+    "Praise",
+    "Wedding / marriage",
+    "War / battle",
+    "Bath",
+    "Jealousy"
+   ],
+   "summary": "Realizing the beatdowns thrilled them, she torments the pack through the tether overnight, receives their proposals and restitution gifts at breakfast, then joins the twins against a beast surge in an open-tether, praise-drunk command state before bathing and monitoring the fallout."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 28,
+   "title": "Twenty-One, Welcomed Home, the Night Turns to Logistics",
+   "startLine": 286372,
+   "endLine": 293573,
+   "main": [
+    "Ysbail",
+    "Julian",
+    "Silas",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Trevin"
+   ],
+   "around": [
+    "Cora",
+    "Hadrian"
+   ],
+   "themes": [
+    "Reunion",
+    "First time",
+    "Praise",
+    "Submission",
+    "Possessive",
+    "Confession",
+    "Dominance",
+    "Pregnancy",
+    "Bath"
+   ],
+   "summary": "At her twenty-first birthday the pack presents restitution to her parents, is tested on what it has learned, and is welcomed back, with the night moving from a chosen first partner to a group invitation that is still unfolding at the range end; a shared night gives way to confessions, a retreat to the bath, and a long negotiation over pregnancy, dissolution, and a secret she will not surrender."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 29,
+   "title": "The Unfinished Night and Marriage by Morning",
+   "startLine": 293574,
+   "endLine": 300376,
+   "main": [
+    "Ysbail",
+    "Silas",
+    "Kaelen",
+    "Julian",
+    "Cyprian",
+    "Alaric",
+    "Trevin"
+   ],
+   "around": [
+    "Cora",
+    "Hadrian",
+    "Lord Vane",
+    "Dara"
+   ],
+   "themes": [
+    "Dominance",
+    "Submission",
+    "Pregnancy",
+    "Impregnation",
+    "Possessive",
+    "Wedding / marriage",
+    "Breeding",
+    "Rescue",
+    "War / battle"
+   ],
+   "summary": "After a covert rescue-assassination and a deliberately vapid interrogation performance, she returns home and finally completes the night left unfinished the day before; a second covert mission, a family dinner, and the remaining husbands' turn culminate in an overnight marriage she must confront the next morning."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 30,
+   "title": "A Wedding in the Sky",
+   "startLine": 300377,
+   "endLine": 303350,
+   "main": [
+    "Ysbail",
+    "Julian",
+    "Silas",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Trevin"
+   ],
+   "around": [
+    "Cora",
+    "Hadrian",
+    "Dara"
+   ],
+   "themes": [
+    "Pregnancy",
+    "Wedding / marriage",
+    "Breeding",
+    "Impregnation",
+    "Separation",
+    "Stasis / freeze"
+   ],
+   "summary": "Pregnancy care and joyful wedding preparations end in a planned assassination at the ceremony and the husbands' first grief-stricken reactions."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 31,
+   "title": "Five Years of Stasis",
+   "startLine": 303351,
+   "endLine": 307231,
+   "main": [
+    "Julian",
+    "Silas",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Trevin",
+    "Ysbail"
+   ],
+   "around": [
+    "Cora",
+    "Hadrian"
+   ],
+   "themes": [
+    "Stasis / freeze",
+    "Separation",
+    "Reunion",
+    "Pregnancy",
+    "Rescue"
+   ],
+   "summary": "The husbands preserve her in stasis through years of grief and political upheaval until she wakes without memory and begins rediscovering the household."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 32,
+   "title": "Learning the Giants Again",
+   "startLine": 307232,
+   "endLine": 311206,
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Alaric",
+    "Julian"
+   ],
+   "around": [
+    "Cyprian",
+    "Kaelen",
+    "Silas",
+    "Cora",
+    "Hadrian"
+   ],
+   "themes": [
+    "Reunion",
+    "Pregnancy",
+    "Rescue",
+    "Bath",
+    "War / battle",
+    "Praise"
+   ],
+   "summary": "Amnesiac and pregnant, she relearns food, bathing, and trust while instinctively hunting predators and rescuing captives across the countryside."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 33,
+   "title": "Hunted Roads, a Singing Alloy, and a Guarded Nest",
+   "startLine": 311207,
+   "endLine": 319295,
+   "main": [
+    "Ysbail",
+    "Julian",
+    "Silas",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Trevin"
+   ],
+   "around": [
+    "Cora",
+    "Hadrian"
+   ],
+   "themes": [
+    "Reunion",
+    "Pregnancy",
+    "Rescue",
+    "Bath",
+    "Possessive",
+    "Separation",
+    "Praise",
+    "Stasis / freeze",
+    "Submission"
+   ],
+   "summary": "Recognition of her husbands deepens through baths, gifts, and another rescue before she reclaims her full wind authority and their wedding trauma resurfaces; after the hunt, the husbands quietly clear the western border of targets and tighten an invisible perimeter around their amnesiac, pregnant wife. A playful morning of wind-made music gives way to affection, a heat-like crisis and a long explicit night and day in the nest, then a pampered montage; when her parents see how far the pregnancy has advanced and her compliance cracks, she bolts for the window and the open sky."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 34,
+   "title": "Pastries, Dance Halls, and a Vault",
+   "startLine": 319296,
+   "endLine": 322625,
+   "main": [
+    "Ysbail",
+    "Julian",
+    "Cyprian",
+    "Trevin",
+    "Kaelen",
+    "Silas",
+    "Alaric"
+   ],
+   "around": [
+    "Hadrian",
+    "Cora"
+   ],
+   "themes": [
+    "Separation",
+    "Possessive",
+    "Pregnancy",
+    "Confession",
+    "Reunion"
+   ],
+   "summary": "She outflies pursuit, trades wind-work for food at a village fair, slips through a bazaar and a ladies' music hall where her singing and dancing draw her hidden husbands, then dissolves before their eyes. Their panic at believing her dead again ends in recapture, an underground vault, a furious argument about dissolution and confinement, and her mother overruling the husbands with practical pregnancy knowledge."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 35,
+   "title": "A Private Performance and a Blind Spot",
+   "startLine": 322626,
+   "endLine": 326475,
+   "main": [
+    "Ysbail",
+    "Julian",
+    "Cyprian",
+    "Trevin",
+    "Kaelen",
+    "Silas",
+    "Alaric"
+   ],
+   "around": [
+    "Cora",
+    "Hadrian"
+   ],
+   "themes": [
+    "Pregnancy",
+    "Confession",
+    "I dominate",
+    "Separation",
+    "Rescue"
+   ],
+   "summary": "Months three and four pass in guarded domesticity: first kicks, learning the child is a son, and teasing the husbands about what they watched at the dance hall. Her promised private performance becomes a prolonged, dominant seduction she refuses to consummate, taunting them into a rooftop chase before she dissolves away to an old noodle stall in magic-banning Kethmar, uncovers a bureau detaining mage children, delegates the investigation, and flies home to wait."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 36,
+   "title": "The Knife, the Bloc, and the Failsafe",
+   "startLine": 326476,
+   "endLine": 331130,
+   "main": [
+    "Ysbail",
+    "Julian",
+    "Cyprian",
+    "Trevin",
+    "Kaelen",
+    "Silas",
+    "Alaric",
+    "Cora",
+    "Lady Theris va Colm"
+   ],
+   "around": [
+    "Dara va Hess",
+    "Hadrian"
+   ],
+   "themes": [
+    "Confession",
+    "Possessive",
+    "Pregnancy",
+    "Wedding / marriage",
+    "Separation"
+   ],
+   "summary": "A warm reunion curdles into an embarrassed, painful conversation about desire, sharing, and what her death changed. Alone with her mother she learns what became of the women's bloc, meets its leader, and offers herself as its knife while keeping the network secret from her husbands. Fearing what a patriarchal world will make of her immensely powerful son, and what he may learn from his fathers, she secretly installs a failsafe in him and is left kneeling, expressionless, with a decision she cannot tell them."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 37,
+   "title": "Numbness, a Carriage, and a Spared Enemy",
+   "startLine": 331131,
+   "endLine": 334253,
+   "main": [
+    "Ysbail",
+    "Julian",
+    "Cyprian",
+    "Trevin",
+    "Kaelen",
+    "Silas",
+    "Alaric"
+   ],
+   "around": [
+    "Cora",
+    "Lady Theris va Colm",
+    "Dara va Hess"
+   ],
+   "themes": [
+    "Separation",
+    "Confession",
+    "Possessive",
+    "Pregnancy",
+    "Rescue"
+   ],
+   "summary": "The executioner's face fades and returns; she turns twenty-two, doubts she can love her son, and drifts into numb suspension while the husbands panic on their private tether. A confrontation of half-confessions breaks the freeze, teasing and desire flicker back, and she carries out the bloc's carriage ambush herself: extracting intelligence on the detained children, sealing the betrayer's life instead of taking it, and returning home affectionate."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 38,
+   "title": "The Brake and a Sky-God's Name",
+   "startLine": 334254,
+   "endLine": 337596,
+   "main": [
+    "Ysbail",
+    "Julian",
+    "Cyprian",
+    "Trevin",
+    "Kaelen",
+    "Silas",
+    "Alaric"
+   ],
+   "around": [
+    "Cora",
+    "Hadrian"
+   ],
+   "themes": [
+    "Pregnancy",
+    "I dominate",
+    "Confession",
+    "Praise",
+    "Possessive"
+   ],
+   "summary": "Desire deferred since the performance is finally claimed on her terms, moving through the husbands until twin-bond overload leaves her dazed and blurting out the failsafe logic: she is the brake on them and, if needed, on their son. Ordinary mornings, laughter about the pack's inner workings, and a formal naming meeting follow, settling on a sky-god's name while she presses them to censor blood and possessiveness around the boy; month six closes with plans for his guarded public presentation."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 39,
+   "title": "Gelato, a Wall, and the First Year",
+   "startLine": 337597,
+   "endLine": 341984,
+   "main": [
+    "Ysbail",
+    "Julian",
+    "Cyprian",
+    "Trevin",
+    "Kaelen",
+    "Silas",
+    "Alaric",
+    "Caelum"
+   ],
+   "around": [
+    "Hadrian",
+    "Cora"
+   ],
+   "themes": [
+    "Pregnancy",
+    "Lactation",
+    "Separation",
+    "Confession",
+    "Possessive"
+   ],
+   "summary": "Late pregnancy brings body-image vulnerability, an explicit montage into month eight, and a morning that turns into mortifying, abundant lactation the husbands relieve and she converts into gelato. A careless reaction wounds her; she plays it off, raises a permanent wall, and reprioritizes her son and the bloc while performing perfect normalcy. She labors alone behind a sound barrier, sings to the newborn, endures his public power-testing, and through his first year remains civil, competent, and unreachable as the husbands finally notice the absence behind the courtesy."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 40,
+   "title": "Weaning, Silk, and a River Performance",
+   "startLine": 341985,
+   "endLine": 343865,
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Julian"
+   ],
+   "around": [
+    "Silas",
+    "Cyprian",
+    "Alaric",
+    "Kaelen",
+    "Caelum"
+   ],
+   "themes": [
+    "Lactation",
+    "Possessive",
+    "Confession"
+   ],
+   "summary": "Postpartum recovery and baseline questions give way to a willow-clearing outing where hidden husbands watch her songs and dance, are caught, and are folded back into family routines."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 41,
+   "title": "Younger Faces and a Wall Comes Down",
+   "startLine": 343866,
+   "endLine": 347591,
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen"
+   ],
+   "around": [
+    "Caelum",
+    "Cora",
+    "Lady Theris"
+   ],
+   "themes": [
+    "Possessive",
+    "Confession",
+    "Pregnancy",
+    "Impregnation",
+    "Separation",
+    "Reunion",
+    "Bath"
+   ],
+   "summary": "The husbands reset to younger baselines, she flees through markets and a fair, returns through bath and bed reconciliation and a new conception, then explains her hurt and withdraws behind politeness."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 42,
+   "title": "Dinner Collapse, Death, and the Hunt",
+   "startLine": 347592,
+   "endLine": 351663,
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen"
+   ],
+   "around": [
+    "Caelum",
+    "Cora"
+   ],
+   "themes": [
+    "Confession",
+    "Possessive",
+    "Pregnancy",
+    "Dominance",
+    "Submission",
+    "I'm submissive",
+    "Mind break",
+    "Rescue"
+   ],
+   "summary": "A dinner breakdown leads to bed, cardiac death and resurrection, dance-hall negotiation, romance-novel teasing, and a hunt whose conditioning prompts her flight."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 43,
+   "title": "Desert Exile and a Pregnant Return",
+   "startLine": 351664,
+   "endLine": 354609,
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Julian",
+    "Silas",
+    "Cyprian",
+    "Alaric",
+    "Kaelen"
+   ],
+   "around": [
+    "Caelum",
+    "Cora",
+    "Hadrian",
+    "Malik"
+   ],
+   "themes": [
+    "Separation",
+    "Reunion",
+    "Pregnancy",
+    "Confession",
+    "Possessive",
+    "Massage"
+   ],
+   "summary": "She travels alone through desert towns for months, returns secretly, mocks her pursuers, sets red lines, reconciles on her terms, and prepares for a daughter and family dinner."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 44,
+   "title": "A Daughter, Milk, and the Dance Hall Opening",
+   "startLine": 354610,
+   "endLine": 356581,
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen"
+   ],
+   "around": [
+    "Caelum",
+    "Isolde",
+    "Cora",
+    "Hadrian",
+    "Lady Theris"
+   ],
+   "themes": [
+    "Pregnancy",
+    "Lactation",
+    "Milking",
+    "Possessive",
+    "Festival",
+    "I dominate"
+   ],
+   "summary": "A family dinner and a daughter's birth lead to a postpartum milk rotation, a restored baseline, and a women-only dance hall opening whose scandalous reveal the husbands watch from a window."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 45,
+   "title": "Carriage Heat and the Training Bargain",
+   "startLine": 356582,
+   "endLine": 360555,
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen"
+   ],
+   "around": [
+    "Cora",
+    "Lady Theris"
+   ],
+   "themes": [
+    "Breeding",
+    "Impregnation",
+    "Pregnancy",
+    "Lactation",
+    "Milking",
+    "Dominance",
+    "Submission",
+    "I'm submissive",
+    "Mind break",
+    "Confession"
+   ],
+   "summary": "Carriage and bed heat become a morning marathon that conceives twins, after which manuals and nectar begin a training regime she negotiates while confronting old trauma."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 46,
+   "title": "Silk Cradle Levels and a Laugh That Breaks Them",
+   "startLine": 360556,
+   "endLine": 364120,
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen"
+   ],
+   "around": [],
+   "themes": [
+    "Dominance",
+    "Submission",
+    "I'm submissive",
+    "Mind break",
+    "Pregnancy",
+    "Lactation",
+    "Milking",
+    "Restraint",
+    "Confession",
+    "Bath"
+   ],
+   "summary": "Weeks of conditioned training deepen through successive levels until laughter breaks the trance, followed by a roast, bath confession, food outing, and boat pursuit."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 47,
+   "title": "The Wall, the Opera, and Lingering Triggers",
+   "startLine": 364121,
+   "endLine": 367543,
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen"
+   ],
+   "around": [
+    "Caelum",
+    "Isolde",
+    "Cora",
+    "Hadrian",
+    "Cassian"
+   ],
+   "themes": [
+    "Separation",
+    "Confession",
+    "Possessive",
+    "Jealousy",
+    "Pregnancy",
+    "Dominance",
+    "Submission",
+    "Mind break",
+    "Reunion"
+   ],
+   "summary": "Misread affection rebuilds her wall through canal, opera, and barge confrontations, then a family reunion, lingering triggers used in an explicit session, and consciousness projected to the dance hall."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 48,
+   "title": "Return to the Body and the Women's Registry",
+   "startLine": 367544,
+   "endLine": 369324,
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen"
+   ],
+   "around": [
+    "Caelum",
+    "Isolde",
+    "Cora",
+    "Hadrian",
+    "Brandt"
+   ],
+   "themes": [
+    "Possessive",
+    "Confession",
+    "Pregnancy",
+    "Reunion",
+    "Praise"
+   ],
+   "summary": "She returns to her body for a bed cocoon and tether-open affection, then turns to guild politics and a blind registry reform culminating in women's majority results and a seal ceremony."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 49,
+   "title": "Beast Hunt, Bath, and a Forty-Two-Day Threat",
+   "startLine": 369325,
+   "endLine": 370870,
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen"
+   ],
+   "around": [],
+   "themes": [
+    "War / battle",
+    "Bath",
+    "Pregnancy",
+    "Possessive",
+    "Dominance",
+    "I dominate",
+    "Jealousy"
+   ],
+   "summary": "A pregnant beast hunt and fierce kiss lead to bath teasing and sleep, then morning keystone banter escalates into a scheduled post-birth marathon threat."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 50,
+   "title": "Twins Named, Sabbatical Begun",
+   "startLine": 370871,
+   "endLine": 374092,
+   "main": [
+    "Ysbail",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Trevin"
+   ],
+   "around": [],
+   "themes": [
+    "Pregnancy",
+    "Breeding",
+    "Possessive",
+    "Dominance",
+    "Submission",
+    "I'm submissive",
+    "Mind break",
+    "Lactation",
+    "Milking",
+    "Jealousy",
+    "Separation"
+   ],
+   "summary": "The unborn twins are named amid bedside teasing that escalates into a pregnant pack claiming; fear of the postpartum rotation drives a brief consciousness decoupling, then a montage through the birth to the first postpartum rotation, interrupted by a jealous remark about the newborns' appearance."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 51,
+   "title": "A Prince in Port, a Wife in the Bathhouse",
+   "startLine": 374093,
+   "endLine": 379397,
+   "main": [
+    "Ysbail",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Trevin"
+   ],
+   "around": [
+    "Lady Cecily"
+   ],
+   "themes": [
+    "Jealousy",
+    "Possessive",
+    "Confession",
+    "Bath",
+    "First time",
+    "Breeding",
+    "Impregnation",
+    "Pregnancy",
+    "I dominate",
+    "Submission",
+    "Praise",
+    "Separation"
+   ],
+   "summary": "The jealousy remark is confronted, the sabbatical is halted by a male-form inversion, and a day of freedom in Port Mira exposes how differently the consorts treat that form; a bathhouse encounter with one consort leads through mutual inversion to a first night as a woman, a deliberate pregnancy, and the pack's jealous tribunal."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 52,
+   "title": "The Sabotage Confessed, Six Wives",
+   "startLine": 379398,
+   "endLine": 384066,
+   "main": [
+    "Ysbail",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Trevin"
+   ],
+   "around": [],
+   "themes": [
+    "Confession",
+    "Pregnancy",
+    "Possessive",
+    "Praise",
+    "Dominance",
+    "Submission",
+    "I'm submissive",
+    "Mind break",
+    "Jealousy"
+   ],
+   "summary": "Months into the pregnancy, the contraceptive sabotage is confronted and met with a cathartic confession and a pack-wide heart-to-heart; all five remaining consorts invert, claim the small female form together, chase an escape through town, and later negotiate affection and fear before a terrace claiming and a secret cipher."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 53,
+   "title": "Assassination, Rescue, and Obedience",
+   "startLine": 384067,
+   "endLine": 388598,
+   "main": [
+    "Ysbail",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Trevin"
+   ],
+   "around": [
+    "Cora",
+    "Lady Theris"
+   ],
+   "themes": [
+    "Rescue",
+    "War / battle",
+    "Possessive",
+    "Praise",
+    "Massage",
+    "Submission",
+    "I'm submissive",
+    "Mind break",
+    "Dominance",
+    "Pregnancy"
+   ],
+   "summary": "A secret assassination request reveals a trafficking cult targeting women; a discreet killing and barge rescue follow, the consorts learn the truth on her return, and a joint assault frees more captives, after which total obedience, praise, and massage turn into a slow claiming, morning reconciliation, and a market outing with all six wives."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 54,
+   "title": "Rage on the Terrace, Two First Nights",
+   "startLine": 388599,
+   "endLine": 390358,
+   "main": [
+    "Ysbail",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Trevin"
+   ],
+   "around": [],
+   "themes": [
+    "Possessive",
+    "Pregnancy",
+    "First time",
+    "Breeding",
+    "Impregnation",
+    "I dominate",
+    "Submission",
+    "Praise",
+    "Confession"
+   ],
+   "summary": "An attacker tries to use the women's parasite weapon on the wives, provoking a terrifying protective rage that arouses the pack; back at the manor the pregnant wife is taken first, the twin inverts for a tailored first night, and the remaining four invert with feigned emergencies to demand their own."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 55,
+   "title": "Tailored First Nights, a Wife Withdrawn",
+   "startLine": 390359,
+   "endLine": 395149,
+   "main": [
+    "Ysbail",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Trevin"
+   ],
+   "around": [
+    "Vespera va Theris"
+   ],
+   "themes": [
+    "First time",
+    "Blindfold",
+    "Restraint",
+    "Bath",
+    "Breeding",
+    "Impregnation",
+    "Pregnancy",
+    "Confession",
+    "Possessive",
+    "I dominate",
+    "Submission",
+    "Separation",
+    "Wedding / marriage"
+   ],
+   "summary": "Tailored first nights follow for the remaining four wives — blindfolded worship, a restrained hunt, a wolf-eared bath hunt, and a forced-marriage audit ending in a rare love confession — but the tenderness shown only to female forms curdles into disgust, a hollow male performance, an audit audience, and a confrontation over the resulting pregnancies."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 56,
+   "title": "Songs Behind the Door, Dancing Beyond It",
+   "startLine": 395150,
+   "endLine": 397663,
+   "main": [
+    "Ysbail",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Trevin"
+   ],
+   "around": [
+    "Vespera va Theris"
+   ],
+   "themes": [
+    "Pregnancy",
+    "Confession",
+    "Possessive",
+    "Separation"
+   ],
+   "summary": "Living as a doting male prince while all six consorts carry pregnancies, she sings devastating songs to the children that expose unspoken hurt to the listeners outside the nursery. She secretly dissolves to a women's dance hall to dance veiled in her female body; the consorts discover and quietly protect the outings instead of stopping them. A charged meeting with a stranger there ends in a truth exchanged for an open-ended boon, and the arc closes with the first consort-borne birth."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 57,
+   "title": "The Love That Did Not Return",
+   "startLine": 397664,
+   "endLine": 400259,
+   "main": [
+    "Ysbail",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Trevin"
+   ],
+   "around": [
+    "Vespera va Theris",
+    "Cora"
+   ],
+   "themes": [
+    "Pregnancy",
+    "Confession",
+    "Possessive",
+    "Separation"
+   ],
+   "summary": "A maritime arbitration is settled before three more consorts give birth, followed by the remaining three, bringing the household to eleven children. In the family nest a rare love song leads to the central confession: years of rarely hearing that she was loved drove her behind the wall, and the consorts finally explain why they withheld the words. She realizes the burning, desiring love she once had is gone even though warm care remains, terrifying them with the prospect of polite, loveless devotion across an immortal lifetime. Recovery, registration, elemental profiles, schedules, and tutor planning follow."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 58,
+   "title": "Milk, Maids, and Binding Oaths",
+   "startLine": 400260,
+   "endLine": 402742,
+   "main": [
+    "Ysbail",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Trevin"
+   ],
+   "around": [
+    "Cora"
+   ],
+   "themes": [
+    "Jealousy",
+    "Lactation",
+    "Milking",
+    "Possessive",
+    "Dominance",
+    "Submission",
+    "I'm submissive",
+    "Mind break",
+    "Praise"
+   ],
+   "summary": "Postpartum jealousy over past encounters turns into her tasting milk from all six nursing consorts and sleepily demanding maid outfits. After daytime household scheduling and tutor-candidate messages, an explicit pack night expands from one consort to all six. A week later the consorts surprise her in maid uniforms; overwhelmed and mind-melted while nursing, she agrees to three binding concessions on curriculum attendance, uniform roleplay, and a future nursery horizon."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 59,
+   "title": "Refusing the Trap, Running the Study",
+   "startLine": 402743,
+   "endLine": 404638,
+   "main": [
+    "Ysbail",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Trevin"
+   ],
+   "around": [],
+   "themes": [
+    "Dominance",
+    "I dominate",
+    "Submission",
+    "Lactation",
+    "Milking",
+    "Mind break",
+    "Possessive",
+    "Praise",
+    "Restraint"
+   ],
+   "summary": "Waking to remember the concessions extracted while mind-melted, she refuses the domestic trap and reasserts her continental projects, revoking the classroom mandate and delegating tutor vetting. In male form she explicitly dominates a rotating sequence of consorts in the study while business is handled around them, deliberately avoiding pregnancy; one turn derails into tenderness instead. The arc ends in a teasing bed pile, mortified performance feedback, and a montage toward restarting the Wind Corridors."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 60,
+   "title": "The Word That Unmade Her",
+   "startLine": 404639,
+   "endLine": 408928,
+   "main": [
+    "Ysbail",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Trevin"
+   ],
+   "around": [
+    "Morwenna Mercer",
+    "Cora",
+    "Hadrian"
+   ],
+   "themes": [
+    "Possessive",
+    "Confession",
+    "Separation",
+    "Rescue",
+    "Reunion",
+    "Bath"
+   ],
+   "summary": "Wind Corridors and the tutor system advance while the eldest children's possessiveness and freezing stillness prompt a consultation on teaching empathy and restraint; an overheard taxonomy of each consort's drive ends in comfort and a deep kiss. The consorts revert to male forms and plan playful payback, but careless words about managing and enduring her care wound her so deeply she dissolves past the safe limit and nearly disperses. Called back by a harmonic beacon, she reforms with severe memory loss, is rescued, warmed, and re-anchored, then politely withdraws the last layer of tenderness. Days of civility and deflected penance follow until she summons all six to the study."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 61,
+   "title": "No Glue, Then a Stolen Second Chance",
+   "startLine": 408929,
+   "endLine": 413536,
+   "main": [
+    "Ysbail",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Trevin"
+   ],
+   "around": [],
+   "themes": [
+    "Confession",
+    "Possessive",
+    "Separation",
+    "Stasis / freeze",
+    "Wedding / marriage"
+   ],
+   "summary": "In a study tribunal she rejects money, penance, and theatrics, saying she only ever wanted their love and that the damage cannot be glued back together. Years later, guilt curdles into a secret plot: the consorts force her continuum backward to fourteen and block her adult memories under a fabricated eighteen-year stasis cover story, hoping to court her again and prevent further coolings. She wakes accepting the cover story, meets the children, spars, discusses betrothal, and is escorted through meals and a market outing, ending in the artisan quarter. All post-regression material is age-marked minor and excluded from scenes."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 62,
+   "title": "Dancing in the Market, Digging Under the Cover Story",
+   "startLine": 413537,
+   "endLine": 417251,
+   "main": [
+    "Ysbail",
+    "Kaelen",
+    "Trevin",
+    "Julian",
+    "Cyprian",
+    "Alaric",
+    "Silas"
+   ],
+   "around": [
+    "Caelum",
+    "Isolde",
+    "Cora",
+    "Hadrian",
+    "Mercer"
+   ],
+   "themes": [
+    "Festival",
+    "Confession",
+    "Possessive",
+    "Jealousy",
+    "Reunion"
+   ],
+   "summary": "At fourteen, Ysbail dances at a mountain market festival, and a careless, distancing remark from her consorts breaks into an open emotional confrontation in which they confess their love and penance. Back at the aerie she delights in the eleven children, hears the fabricated stasis cover story, grows suspicious of her parents' absence, and quietly finds a journal that reveals the regression behind it. Playing along while she investigates, she withstands pressure over a suitor court, sets non-negotiable terms that bring her parents and secular tutors home, and a two-year domestic montage carries her to seventeen and an invitation to the Theris tournament festival."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 63,
+   "title": "The Road to the Capital and the Junior Exhibition",
+   "startLine": 417252,
+   "endLine": 419358,
+   "main": [
+    "Ysbail",
+    "Kaelen",
+    "Trevin",
+    "Julian",
+    "Cyprian",
+    "Alaric",
+    "Silas",
+    "Caelum"
+   ],
+   "around": [
+    "Isolde",
+    "Aria",
+    "Darius",
+    "Lucian",
+    "Elowen",
+    "Morrigan",
+    "Helios",
+    "Mistral",
+    "Selene",
+    "Raiden",
+    "Mercer",
+    "Cora",
+    "Hadrian"
+   ],
+   "themes": [
+    "Festival",
+    "Tournament",
+    "Possessive",
+    "Jealousy"
+   ],
+   "summary": "Now seventeen, Ysbail accepts the Theris invitation and travels by carriage corridor with her consorts, parents, tutors, and all eleven children so the family can see ordinary towns along the way. Their veiled arrival at the capital market draws crowds, rumors, and a young suitor's festival token, which she declines kindly before the family launches lantern boats. That evening they debate how much of Caelum's multi-root ability should ever go on record at an academy, and the next morning the junior exhibition begins, ending as a frightened copper-curled charity candidate approaches the testing array."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 64,
+   "title": "Wardship, Confessions, and the Festival Midway",
+   "startLine": 419359,
+   "endLine": 423411,
+   "main": [
+    "Ysbail",
+    "Vivi",
+    "Caelum",
+    "Trevin",
+    "Kaelen",
+    "Julian",
+    "Silas",
+    "Cyprian",
+    "Alaric"
+   ],
+   "around": [
+    "Cora",
+    "Hadrian",
+    "Mercer",
+    "Valen",
+    "Aria"
+   ],
+   "themes": [
+    "Rescue",
+    "Tournament",
+    "Festival",
+    "Confession",
+    "Possessive",
+    "Wedding / marriage"
+   ],
+   "summary": "The charity candidate Vivi's unregistered lightning breaches the testing array, and Ysbail and Trevin ground the charge and claim her as a sovereign ward before the Aerarchy can take her, then feed, reassure, and shop for her as family. Between senior exhibition matches she talks Caelum down from his rigid, self-punishing composure, and at the townhouse feast a bluff about what she knows draws out the consorts' full confession about the porcelain-wall years, the legally ambiguous marriage, and the courtship and restitution they owe. She answers that she is her own present self, not simply the woman they lost, and the festival continues onto the midway with games, prizes, and sweet stalls shortly before her eighteenth birthday."
+  },
+  {
+   "lifetime": "Aetheris",
+   "arc": 65,
+   "title": "Skittles, a Wooden Clipper, and the Carousel",
+   "startLine": 423412,
+   "endLine": 423639,
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Julian",
+    "Cyprian",
+    "Caelum",
+    "Vivi"
+   ],
+   "around": [
+    "Alaric",
+    "Silas",
+    "Kaelen",
+    "Cora",
+    "Hadrian",
+    "Isolde",
+    "Lucian",
+    "Elowen",
+    "Selene"
+   ],
+   "themes": [
+    "Festival"
+   ],
+   "summary": "At the Theris midway pavilions, Ysbail asks what games her consorts themselves want to play and they settle on a round-robin, starting with Whirlwind Skittles. Trevin, Julian, and Cyprian take the final peg together in one coordinated strike and win a carved wooden wind-clipper, and the group then turns aside to join Caelum, Vivi, and the other children at the carousel."
   }
  ]
 }
