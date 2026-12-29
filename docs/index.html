@@ -587,7 +587,14 @@ function renderFilters(){
   const bar=$("filterBar");if(!bar)return;
   const _open=new Set([...bar.querySelectorAll("details")].filter(d=>d.open).map(d=>d.querySelector("summary").textContent.replace(/ \(\d+ selected\)$/,"")));
   const chip=(label,onclick,active)=>'<button class="'+(active?"":"ghost")+'" style="margin:0 6px 6px 0;padding:4px 10px;border-radius:999px" onclick="'+onclick+'">'+esc(label)+(active?" ✕":"")+'</button>';
-  let h='<details open><summary style="cursor:pointer">Scene type</summary>';
+  let h='';
+  const applied=[...[...filterSceneTypes].map(t=>({label:{explicit:"Explicit / smut",smutty:"Teasing / possessive",tension:"Tension"}[t],fn:"toggleSceneType('"+t+"')"})),
+    ...[...filterLifetimes].map(n=>({label:n,fn:"toggleLifetimeFilter('"+n.replace(/'/g,"\\'")+"')"})),
+    ...[...filterArcs].map(k=>({label:k.replace("|"," · Arc "),fn:"toggleArcFilter('"+k.replace(/'/g,"\\'")+"')"})),
+    ...[...filterThemes].map(t=>({label:t,fn:"toggleThemeFilter('"+t.replace(/'/g,"\\'")+"')"})),
+    ...[...filterCharacters].map(n=>({label:n,fn:"toggleCharacterFilter('"+n+"')"}))];
+  if(applied.length)h+='<div class="meta" style="margin-bottom:6px">Applied filters:</div><div style="margin-bottom:10px">'+applied.map(a=>chip(a.label,a.fn,true)).join("")+'</div>';
+  h+='<details open><summary style="cursor:pointer">Scene type</summary>';
   h+='<div class="meta" style="margin:6px 0">None ticked means all three.</div>';
   h+=[["explicit","Explicit / smut"],["smutty","Teasing / possessive"],["tension","Tension"]].map(([t,label])=>'<label style="display:block;font-size:15px;color:var(--ink);margin:4px 0;cursor:pointer"><input type="checkbox" '+(filterSceneTypes.has(t)?"checked":"")+' onchange="toggleSceneType(\''+t+'\')"> '+label+'</label>').join("");
   h+='<button style="margin:8px 0 14px;width:100%" onclick="findScenes()">Find scenes</button></details>';
