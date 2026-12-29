@@ -60,6 +60,10 @@
       <p class="privacy" style="margin:0">Runs entirely in this browser tab. The file is never uploaded anywhere, so size does not matter.</p>
     </div>
     <input type="file" id="file" accept=".txt,text/plain" hidden>
+    <details style="margin-top:14px"><summary style="cursor:pointer">Paste a new part instead</summary>
+      <textarea id="pasteText" rows="6" placeholder="Paste the new transcript part here..." style="width:100%;margin-top:10px;padding:10px;border-radius:8px;font-family:inherit;box-sizing:border-box"></textarea>
+      <button id="appendPaste" style="margin-top:8px">Append pasted text</button>
+    </details>
     <div class="row" style="margin-top:18px">
       <div><label>Start from</label>
         <select id="startMode" style="padding:8px;border-radius:8px;font-family:inherit">
@@ -165,33 +169,96 @@ function lineOverlap(storedLines,newLines,cap){
   }
   return j;
 }
+// Anchor block: first/last `count` non-empty lines, as a contiguous slice.
+function anchorBlock(lines,fromEnd,count){
+  count=count||20;
+  if(fromEnd){
+    let b=lines.length-1;while(b>=0&&!lines[b].trim())b--;
+    if(b<0)return null;
+    let a=b,seen=0;
+    while(a>=0&&seen<count){if(lines[a].trim())seen++;if(seen<count)a--;}
+    if(a<0)a=0;
+    return{start:a,end:b+1,lines:lines.slice(a,b+1),nonEmpty:seen};
+  }
+  let a=0;while(a<lines.length&&!lines[a].trim())a++;
+  if(a>=lines.length)return null;
+  let b=a,seen=0;
+  while(b<lines.length&&seen<count&&b-a<400){if(lines[b].trim())seen++;b++;}
+  return{start:a,end:b,lines:lines.slice(a,b),nonEmpty:seen};
+}
+// Last index >=from where needle occurs contiguously in hay, or -1.
+function findBlock(hay,needle,from){
+  if(!needle.length||needle.length>hay.length)return -1;
+  let found=-1;
+  for(let i=Math.max(0,from||0);i+needle.length<=hay.length;i++){
+    if(hay[i]!==needle[0])continue;
+    let ok=true;
+    for(let j=1;j<needle.length;j++)if(hay[i+j]!==needle[j]){ok=false;break;}
+    if(ok)found=i;
+  }
+  return found;
+}
 function mergeTranscript(storedText,newText){
-  if(!storedText)return{text:newText,appendedChars:newText.length,
-    appendedLines:newText.split("\n").length,overlapLines:0,contained:false};
-  if(storedText.includes(newText))return{text:storedText,appendedChars:0,
-    appendedLines:0,overlapLines:newText.split("\n").length,contained:true};
+  const done=(text,appendedLines,appendedChars,extra)=>Object.assign(
+    {text,appendedLines,appendedChars,overlapLines:0,replacedTailLines:0,contained:false,mode:"append"},extra||{});
+  if(!storedText)return done(newText,newText.split("\n").length,newText.length,{mode:"new"});
+  if(storedText.includes(newText))return done(storedText,0,0,
+    {overlapLines:newText.split("\n").length,contained:true,mode:"contained"});
   if(newText.startsWith(storedText)){
     const rest=newText.slice(storedText.length);
-    return{text:newText,appendedChars:rest.length,
-      appendedLines:rest?rest.split("\n").length- (rest.startsWith("\n")?1:0):0,
-      overlapLines:storedText.split("\n").length,contained:false};
+    return done(newText,rest?rest.split("\n").length-(rest.startsWith("\n")?1:0):0,rest.length,
+      {overlapLines:storedText.split("\n").length,mode:"extension"});
   }
   const sLines=storedText.split("\n"),nLines=newText.split("\n");
   if(sLines.length>1&&sLines[sLines.length-1]==="")sLines.pop();
+  if(nLines.length>1&&nLines[nLines.length-1]==="")nLines.pop();
   const base=sLines.join("\n");
+  // Overlap anywhere, case A: the new text's opening anchor already sits
+  // inside the stored tail (e.g. a fuller lifetime replacing a partial
+  // tail). Truncate stored at the match and append the new text from
+  // there, instead of duplicating the partial copy.
+  const head=anchorBlock(nLines,false,20);
+  if(head&&head.nonEmpty>=5&&head.lines.join("\n").length>=200){
+    const from=Math.max(0,sLines.length-60000);
+    const at=findBlock(sLines,head.lines,from);
+    if(at>=0){
+      const replaced=sLines.length-at;
+      if(nLines.length-head.start>replaced){
+        const kept=sLines.slice(0,at);
+        const text=(kept.length?kept.join("\n")+"\n":"")+nLines.slice(head.start).join("\n");
+        const pureOverlap=sLines.slice(at).every((l,i)=>l===nLines[head.start+i]);
+        return done(text,nLines.length-head.start,text.length-(kept.length?kept.join("\n").length+1:0),
+          {replacedTailLines:pureOverlap?0:replaced,overlapLines:replaced,
+           mode:pureOverlap?"overlap":"replaced-tail"});
+      }
+    }
+  }
+  // Overlap anywhere, case B: the stored tail anchor appears inside the
+  // new text (new part recaps already-stored material, then continues).
+  // Append only what follows it.
+  const tail=anchorBlock(sLines,true,20);
+  if(tail&&tail.nonEmpty>=5&&tail.lines.join("\n").length>=200){
+    const at=findBlock(nLines,tail.lines,0);
+    if(at>=0){
+      const rest=nLines.slice(at+tail.lines.length);
+      if(!rest.length)return done(storedText,0,0,
+        {overlapLines:at+tail.lines.length,contained:true,mode:"contained"});
+      const addition="\n"+rest.join("\n");
+      return done(base+addition,rest.length,addition.length,
+        {overlapLines:at+tail.lines.length,mode:"overlap-anywhere"});
+    }
+  }
+  // Classic suffix/prefix overlap.
   const k=lineOverlap(sLines,nLines,5000);
   if(k>0){
     const rest=nLines.slice(k);
-    if(!rest.length)return{text:storedText,appendedChars:0,appendedLines:0,
-      overlapLines:k,contained:true};
+    if(!rest.length)return done(storedText,0,0,{overlapLines:k,contained:true,mode:"contained"});
     const addition="\n"+rest.join("\n");
-    return{text:base+addition,appendedChars:addition.length,
-      appendedLines:rest.length,overlapLines:k,contained:false};
+    return done(base+addition,rest.length,addition.length,{overlapLines:k,mode:"overlap"});
   }
   const sep=storedText.endsWith("\n")?"":"\n";
   const addition=sep+newText;
-  return{text:storedText+addition,appendedChars:addition.length,
-    appendedLines:nLines.length,overlapLines:0,contained:false};
+  return done(storedText+addition,nLines.length,addition.length,{});
 }
 function setDoc(name,text,note){
   const lines=text.split("\n");
@@ -202,21 +269,36 @@ function setDoc(name,text,note){
     " chars, "+wordCount(text).toLocaleString()+" words."+(note?"\n"+note:"")+"\nReady.";
   $("run").disabled=false;
 }
-async function load(f){
-  $("statusCard").hidden=false;
-  $("status").textContent="Reading "+f.name+" ("+(f.size/1048576).toFixed(1)+" MB) locally...";
-  const text=await f.text();
+async function appendText(name,text){
   let stored=null;
   try{stored=await idbGet();}catch(e){}
   const merged=mergeTranscript(stored?stored.text:"",text);
-  try{await idbSet({name:f.name,text:merged.text,updated:Date.now()});}catch(e){}
-  const note=merged.contained
-    ?"Upload already contained in permanent transcript; nothing appended."
+  try{await idbSet({name,text:merged.text,updated:Date.now()});}catch(e){}
+  const note=merged.mode==="contained"
+    ?"Already contained in permanent transcript; nothing appended."
+    :merged.mode==="replaced-tail"
+    ?"Replaced the last "+merged.replacedTailLines.toLocaleString()+
+     " line(s) of the permanent transcript with this fuller copy ("+
+     merged.appendedLines.toLocaleString()+" line(s) in its place)."
     :"Appended "+merged.appendedLines.toLocaleString()+" line(s), "+
      merged.appendedChars.toLocaleString()+" chars"+
      (merged.overlapLines?" (overlap deduped: "+merged.overlapLines.toLocaleString()+" line(s))":"")+".";
-  setDoc(f.name,merged.text,note);
+  setDoc(name,merged.text,note);
+  return merged;
 }
+async function load(f){
+  $("statusCard").hidden=false;
+  $("status").textContent="Reading "+f.name+" ("+(f.size/1048576).toFixed(1)+" MB) locally...";
+  await appendText(f.name,await f.text());
+}
+$("appendPaste").onclick=async()=>{
+  const text=$("pasteText").value;
+  if(!text.trim()){$("statusCard").hidden=false;
+    $("status").textContent="Paste the new part first, then Append pasted text.";return;}
+  $("appendPaste").disabled=true;
+  try{await appendText("Pasted text",text);$("pasteText").value="";}
+  finally{$("appendPaste").disabled=false;}
+};
 $("dlPermanent").onclick=async()=>{
   let stored=null;try{stored=await idbGet();}catch(e){}
   const text=(stored&&stored.text)||(doc&&doc.text);
