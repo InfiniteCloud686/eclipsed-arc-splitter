@@ -574,14 +574,14 @@ window.findScenes=async()=>{aborted=false;$("abort").hidden=false;
       const perK=Math.max(words/1000,0.1);
       const catDensity={explicit:sc.explicit/perK,smutty:sc.smutty/perK,tension:sc.tension/perK};
       if((density>=22&&(sc.explicit>=4||sc.smutty>=5||sc.tension>=6))||
-         (catDensity.explicit>=6&&sc.explicit>=6)||catDensity.smutty>=11||catDensity.tension>=9)
+         (catDensity.explicit>=5&&sc.explicit>=5)||catDensity.smutty>=11||catDensity.tension>=9)
         scenes.push({...seg,density:Math.round(density),catDensity,...sc});
     }
   }
   scenes.sort((x,y)=>x.lifetime.localeCompare(y.lifetime)||x.arc-y.arc||x.start-y.start);
   const merged=[];
   for(const sc of scenes){const prev=merged[merged.length-1];
-    if(prev&&prev.lifetime===sc.lifetime&&prev.arc===sc.arc&&sc.start-prev.start<700&&prev.body.length+sc.body.length<70000){
+    if(prev&&prev.lifetime===sc.lifetime&&prev.arc===sc.arc&&sc.start-prev.start<250&&prev.body.length+sc.body.length<35000){
       if(!prev.body.includes(sc.body.slice(0,200)))prev.body+="\n\n"+sc.body;
       prev.explicit+=sc.explicit;prev.smutty+=sc.smutty;prev.tension+=sc.tension;
       prev.density=Math.max(prev.density,sc.density);
@@ -601,7 +601,7 @@ function scenePasses(sc){
   if(filterArcs.size&&!filterArcs.has(sc.lifetime+"|"+sc.arc))return false;
   if(filterCharacters.size&&![...filterCharacters].every(n=>castIn(sc.body).main.includes(n)))return false;
   if(filterThemes.size&&!themeMatch(sc.body))return false;
-  if(filterSceneTypes.size&&![...filterSceneTypes].some(t=>sc.catDensity?sc.catDensity[t]>=(t==="explicit"?6:t==="smutty"?11:9)&&(t!=="explicit"||sc.explicit>=6):sc[t]>=4))return false;
+  if(filterSceneTypes.size&&![...filterSceneTypes].some(t=>sc.catDensity?sc.catDensity[t]>=(t==="explicit"?5:t==="smutty"?11:9)&&(t!=="explicit"||sc.explicit>=5):sc[t]>=4))return false;
   return true;
 }
 function renderScenes(){
