@@ -1,0 +1,4074 @@
+{
+ "lifetimes": [
+  {
+   "name": "Original Timeline",
+   "startLine": 1,
+   "endLine": 75410,
+   "summary": "Yunshu arrives at Eclipsed Academy as a wind-elemental student, breaks the Accord and the Council, becomes a godlike Architect, and builds a family and a remade world with Silas and Julian through marriage, exile, captivity, a five-hundred-year sealing, and timeline swaps. It ends as the Tenth Loom strands her husbands elsewhere and their widowed counterparts arrive."
+  },
+  {
+   "name": "Widowers",
+   "startLine": 75411,
+   "endLine": 98498,
+   "summary": "Older widowed versions of her husbands cross into her world and are folded into the family, through trauma-healing, madness, renaming, transformation, four heirs, and proposals, until she rules as a binary Sovereign and prepares a Day 1 replay. It is an era of possessive devotion tested against autonomy, ending in release, re-suture, and a fifth anchor waking."
+  },
+  {
+   "name": "Replay Timeline",
+   "startLine": 98499,
+   "endLine": 150776,
+   "summary": "A memory-wiped Day 1 restart lets her live openly as a prodigy student while investigators, suitors, and returning memories rebuild her court around her. It ends in parity reforms, severance, a tribulation decree, and one full mortal lifetime before the grand reset."
+  },
+  {
+   "name": "Guoshi era",
+   "startLine": 150777,
+   "endLine": 178080,
+   "summary": "Yunshu reincarnates as the Guoshi of Sui and raises her six reborn disciples from infancy through childhood court intrigue into adulthood, where devotion turns possessive, costing her a death, a fox year, and eighty years of penance before reconciliation. The era closes with amnesiac simulations and a West Spire aftermath that forges the seven into a single Hand ahead of the next lifetime."
+  },
+  {
+   "name": "Cang Lan",
+   "startLine": 178081,
+   "endLine": 224968,
+   "summary": "Amnesiac Elder Yunshu raises six dragon-rooted calamity stars into gods, survives the Nullification and hell realm, and then governs, transmigrates through story worlds, and designs the next shared reincarnation. It is a lifetime of found family, possessive devotion, and saving worlds by following her heart."
+  },
+  {
+   "endLine": 261947,
+   "name": "Aetheris",
+   "startLine": 224969,
+   "summary": "This file covers only the opening portion of the Aetheris lifetime: a reincarnation into a five-kingdom world is designed and begun, the seven prophesied stars are gathered as children at an academy, and the story follows them through hiding, family and political maneuvering, a public gala reveal, and a negotiated separation, ending in the mid-teens with an unresolved crystal threat. The remainder of the lifetime is not present in this transcript."
+  }
+ ],
+ "arcs": [
+  {
+   "lifetime": "Original Timeline",
+   "arc": 1,
+   "title": "Day One: Arrival, Induction, and the Sabotaged Flight Test",
+   "startLine": 1,
+   "endLine": 1700,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas",
+    "Lyra"
+   ],
+   "around": [
+    "Kaelen",
+    "Vance",
+    "Hallowell"
+   ],
+   "themes": [
+    "Exam / graduation",
+    "Rescue"
+   ],
+   "summary": "Yunshu arrives at the Academy, meets Julian, Silas, and Lyra, survives a sabotaged flight test, and helps investigate a curfew perimeter breach."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 2,
+   "title": "Day Two, the Corridor Heist, and the Ghost Key",
+   "startLine": 1701,
+   "endLine": 5312,
+   "main": [
+    "Yunshu",
+    "Lyra",
+    "Marek",
+    "Silas",
+    "Julian"
+   ],
+   "around": [
+    "Nessa",
+    "Tomas",
+    "Mira",
+    "Pavel",
+    "Ilyan",
+    "Vance",
+    "Ling"
+   ],
+   "themes": [
+    "Exam / graduation",
+    "Rescue"
+   ],
+   "summary": "Classes and new friendships lead Yunshu into a corridor heist that uncovers the Ghost Key, hidden visions, and a century-old diary exposing the Accord."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 3,
+   "title": "The Dud Cover and Ending the Accord",
+   "startLine": 5313,
+   "endLine": 8228,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian"
+   ],
+   "around": [
+    "Lyra",
+    "Marek",
+    "Ivy",
+    "Nessa",
+    "Tomas",
+    "Aris",
+    "Rane",
+    "Krell",
+    "Vance"
+   ],
+   "themes": [
+    "Rescue",
+    "War / battle",
+    "Jealousy"
+   ],
+   "summary": "Playing the harmless dud under investigation, Yunshu trains with Silas and retunes the fountain reservoir, shattering the Academy dampening field."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 4,
+   "title": "Aftermath, the Loom, the Iron-Spires, and a First Night",
+   "startLine": 8229,
+   "endLine": 11498,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian"
+   ],
+   "around": [
+    "Lyra",
+    "Marek",
+    "Ivy",
+    "Toby",
+    "Aris",
+    "Vance",
+    "Ling"
+   ],
+   "themes": [
+    "War / battle",
+    "Rescue",
+    "Stasis / freeze",
+    "First time",
+    "Possessive"
+   ],
+   "summary": "Yunshu confronts the elders and her mother, absorbs the Council Loom, exposes Marek, rescues the Iron-Spires prisoners, and begins her intimate bond with Silas."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 5,
+   "title": "The Bond Deepens, a Treason Trial, and the Aether-Forge",
+   "startLine": 11499,
+   "endLine": 14996,
+   "main": [
+    "Yunshu",
+    "Silas"
+   ],
+   "around": [
+    "Julian",
+    "Marek",
+    "Aris",
+    "Vance",
+    "Nessa"
+   ],
+   "themes": [
+    "Breeding",
+    "Pregnancy",
+    "Possessive",
+    "Dominance",
+    "Submission",
+    "I'm submissive",
+    "War / battle",
+    "Rescue"
+   ],
+   "summary": "As the bond and its seed transform Yunshu, she presides over a treason trial, defeats Council forces, and destroys the Aether-Forge."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 6,
+   "title": "The Summons, the Sabotage Plot, and the Loom-Vessel",
+   "startLine": 14997,
+   "endLine": 17263,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian"
+   ],
+   "around": [
+    "Marek",
+    "Ivy",
+    "Dara",
+    "Constance",
+    "Edith"
+   ],
+   "themes": [
+    "Possessive",
+    "Dominance",
+    "I dominate",
+    "Jealousy",
+    "Praise"
+   ],
+   "summary": "A formal summons to the Cloister dinner arrives while Yunshu foils a student sabotage plot and investigates a Loom-Vessel in Julian's lab."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 7,
+   "title": "The Cloister Dinner, a Portrait, and the Black Chamber Raid",
+   "startLine": 17264,
+   "endLine": 17925,
+   "main": [
+    "Yunshu",
+    "Silas"
+   ],
+   "around": [
+    "Roman",
+    "Nell",
+    "Dara",
+    "Rhea",
+    "Thorne",
+    "Julian"
+   ],
+   "themes": [
+    "Rescue",
+    "Stasis / freeze",
+    "War / battle"
+   ],
+   "summary": "At the Cloister dinner Yunshu passes the Soul-Mirror test, traces Rhea's portrait tether, and raids the Black Chamber to free its captives."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 8,
+   "title": "The Loom's Heart, the Purge, and the Fall of the Council",
+   "startLine": 17926,
+   "endLine": 18824,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian"
+   ],
+   "around": [
+    "Dara",
+    "Hakan",
+    "Rhea"
+   ],
+   "themes": [
+    "War / battle",
+    "Rescue",
+    "Festival",
+    "Stasis / freeze"
+   ],
+   "summary": "Yunshu absorbs the Loom's Heart, breaks the Draken and the Council's Dyson Shell, restores stolen souls, and celebrates the Council's fall."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 9,
+   "title": "The Elder, the Inheritance Surge, and the Sabbatical",
+   "startLine": 18825,
+   "endLine": 19958,
+   "main": [
+    "Yunshu",
+    "Silas"
+   ],
+   "around": [
+    "Julian",
+    "Roman",
+    "Nell",
+    "Hakan",
+    "Ling"
+   ],
+   "themes": [
+    "Separation",
+    "Possessive",
+    "Stasis / freeze"
+   ],
+   "summary": "Yunshu excommunicates the Great Elder, absorbs the ancestral inheritance surge, deletes remaining bunkers, and withdraws on sabbatical with Silas."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 10,
+   "title": "The Travel Year and Wedding Preparations",
+   "startLine": 19959,
+   "endLine": 24930,
+   "main": [
+    "Yunshu",
+    "Silas"
+   ],
+   "around": [
+    "Julian",
+    "Roman",
+    "Nell",
+    "Wei",
+    "Fang",
+    "Rhea"
+   ],
+   "themes": [
+    "Wedding / marriage",
+    "Possessive",
+    "Jealousy",
+    "Bath"
+   ],
+   "summary": "Yunshu and Silas travel, remake the Cloister, meet her parents, and prepare the traditional wedding gauntlet and banquet."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 11,
+   "title": "The Wedding, the False Contract, and a Birth",
+   "startLine": 24931,
+   "endLine": 26681,
+   "main": [
+    "Yunshu",
+    "Silas"
+   ],
+   "around": [
+    "Julian",
+    "Yaolan"
+   ],
+   "themes": [
+    "Wedding / marriage",
+    "Pregnancy",
+    "Possessive",
+    "Restraint",
+    "Separation",
+    "Rescue",
+    "Reunion"
+   ],
+   "summary": "A false contract disrupts the wedding and triggers Silas's possessive break, driving Yunshu into hiding until their daughter Yaolan is born and they reunite."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 12,
+   "title": "Infancy, the Hundred-Day Feast, and the Mirror-Echo",
+   "startLine": 26682,
+   "endLine": 30047,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Yaolan"
+   ],
+   "around": [
+    "Julian",
+    "Roman",
+    "Nell",
+    "Marek",
+    "Aris"
+   ],
+   "themes": [
+    "Festival",
+    "Praise",
+    "Dominance",
+    "I dominate",
+    "Submission",
+    "Restraint",
+    "Jealousy"
+   ],
+   "summary": "Yaolan's phasing infancy and hundred-day feast unfold alongside a Mirror-Echo threat and Yunshu's playful emperor-and-consort domestic rule."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 13,
+   "title": "Planetary Healing, the Master Stylus, and the Gobi",
+   "startLine": 30048,
+   "endLine": 32139,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian"
+   ],
+   "around": [
+    "Yaolan",
+    "Aris",
+    "Roman",
+    "Chen"
+   ],
+   "themes": [
+    "Jealousy",
+    "Praise",
+    "Gala",
+    "Rescue",
+    "War / battle"
+   ],
+   "summary": "Yunshu heals siphon-scarred lands, claims the Master Stylus, purges the Cloister, and follows a hidden relay into the Gobi."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 14,
+   "title": "The Original Seed, the Triumvirate, and the Final Stitch",
+   "startLine": 32140,
+   "endLine": 33321,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian"
+   ],
+   "around": [
+    "Garak",
+    "Petra",
+    "Yaolan",
+    "Toby"
+   ],
+   "themes": [
+    "Stasis / freeze",
+    "Rescue",
+    "War / battle"
+   ],
+   "summary": "Yunshu wakes the ancient Triumvirate from stasis and stitches the missing continents back into a doubled Earth."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 15,
+   "title": "The Push, the Break, and the Faked Death",
+   "startLine": 33322,
+   "endLine": 36063,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian"
+   ],
+   "around": [
+    "Yaolan",
+    "Garak",
+    "Petra"
+   ],
+   "themes": [
+    "Mind break",
+    "Possessive",
+    "Dominance",
+    "I dominate",
+    "Submission",
+    "Restraint",
+    "Separation",
+    "Coronation",
+    "Praise",
+    "Jealousy"
+   ],
+   "summary": "Yunshu's mental push on Silas inverts into his attempt to cage her and the world, forcing her faked death, exile, and lunar refuge."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 16,
+   "title": "Exile, a Resurrection, the Mother-Loom, and the Recission",
+   "startLine": 36064,
+   "endLine": 41058,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas",
+    "Yaolan"
+   ],
+   "around": [
+    "Rhea",
+    "Leo",
+    "Petra",
+    "Marek",
+    "Sylvie",
+    "Marius",
+    "Garak"
+   ],
+   "themes": [
+    "Separation",
+    "Rescue",
+    "Stasis / freeze",
+    "Jealousy",
+    "Gala",
+    "Wedding / marriage"
+   ],
+   "summary": "From exile Yunshu secretly watches over Yaolan, restores Rhea, consumes the Mother-Loom, and defeats the Recission protocol threatening the world."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 17,
+   "title": "The Memory Wipe, the Academy Replay, and the Separation of Powers",
+   "startLine": 41059,
+   "endLine": 45015,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas"
+   ],
+   "around": [
+    "Yaolan",
+    "Leo",
+    "Garak",
+    "Lyra"
+   ],
+   "themes": [
+    "Gala",
+    "Separation",
+    "Jealousy",
+    "Possessive",
+    "Confession"
+   ],
+   "summary": "Yunshu wipes her own memories to replay student life, discovers feelings for Julian, destroys the Master Stylus, and separates both men's powers from her."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 18,
+   "title": "Restructuring, the Backdoor, and a Second Birth",
+   "startLine": 45016,
+   "endLine": 49037,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas"
+   ],
+   "around": [
+    "Leo",
+    "Chang'e",
+    "Yaolan",
+    "Marek"
+   ],
+   "themes": [
+    "Pregnancy",
+    "Bath",
+    "Possessive",
+    "Submission",
+    "Separation",
+    "Rescue",
+    "Confession"
+   ],
+   "summary": "Consulate restructuring and a cognitive backdoor in the First Architect's workshop culminate in Chang'e's birth and a fragile trinity."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 19,
+   "title": "Escape to the Gobi, Amalfi, and the West Spire Captivity",
+   "startLine": 49038,
+   "endLine": 52800,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas"
+   ],
+   "around": [
+    "Chang'e",
+    "Leo"
+   ],
+   "themes": [
+    "Restraint",
+    "Possessive",
+    "Jealousy",
+    "Separation",
+    "Praise",
+    "Submission",
+    "Dominance",
+    "I'm submissive"
+   ],
+   "summary": "Yunshu flees to the Gobi and Amalfi, is followed by both men, and enters a West Spire captivity of shifting power games before breaking free."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 20,
+   "title": "Polite Indifference, the Marriage, and the Male Pregnancies",
+   "startLine": 52801,
+   "endLine": 57357,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas"
+   ],
+   "around": [
+    "Lyra",
+    "Kaelen",
+    "Yaolan",
+    "Leo",
+    "Chang'e",
+    "Xuanxi",
+    "Aethelred"
+   ],
+   "themes": [
+    "Wedding / marriage",
+    "Pregnancy",
+    "Impregnation",
+    "Dominance",
+    "I dominate",
+    "Mind break",
+    "Restraint",
+    "Praise",
+    "Confession",
+    "Jealousy"
+   ],
+   "summary": "After cycles of polite indifference Yunshu marries both men, then rewrites their triggers and bodies into male pregnancies she must confront."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 21,
+   "title": "Shame-Flight, the Dead Room, a Disguise, and Tabula Rasa",
+   "startLine": 57358,
+   "endLine": 60114,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas"
+   ],
+   "around": [
+    "Leo",
+    "Chen",
+    "Xuanxi",
+    "Aethelred",
+    "Lyra"
+   ],
+   "themes": [
+    "Separation",
+    "Restraint",
+    "Pregnancy",
+    "Lactation",
+    "Confession",
+    "Possessive"
+   ],
+   "summary": "Embarrassed by what she did, Yunshu flees, audits the world in disguise, and formats both husbands into mundane lives under Tabula Rasa."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 22,
+   "title": "Three Years' Peace and the Still-Point Void",
+   "startLine": 60115,
+   "endLine": 60818,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas"
+   ],
+   "around": [
+    "Leo",
+    "Yaolan",
+    "Xuanxi",
+    "Aethelred"
+   ],
+   "themes": [
+    "Stasis / freeze",
+    "Separation",
+    "Reunion",
+    "Rescue"
+   ],
+   "summary": "A hidden backup restores the husbands, and the three are sealed in the Still-Point Void while five hundred years pass above them."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 23,
+   "title": "New Aether, Round Eight, and the Sentinel",
+   "startLine": 60819,
+   "endLine": 64223,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas"
+   ],
+   "around": [
+    "Leo",
+    "Tiberius",
+    "Yaolan",
+    "Thorne",
+    "Ling",
+    "Kaelen"
+   ],
+   "themes": [
+    "Reunion",
+    "Possessive",
+    "Jealousy",
+    "War / battle",
+    "Stasis / freeze",
+    "Confession"
+   ],
+   "summary": "Returning to a changed New Aether, Yunshu infiltrates its Consulate, reunites with both husbands, and faces the Loom-Sentinel."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 24,
+   "title": "The Cloister Blight, the Third Loom, and the Governor Protocol",
+   "startLine": 64224,
+   "endLine": 67217,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas"
+   ],
+   "around": [
+    "Lyra",
+    "Marek",
+    "Yaolan",
+    "Tiberius",
+    "Laurence",
+    "Xuanxi",
+    "Aethelred"
+   ],
+   "themes": [
+    "Rescue",
+    "War / battle",
+    "Stasis / freeze",
+    "Reunion",
+    "Confession"
+   ],
+   "summary": "Yunshu rescues Lyra from the Cloister blight, confronts the Third Loom, and installs a Governor Protocol so the world can run without her."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 25,
+   "title": "The Lingering Night, the Oasis, and the Return Home",
+   "startLine": 67218,
+   "endLine": 67449,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas"
+   ],
+   "around": [
+    "Yaolan",
+    "Xuanxi",
+    "Aethelred",
+    "Chang'e"
+   ],
+   "themes": [
+    "Bath",
+    "Reunion",
+    "Praise"
+   ],
+   "summary": "Yunshu offloads the world's governance, spends a lingering night at the oasis pool with both husbands, and returns to embrace her children."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 26,
+   "title": "The Origin-Well, the Academy Regression, and the Relic",
+   "startLine": 67450,
+   "endLine": 71064,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas",
+    "Yaolan"
+   ],
+   "around": [
+    "Chang'e",
+    "Chen",
+    "Marek",
+    "Lyra"
+   ],
+   "themes": [
+    "Dominance",
+    "Submission",
+    "I dominate",
+    "Jealousy",
+    "Bath",
+    "Exam / graduation",
+    "Possessive"
+   ],
+   "summary": "Yunshu teaches Yaolan the true past, regresses into Academy memories on an Amalfi trip, and becomes obsessed with a cracked-stylus relic."
+  },
+  {
+   "lifetime": "Original Timeline",
+   "arc": 27,
+   "title": "The Houses of Echoes, the Tenth Loom, and the Timeline Swaps",
+   "startLine": 71065,
+   "endLine": 75410,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas"
+   ],
+   "around": [
+    "Lyra",
+    "Yaolan",
+    "Chen",
+    "Zala",
+    "Xuanxi",
+    "Aethelred",
+    "Marek",
+    "Leo",
+    "Chang'e"
+   ],
+   "themes": [
+    "Separation",
+    "Reunion",
+    "Stasis / freeze",
+    "Jealousy",
+    "Possessive",
+    "War / battle"
+   ],
+   "summary": "Yunshu forges the Houses of Echoes, then Tenth Loom timeline swaps strand her husbands in a world where she died as their widowed counterparts arrive."
+  },
+  {
+   "lifetime": "Widowers",
+   "arc": 1,
+   "title": "The Widowers Arrive",
+   "startLine": 75411,
+   "endLine": 76325,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian"
+   ],
+   "around": [
+    "Yaolan"
+   ],
+   "themes": [
+    "Possessive",
+    "Reunion",
+    "Separation"
+   ],
+   "summary": "A dying Loom swaps in older, grief-ruined versions of her husbands from a timeline where she died, while her own husbands wake in that ash world."
+  },
+  {
+   "lifetime": "Widowers",
+   "arc": 2,
+   "title": "Older Hounds at Home",
+   "startLine": 76326,
+   "endLine": 78623,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian",
+    "Grim",
+    "Bishop"
+   ],
+   "around": [
+    "Yaolan",
+    "Lyra",
+    "Chen"
+   ],
+   "themes": [
+    "Possessive",
+    "Jealousy",
+    "Dominance",
+    "Bath",
+    "Massage"
+   ],
+   "summary": "The four husbands settle into an uneasy domestic life as she names the older pair, audits old protocols, and consumes a puppet of the Counter-Architect."
+  },
+  {
+   "lifetime": "Widowers",
+   "arc": 3,
+   "title": "True Command and the Proto-Dragon",
+   "startLine": 78624,
+   "endLine": 79246,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian",
+    "Grim",
+    "Bishop"
+   ],
+   "around": [
+    "Yaolan"
+   ],
+   "themes": [
+    "Dominance",
+    "Submission",
+    "Mind break",
+    "Possessive"
+   ],
+   "summary": "She discreetly uses the True Command to heal the older husbands' trauma, gains dragon forms, faces mother-clones, and refuses ascension."
+  },
+  {
+   "lifetime": "Widowers",
+   "arc": 4,
+   "title": "The Puppet and the River Exile",
+   "startLine": 79247,
+   "endLine": 80869,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian",
+    "Grim",
+    "Bishop"
+   ],
+   "around": [
+    "Yaolan",
+    "Lyra"
+   ],
+   "themes": [
+    "Possessive",
+    "Jealousy",
+    "Dominance",
+    "Submission",
+    "Mind break"
+   ],
+   "summary": "Lowering the loop lets the husbands' perfection curdle toward madness while she torments them through a puppet and a Consulate lockdown ends with an exile in the Ganges."
+  },
+  {
+   "lifetime": "Widowers",
+   "arc": 5,
+   "title": "Multiverse and the First Husband",
+   "startLine": 80870,
+   "endLine": 82951,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian"
+   ],
+   "around": [
+    "Grim",
+    "Bishop",
+    "Lyra"
+   ],
+   "themes": [
+    "Jealousy",
+    "Possessive",
+    "Confession",
+    "Separation",
+    "Reunion"
+   ],
+   "summary": "She browses other timelines, meets a sabbatical version of a husband as the First Husband, and weighs grief, moon madness, and merging selves."
+  },
+  {
+   "lifetime": "Widowers",
+   "arc": 6,
+   "title": "Oasis Competition and Renaming",
+   "startLine": 82952,
+   "endLine": 86172,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian",
+    "Vane",
+    "Aurelius",
+    "Dara",
+    "Anjali"
+   ],
+   "around": [
+    "Grim",
+    "Bishop",
+    "Yaolan",
+    "Lyra",
+    "Xian"
+   ],
+   "themes": [
+    "Festival",
+    "Jealousy",
+    "Possessive",
+    "Confession"
+   ],
+   "summary": "A global art competition at the Loom-Well Oasis brings new allies, a trap in London, new names for the older husbands, and a near-reveal of the House of Echoes secret."
+  },
+  {
+   "lifetime": "Widowers",
+   "arc": 7,
+   "title": "Godhood Debate and Capture",
+   "startLine": 86173,
+   "endLine": 87807,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian",
+    "Vane",
+    "Aurelius"
+   ],
+   "around": [
+    "Yaolan",
+    "Lyra",
+    "Dara"
+   ],
+   "themes": [
+    "Restraint",
+    "Rescue",
+    "Possessive",
+    "Dominance",
+    "Submission"
+   ],
+   "summary": "Debate over godhood turns to panic, capture, and rescue, ending with a twelfth Loom beacon and a proposal to transform all five of them."
+  },
+  {
+   "lifetime": "Widowers",
+   "arc": 8,
+   "title": "Transformed Bodies, Four Heirs",
+   "startLine": 87808,
+   "endLine": 91352,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian",
+    "Vane",
+    "Aurelius"
+   ],
+   "around": [
+    "Yaolan",
+    "Lyra"
+   ],
+   "themes": [
+    "Impregnation",
+    "Pregnancy",
+    "Breeding",
+    "Lactation",
+    "Possessive",
+    "Dominance",
+    "I dominate",
+    "Praise"
+   ],
+   "summary": "Transformed into new bodies, the four husbands each carry and bear an heir, and soul-shard rings bind the enlarged family."
+  },
+  {
+   "lifetime": "Widowers",
+   "arc": 9,
+   "title": "Proposals, New Names, and the Twelfth Loom",
+   "startLine": 91353,
+   "endLine": 95664,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian",
+    "Vane",
+    "Aurelius",
+    "Kaelen",
+    "Cyprian"
+   ],
+   "around": [
+    "Yaolan",
+    "Leo",
+    "Lyra"
+   ],
+   "themes": [
+    "Wedding / marriage",
+    "Confession",
+    "Possessive",
+    "Jealousy",
+    "Festival"
+   ],
+   "summary": "Four separate proposals and a Loom-Well celebration precede new names for the older husbands and a debate over the twelfth Loom's martyr logic."
+  },
+  {
+   "lifetime": "Widowers",
+   "arc": 10,
+   "title": "Binary Sovereign and the Thirteenth Loom",
+   "startLine": 95665,
+   "endLine": 98498,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian",
+    "Kaelen",
+    "Cyprian",
+    "Yaolan",
+    "Leo"
+   ],
+   "around": [
+    "Lyra"
+   ],
+   "themes": [
+    "Possessive",
+    "Dominance",
+    "Submission",
+    "Separation",
+    "Reunion",
+    "Stasis / freeze"
+   ],
+   "summary": "Ruling as a binary Sovereign over a living city, she frees and later re-sutures her husbands, un-forges the rings, wakes a fifth anchor, and counts down to a Day 1 replay."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 1,
+   "title": "Day One, Openly a Prodigy",
+   "startLine": 98499,
+   "endLine": 99404,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas",
+    "Lyra"
+   ],
+   "around": [
+    "Tomas"
+   ],
+   "themes": [
+    "Jealousy",
+    "Possessive"
+   ],
+   "summary": "A memory-wiped restart begins with first meetings, a sabotaged flight baseline aced anyway, classes, combat, tea, and a violet-ribboned box left at the door."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 2,
+   "title": "The Ghost Key and the Fourth Floor",
+   "startLine": 99405,
+   "endLine": 99897,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Aris"
+   ],
+   "around": [
+    "Silas"
+   ],
+   "themes": [
+    "Rescue",
+    "Dominance",
+    "Possessive"
+   ],
+   "summary": "A late-night summons leads through a key-holder's room into a non-existent fourth floor, a confrontation with echoes, and a narrow escape back to the dorms."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 3,
+   "title": "Monolith, Anchor, and Infirmary",
+   "startLine": 99898,
+   "endLine": 100660,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas"
+   ],
+   "around": [
+    "Lyra",
+    "Cyprian",
+    "Kaelen"
+   ],
+   "themes": [
+    "Rescue",
+    "Jealousy",
+    "Possessive"
+   ],
+   "summary": "Club Fest rumours, a synchronized monolith wrap, and a hidden anchor end in the infirmary, where a cover story holds and a feared investigator is announced."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 4,
+   "title": "The Investigation and the Empty Pulse",
+   "startLine": 100661,
+   "endLine": 101887,
+   "main": [
+    "Yunshu",
+    "Kaelen",
+    "Julian",
+    "Silas"
+   ],
+   "around": [
+    "Cyprian"
+   ],
+   "themes": [
+    "Gala",
+    "Jealousy",
+    "Possessive",
+    "Dominance",
+    "Restraint"
+   ],
+   "summary": "To survive the investigator's scrutiny she trains an empty pulse, builds a false core, adopts a frail wheelchair cover, and swaps a blood-key before a medical scan."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 5,
+   "title": "Abduction and the Dud Dreamscape",
+   "startLine": 101888,
+   "endLine": 103950,
+   "main": [
+    "Yunshu",
+    "Kaelen",
+    "Julian",
+    "Silas",
+    "Cyprian"
+   ],
+   "around": [],
+   "themes": [
+    "Rescue",
+    "Restraint",
+    "Possessive",
+    "Dominance",
+    "Submission",
+    "Jealousy",
+    "Wedding / marriage",
+    "Confession"
+   ],
+   "summary": "An abduction and attempted mental reshaping are met with a fabricated dud dreamscape, a rescue, damning ministry files, and an unexpected soul-link proposal."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 6,
+   "title": "The Vault, the Battery, and the PR War",
+   "startLine": 103951,
+   "endLine": 104999,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas",
+    "Kaelen"
+   ],
+   "around": [
+    "Cyprian"
+   ],
+   "themes": [
+    "Rescue",
+    "Wedding / marriage",
+    "Jealousy",
+    "Possessive",
+    "Bath"
+   ],
+   "summary": "Escaping through a window, she finds her uncle used as a living battery, raids a vault, broadcasts a scandal, and lands in an accidental binary engagement."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 7,
+   "title": "Archive, Board of Inquiry, and Keepers",
+   "startLine": 105000,
+   "endLine": 107350,
+   "main": [
+    "Yunshu",
+    "Cyprian",
+    "Julian",
+    "Silas",
+    "Halan"
+   ],
+   "around": [
+    "Kaelen"
+   ],
+   "themes": [
+    "Wedding / marriage",
+    "Confession",
+    "Jealousy",
+    "Possessive",
+    "Praise"
+   ],
+   "summary": "A loyalist is recovered from the desert archive, a board inquiry is turned by leaked records, and a state-husband proposal and secret keeper list follow."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 8,
+   "title": "Court, School Life, and the Hound",
+   "startLine": 107351,
+   "endLine": 109741,
+   "main": [
+    "Yunshu",
+    "Leo",
+    "Grim",
+    "Julian",
+    "Silas"
+   ],
+   "around": [
+    "Kaelen",
+    "Cyprian",
+    "Lyra"
+   ],
+   "themes": [
+    "Jealousy",
+    "Possessive",
+    "Confession",
+    "Praise",
+    "Wedding / marriage",
+    "Exam / graduation"
+   ],
+   "summary": "Ordinary school life resumes around a thawed anchor, a ministry hound's arrival, one-on-ones, a terrace song, a midterm, and a desert hide-and-seek game."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 9,
+   "title": "Rankings, Noble Gala, and the Suitor Circus",
+   "startLine": 109742,
+   "endLine": 112188,
+   "main": [
+    "Yunshu",
+    "Lyra",
+    "Julian",
+    "Silas",
+    "Kaelen",
+    "Cyprian",
+    "Leo"
+   ],
+   "around": [
+    "Alaric"
+   ],
+   "themes": [
+    "Gala",
+    "Jealousy",
+    "Possessive",
+    "Confession",
+    "Wedding / marriage"
+   ],
+   "summary": "A friend's boon and a desert game give way to top rankings, a noble gala, a betrothal hairpin, a mountain of suitor gifts, and filter rounds."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 10,
+   "title": "Disqualifications and the Warden's Friday",
+   "startLine": 112189,
+   "endLine": 113743,
+   "main": [
+    "Yunshu",
+    "Cyprian",
+    "Alaric",
+    "Julian",
+    "Silas",
+    "Kaelen"
+   ],
+   "around": [
+    "Leo",
+    "Tenzin"
+   ],
+   "themes": [
+    "Confession",
+    "Possessive",
+    "Jealousy",
+    "Wedding / marriage",
+    "Dominance",
+    "I dominate"
+   ],
+   "summary": "Hidden listening ends in face-to-face disqualifications and a promising interview, then a Friday date escalates into sovereign severance and its aftermath."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 11,
+   "title": "Bridge, Children, and the Removed Brand",
+   "startLine": 113744,
+   "endLine": 115950,
+   "main": [
+    "Yunshu",
+    "Kaelen",
+    "Alaric",
+    "Tenzin",
+    "Julian",
+    "Silas"
+   ],
+   "around": [
+    "Leo",
+    "Yaolan",
+    "Cyprian"
+   ],
+   "themes": [
+    "Possessive",
+    "Jealousy",
+    "Dominance",
+    "Submission",
+    "I'm submissive",
+    "Confession",
+    "Reunion"
+   ],
+   "summary": "A night check on the infirmary leads to a date, a bridge-builder's four points, an archive of erased things, children reintroduced, and a brand removed."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 12,
+   "title": "First Night and the Morning Diagnostic",
+   "startLine": 115951,
+   "endLine": 118121,
+   "main": [
+    "Yunshu",
+    "Kaelen",
+    "Cyprian"
+   ],
+   "around": [
+    "Julian",
+    "Silas",
+    "Leo"
+   ],
+   "themes": [
+    "First time",
+    "Breeding",
+    "Impregnation",
+    "Possessive",
+    "Dominance",
+    "Submission",
+    "I'm submissive",
+    "Jealousy",
+    "Confession"
+   ],
+   "summary": "After demanding reasons to keep them, she chooses a tender first night, wakes to returning memories, and faces a diagnostic and a fight the next morning."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 13,
+   "title": "Winter Gala and the Mountain Fox",
+   "startLine": 118122,
+   "endLine": 120000,
+   "main": [
+    "Yunshu",
+    "Alaric",
+    "Silas",
+    "Kaelen",
+    "Cyprian",
+    "Julian"
+   ],
+   "around": [
+    "Yaolan",
+    "Ivy"
+   ],
+   "themes": [
+    "Gala",
+    "Jealousy",
+    "Possessive",
+    "Praise",
+    "Confession",
+    "Rescue"
+   ],
+   "summary": "Gala planning survives tailor-assassins and an apostle's appearance, then a mountain trip and scholars-versus-predators game end at a hidden hot spring."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 14,
+   "title": "Hot Spring and the Mountain Heart",
+   "startLine": 120001,
+   "endLine": 120880,
+   "main": [
+    "Yunshu",
+    "Alaric",
+    "Silas",
+    "Julian",
+    "Kaelen",
+    "Cyprian"
+   ],
+   "around": [
+    "Yaolan",
+    "Leo"
+   ],
+   "themes": [
+    "Bath",
+    "Jealousy",
+    "Possessive",
+    "Praise",
+    "Dominance",
+    "I dominate"
+   ],
+   "summary": "A three-tailed mountain spirit grants a mountain heart, the weakest companion is empowered as lord of the tides, and a sub-basement map surfaces."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 15,
+   "title": "Trance-Loom and the Commander's Return",
+   "startLine": 120881,
+   "endLine": 123591,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Silas",
+    "Julian",
+    "Kaelen",
+    "Cyprian",
+    "Alaric"
+   ],
+   "around": [
+    "Leo"
+   ],
+   "themes": [
+    "First time",
+    "Breeding",
+    "Impregnation",
+    "Pregnancy",
+    "Mind break",
+    "Restraint",
+    "Bath",
+    "Possessive",
+    "Dominance",
+    "Submission",
+    "Praise",
+    "Jealousy",
+    "I dominate"
+   ],
+   "summary": "A bathhouse trance-loom episode matures and restores her body before her other self intervenes and puts the hounds on a trial run."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 16,
+   "title": "Cloud Siblings and the Betrothal Hairpin",
+   "startLine": 123592,
+   "endLine": 124393,
+   "main": [
+    "Yunshu",
+    "Yunqi"
+   ],
+   "around": [
+    "Silas",
+    "Julian",
+    "Kaelen",
+    "Cyprian",
+    "Alaric",
+    "Tomas"
+   ],
+   "themes": [
+    "Wedding / marriage",
+    "Jealousy",
+    "Possessive",
+    "Restraint",
+    "I dominate",
+    "Dominance",
+    "Tournament"
+   ],
+   "summary": "Arriving at the institute with her other self sparks twin-lovers rumours, a public betrothal hairpin, a bound-hands duel, and fall gala build-up."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 17,
+   "title": "Maritime Gala and the Lotus Forge",
+   "startLine": 124394,
+   "endLine": 125302,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Alaric"
+   ],
+   "around": [
+    "Silas",
+    "Julian",
+    "Kaelen",
+    "Cyprian"
+   ],
+   "themes": [
+    "Gala",
+    "Wedding / marriage",
+    "Jealousy",
+    "Possessive",
+    "Confession"
+   ],
+   "summary": "A flagship gala seals a southern pact, siphon relics are neutralised, and a reef dive leads to an underwater forge and an old family record."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 18,
+   "title": "Spire Lockdown and the Fall Gala",
+   "startLine": 125303,
+   "endLine": 126489,
+   "main": [
+    "Yunshu",
+    "Cyprian",
+    "Yunqi",
+    "Silas",
+    "Julian",
+    "Kaelen"
+   ],
+   "around": [
+    "Alaric"
+   ],
+   "themes": [
+    "Gala",
+    "Possessive",
+    "Praise",
+    "Dominance",
+    "I dominate",
+    "Submission",
+    "Jealousy",
+    "Bath",
+    "Confession"
+   ],
+   "summary": "A banned warden confesses behind wards and is readmitted, then the fall gala exposes the board's skimmed funds before the student self snaps back."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 19,
+   "title": "Student Night, Betrayal, and the Atoll",
+   "startLine": 126490,
+   "endLine": 128933,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Silas",
+    "Julian",
+    "Kaelen",
+    "Cyprian"
+   ],
+   "around": [
+    "Alaric",
+    "Lyra",
+    "Yaolan"
+   ],
+   "themes": [
+    "Separation",
+    "Confession",
+    "Possessive",
+    "Jealousy",
+    "Dominance",
+    "Submission",
+    "Blindfold",
+    "Wedding / marriage"
+   ],
+   "summary": "The student self's first group night curdles into a sense of betrayal, bans and exile, a reset and re-merge of her other self, and a hidden atoll."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 20,
+   "title": "Harvest, Mimic, and the Outside Audit",
+   "startLine": 128934,
+   "endLine": 129519,
+   "main": [
+    "Yunshu",
+    "Yaolan",
+    "Yunqi"
+   ],
+   "around": [
+    "Silas",
+    "Julian",
+    "Kaelen",
+    "Cyprian",
+    "Alaric"
+   ],
+   "themes": [
+    "Rescue",
+    "War / battle",
+    "Possessive",
+    "Dominance"
+   ],
+   "summary": "Infested loom roots and a mimic wearing her face precede an outside audit fleet being consumed and the earth gaining a core heart-storage."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 21,
+   "title": "Aether-Bloom and Two Roleplays",
+   "startLine": 129520,
+   "endLine": 130522,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas"
+   ],
+   "around": [
+    "Leo",
+    "Yunqi",
+    "Yaolan",
+    "Kaelen",
+    "Cyprian"
+   ],
+   "themes": [
+    "I dominate",
+    "Dominance",
+    "Praise",
+    "Jealousy",
+    "Restraint",
+    "Exam / graduation"
+   ],
+   "summary": "A quiet week and a wish-revealing bloom precede a scholar roleplay and a retraining roleplay that ends with its subject passing out."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 22,
+   "title": "Monk, Fox, and Monastery",
+   "startLine": 130523,
+   "endLine": 133335,
+   "main": [
+    "Yunshu",
+    "Kaelen",
+    "Yunqi"
+   ],
+   "around": [
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Alaric"
+   ],
+   "themes": [
+    "Dominance",
+    "Submission",
+    "I'm submissive",
+    "Possessive",
+    "Praise",
+    "Massage",
+    "Jealousy"
+   ],
+   "summary": "A monastery roleplay casts a fallen prince against a fox-spirit traveller until the shared sync opens accidentally and the other hounds feel it."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 23,
+   "title": "House of Echoes and the Parasite",
+   "startLine": 133336,
+   "endLine": 134626,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Cora",
+    "Maeve",
+    "Lyra"
+   ],
+   "around": [
+    "Cyprian",
+    "Julian",
+    "Kaelen",
+    "Leo",
+    "Silas"
+   ],
+   "themes": [
+    "Bath",
+    "Submission",
+    "I'm submissive",
+    "Possessive",
+    "Praise",
+    "Rescue",
+    "Dominance"
+   ],
+   "summary": "Aftermath and corrections settle into class, an audit of her decentralised network, an arctic ping answered, and a parasite classmate devoured."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 24,
+   "title": "Fallen Angel and the Retirement Party",
+   "startLine": 134627,
+   "endLine": 136107,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Cyprian",
+    "Yunqi"
+   ],
+   "around": [
+    "Julian",
+    "Kaelen",
+    "Alaric",
+    "Leo",
+    "Yaolan"
+   ],
+   "themes": [
+    "Jealousy",
+    "Possessive",
+    "Wedding / marriage",
+    "Confession",
+    "Festival"
+   ],
+   "summary": "A fallen-angel roleplay becomes a reckoning with her self-sacrificial side, followed by an old-guard retirement party and six star-iron rings."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 25,
+   "title": "Save-Point, Massacre-Hum, and Two Sisters",
+   "startLine": 136108,
+   "endLine": 137919,
+   "main": [
+    "Yunshu",
+    "Yunjin",
+    "Yunling",
+    "Yunqi"
+   ],
+   "around": [
+    "Silas",
+    "Julian",
+    "Kaelen",
+    "Cyprian",
+    "Alaric",
+    "Yaolan",
+    "Vance"
+   ],
+   "themes": [
+    "Dominance",
+    "I dominate",
+    "Submission",
+    "Mind break",
+    "Impregnation",
+    "Jealousy",
+    "War / battle"
+   ],
+   "summary": "A faked collapse reaches an infirmary save-point, a massacre-hum follows, tea is taken with another self, and two echoes are named as sisters."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 26,
+   "title": "Triad, Male Form, and the Bedrock Den",
+   "startLine": 137920,
+   "endLine": 142858,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Yunjin",
+    "Yunling",
+    "Silas",
+    "Julian",
+    "Kaelen",
+    "Cyprian"
+   ],
+   "around": [
+    "Alaric",
+    "Leo",
+    "Yaolan"
+   ],
+   "themes": [
+    "Dominance",
+    "I dominate",
+    "Possessive",
+    "Jealousy",
+    "Submission",
+    "I'm submissive",
+    "Mind break",
+    "Restraint",
+    "Impregnation",
+    "Breeding"
+   ],
+   "summary": "A no-fly-zone night joins the triad and council, a male form leads the group, and her other self's possessive turn ends in a bedrock den parley."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 27,
+   "title": "Trial of the False Fox",
+   "startLine": 142859,
+   "endLine": 143800,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Yunjin",
+    "Yunling",
+    "Silas",
+    "Julian",
+    "Kaelen",
+    "Cyprian"
+   ],
+   "around": [
+    "Alaric"
+   ],
+   "themes": [
+    "Restraint",
+    "Possessive",
+    "Dominance",
+    "Submission",
+    "Mind break",
+    "Jealousy"
+   ],
+   "summary": "A bargain for a properly scripted roleplay becomes a defiant trial, a martyrdom surge cracks her core, and a stored-king sentence is secretly bypassed."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 28,
+   "title": "Proxy, Popularity, and the Great Chill",
+   "startLine": 143801,
+   "endLine": 146064,
+   "main": [
+    "Yunshu",
+    "Yunmei",
+    "Yunqi",
+    "Yunjin",
+    "Yunling"
+   ],
+   "around": [
+    "Silas",
+    "Julian",
+    "Kaelen",
+    "Cyprian",
+    "Alaric",
+    "Yaolan",
+    "Marcus"
+   ],
+   "themes": [
+    "Bath",
+    "I dominate",
+    "Dominance",
+    "Submission",
+    "Possessive",
+    "Massage",
+    "Jealousy",
+    "Confession"
+   ],
+   "summary": "Secret work under storage, a sub-level proxy renamed as a sister, and male-form campus popularity build to the great chill and parity laws."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 29,
+   "title": "Parity Purge and the Reveal",
+   "startLine": 146065,
+   "endLine": 146333,
+   "main": [
+    "Yunshu",
+    "Kaelen",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Yunjin",
+    "Yunling",
+    "Yunmei"
+   ],
+   "around": [
+    "Alaric",
+    "Yunqi",
+    "Marcus"
+   ],
+   "themes": [
+    "War / battle",
+    "Dominance",
+    "I dominate",
+    "Possessive",
+    "Jealousy",
+    "Separation"
+   ],
+   "summary": "The purge strips a great house, seizes the institute, force-swaps two men's signatures, reveals the male form's identity, and flares moon madness."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 30,
+   "title": "World-Forge and the Parity Regency",
+   "startLine": 146334,
+   "endLine": 146522,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Kaelen",
+    "Julian",
+    "Cyprian",
+    "Alaric"
+   ],
+   "around": [
+    "Yunjin",
+    "Yunling",
+    "Yunmei",
+    "Silas"
+   ],
+   "themes": [
+    "Coronation",
+    "Dominance",
+    "I dominate",
+    "Possessive",
+    "Restraint",
+    "Confession"
+   ],
+   "summary": "A world-forge unmakes gendered architecture, soul-oaths and parity collars bind the faculty, a counter-coup is crushed, and grace is restored through women."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 31,
+   "title": "Southern Loom and the Independence Patch",
+   "startLine": 146523,
+   "endLine": 146655,
+   "main": [
+    "Yunshu",
+    "Alaric",
+    "Julian",
+    "Silas",
+    "Kaelen",
+    "Cyprian",
+    "Yunqi"
+   ],
+   "around": [
+    "Yaolan",
+    "Leo"
+   ],
+   "themes": [
+    "Festival",
+    "Exam / graduation",
+    "Confession",
+    "Jealousy",
+    "Possessive"
+   ],
+   "summary": "A southern maritime loom and independence patch are celebrated at a tides festival and summit as the second year ends and vacation planning begins."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 32,
+   "title": "Brainstorming Tea and the Cute Stray",
+   "startLine": 146656,
+   "endLine": 147574,
+   "main": [
+    "Yunshu",
+    "Silas"
+   ],
+   "around": [
+    "Julian",
+    "Kaelen",
+    "Cyprian",
+    "Alaric",
+    "Yunqi",
+    "Yaolan"
+   ],
+   "themes": [
+    "Bath",
+    "Possessive",
+    "Praise"
+   ],
+   "summary": "Children are folded to separate vacations, fail-safe rules are set over tea, and a same-world cute-stray domestic roleplay is launched and corrected."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 33,
+   "title": "Stray, Mall Chase, and the Dead Room",
+   "startLine": 147575,
+   "endLine": 148494,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Alaric",
+    "Julian"
+   ],
+   "around": [
+    "Kaelen",
+    "Cyprian",
+    "Yunqi"
+   ],
+   "themes": [
+    "Rescue",
+    "Separation",
+    "Confession",
+    "Possessive",
+    "Jealousy"
+   ],
+   "summary": "Intruders break the stray scenario into a mall chase, a ghost key, and a dead room memory orb that restores everything and forces a post-mortem."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 34,
+   "title": "Parish Roleplay and the Severance",
+   "startLine": 148495,
+   "endLine": 149676,
+   "main": [
+    "Yunshu",
+    "Cyprian",
+    "Silas",
+    "Julian",
+    "Kaelen",
+    "Alaric",
+    "Leo",
+    "Yunqi"
+   ],
+   "around": [],
+   "themes": [
+    "Dominance",
+    "Submission",
+    "I'm submissive",
+    "Restraint",
+    "Separation",
+    "Confession",
+    "Possessive"
+   ],
+   "summary": "A priest-and-nun roleplay and its cruelty lead to a placid confrontation, severance of three bonds, reabsorption of her other self, and a smaller council."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 35,
+   "title": "Tribulation Decree and the Memory Wipe",
+   "startLine": 149677,
+   "endLine": 150144,
+   "main": [
+    "Yunshu",
+    "Kaelen",
+    "Leo",
+    "Alaric",
+    "Silas",
+    "Julian",
+    "Cyprian"
+   ],
+   "around": [
+    "Yunqi",
+    "Yaolan"
+   ],
+   "themes": [
+    "Separation",
+    "Confession",
+    "Wedding / marriage",
+    "Reunion"
+   ],
+   "summary": "A seven-hundred-year tribulation law is decreed with consent, a synchronized wheel is set, and memories are wiped back to student selves."
+  },
+  {
+   "lifetime": "Replay Timeline",
+   "arc": 36,
+   "title": "A Mortal Lifetime and the Death Date",
+   "startLine": 150145,
+   "endLine": 150776,
+   "main": [
+    "Yunshu",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Leo"
+   ],
+   "around": [
+    "Yaolan",
+    "Yunqi"
+   ],
+   "themes": [
+    "Exam / graduation",
+    "Wedding / marriage",
+    "Confession",
+    "Separation",
+    "Jealousy",
+    "Festival"
+   ],
+   "summary": "A final mortal lifetime runs through graduation, a fellowship, a great wedding, decades of aging, an eternity promise, deaths, and a grand reset."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 1,
+   "title": "Arrival of the Imperial Preceptor and the Five Births",
+   "startLine": 150777,
+   "endLine": 151073,
+   "main": [
+    "Yunshu"
+   ],
+   "around": [
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen",
+    "Alaric"
+   ],
+   "themes": [
+    "Separation"
+   ],
+   "summary": "Yunshu reincarnates as the Guoshi of Sui, visits her six reborn disciples as infants, decrees they will come to her Tower at age five, and secretly purges leyline siphons while they grow."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 2,
+   "title": "The Tower at Five: First Lessons and the Siphon",
+   "startLine": 151074,
+   "endLine": 151570,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen",
+    "Alaric"
+   ],
+   "around": [],
+   "themes": [
+    "Praise",
+    "Exam / graduation"
+   ],
+   "summary": "The six five-year-olds climb to the Star-Observation Tower, begin their first lessons and mana-sync training, and help expose a siphon scout and further mimics hiding at court."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 3,
+   "title": "The Eunuch-Mimic and the Court Purge",
+   "startLine": 151571,
+   "endLine": 151840,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen",
+    "Alaric"
+   ],
+   "around": [],
+   "themes": [
+    "Praise",
+    "Dominance"
+   ],
+   "summary": "Yunshu makes a grand entrance at court with her disciples, exposes and destroys the eunuch-mimic and two more infiltrators, then rewards the boys with a night-market outing."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 4,
+   "title": "The Northern Garrison and the Rift",
+   "startLine": 151841,
+   "endLine": 152201,
+   "main": [
+    "Yunshu",
+    "Kaelen"
+   ],
+   "around": [
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric"
+   ],
+   "themes": [
+    "Stasis / freeze",
+    "Rescue",
+    "Separation"
+   ],
+   "summary": "Answering a crisis at a general's estate, Yunshu takes the boys north to a garrison frozen in grey stasis and consumes the rift that paused its soldiers."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 5,
+   "title": "The Southern Waterways and the Mimic Factory",
+   "startLine": 152202,
+   "endLine": 152585,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen",
+    "Alaric"
+   ],
+   "around": [],
+   "themes": [
+    "Bath",
+    "Rescue"
+   ],
+   "summary": "After a hot-spring respite, the party travels to Jiangnan, unmasks a corrupt governor's cult, and descends into a hidden factory to rescue hundreds of stolen children."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 6,
+   "title": "The Black Dragon Fleet and the Cinnabar Heart",
+   "startLine": 152586,
+   "endLine": 153059,
+   "main": [
+    "Yunshu",
+    "Shen"
+   ],
+   "around": [
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen",
+    "Alaric"
+   ],
+   "themes": [
+    "Festival",
+    "Restraint",
+    "Separation"
+   ],
+   "summary": "Following Jiangnan's celebration, Yunshu lets an imperial fleet chain and deliver her to the capital, where she confronts the Emperor's alchemical plot and claims an Origin-Seed."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 7,
+   "title": "Court Life, the Hollow Mountain, and the Western Desert",
+   "startLine": 153060,
+   "endLine": 153775,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen",
+    "Alaric"
+   ],
+   "around": [],
+   "themes": [
+    "Gala",
+    "Separation"
+   ],
+   "summary": "Yunshu settles the boys into court life with talismans and lessons, then slips away alone to consume a hollow mountain and a mirrored white spire in the western desert."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 8,
+   "title": "The Settlement, the Coast, and the Tethers",
+   "startLine": 153776,
+   "endLine": 154910,
+   "main": [
+    "Yunshu",
+    "Alaric",
+    "Hanyu",
+    "Mei"
+   ],
+   "around": [
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen"
+   ],
+   "themes": [
+    "Possessive",
+    "Rescue"
+   ],
+   "summary": "Yunshu founds a refugee settlement at her mountain's foot, breaks a siphon trap on the southern coast, weaves protective tethers for the boys, and trains them through a year of Tower life."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 9,
+   "title": "The Throne Room, the Hairpin, and the Hidden Temple",
+   "startLine": 154911,
+   "endLine": 155648,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen",
+    "Alaric"
+   ],
+   "around": [
+    "Mei",
+    "Ivy"
+   ],
+   "themes": [
+    "Coronation",
+    "Gala",
+    "Possessive",
+    "Jealousy"
+   ],
+   "summary": "At a throne-room naming ceremony Yunshu purifies the boys' crowns, foils a betrothal scheme and a parasitic fragment, and raids a hidden sect temple while the boys guard a mysterious shell."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 10,
+   "title": "Spies, a Brother's Visit, and the Cultural Exchanges",
+   "startLine": 155649,
+   "endLine": 156510,
+   "main": [
+    "Yunshu",
+    "Chen",
+    "Liang"
+   ],
+   "around": [
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen",
+    "Alaric"
+   ],
+   "themes": [
+    "Jealousy",
+    "Wedding / marriage",
+    "Possessive"
+   ],
+   "summary": "The boys rout sect spies, Yunshu's brother arrives with suitor portraits under the guise of cultural exchanges, and the household turns the courtship visits into farce."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 11,
+   "title": "Seven Years, a Seventh Member, and the Rescued Children",
+   "startLine": 156511,
+   "endLine": 157159,
+   "main": [
+    "Yunshu",
+    "Mei",
+    "Lian"
+   ],
+   "around": [
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen",
+    "Alaric",
+    "Ren",
+    "Wen",
+    "Liang"
+   ],
+   "themes": [
+    "Rescue",
+    "Stasis / freeze",
+    "Jealousy"
+   ],
+   "summary": "Yunshu fetches a time-stopping refugee girl as her seventh disciple, rescues six drained child nodes from a collector, and raises the children as the disciples grow from seven to ten."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 12,
+   "title": "The Empress, the Thirteenth Loom, and the High Meadow",
+   "startLine": 157160,
+   "endLine": 158144,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen",
+    "Alaric"
+   ],
+   "around": [
+    "Mei",
+    "Lian",
+    "Wen"
+   ],
+   "themes": [
+    "Gala",
+    "Jealousy",
+    "Separation"
+   ],
+   "summary": "Escorted to the capital at age ten, the disciples face the Empress's mirror-vessels and a welcome banquet, then return home to a loom crisis, a spirit-fox, and a meadow picnic."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 13,
+   "title": "The Heirs' Return, a Suitor, and the Silver Glen",
+   "startLine": 158145,
+   "endLine": 159284,
+   "main": [
+    "Yunshu",
+    "Wei Yan"
+   ],
+   "around": [
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen",
+    "Alaric",
+    "Chen"
+   ],
+   "themes": [
+    "Jealousy",
+    "Possessive",
+    "Wedding / marriage",
+    "Separation"
+   ],
+   "summary": "The boys return to their families as heirs while Yunshu courts a western lord as a distraction, repairs the timeline in the Silver Glen, and leaves for seven years so her disciples can earn their own tribulation."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 14,
+   "title": "The Sovereign Wing: Betrothal, Hot Springs, and the Collar",
+   "startLine": 159285,
+   "endLine": 160782,
+   "main": [
+    "Yunshu",
+    "Wei Yan",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen",
+    "Alaric"
+   ],
+   "around": [],
+   "themes": [
+    "Reunion",
+    "Jealousy",
+    "Possessive",
+    "Bath",
+    "Restraint",
+    "Confession",
+    "I'm submissive"
+   ],
+   "summary": "Returning after seven years to grown disciples, Yunshu is courted by all seven men, deflects them through a hot-springs trip, and is finally collared and kept in a domestic prison when she tries to leave."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 15,
+   "title": "Death, the Fox Year, and the Rift",
+   "startLine": 160783,
+   "endLine": 161714,
+   "main": [
+    "Yunshu",
+    "Wei Yan"
+   ],
+   "around": [
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen",
+    "Alaric"
+   ],
+   "themes": [
+    "Separation",
+    "Festival",
+    "War / battle",
+    "Reunion"
+   ],
+   "summary": "Yunshu sacrifices her mortal vessel to break the collar, watches her disciples reform the empire during a year as a fox spirit, defeats a void official, and is finally persuaded to return to them."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 16,
+   "title": "The North: the Mirror-General, the Oak Grove, and the Cold Architect",
+   "startLine": 161715,
+   "endLine": 163056,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen",
+    "Alaric"
+   ],
+   "around": [
+    "Leo",
+    "Yaolan"
+   ],
+   "themes": [
+    "War / battle",
+    "Bath",
+    "Pregnancy",
+    "Lactation",
+    "Milking",
+    "Mind break",
+    "Possessive"
+   ],
+   "summary": "Travelling north in fox form, Yunshu consumes a mirror-general, endures a season of overwhelming instinct with her disciples, and escapes through a rift opened by a colder version of herself."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 17,
+   "title": "The Commander's March, the Iron Pass Rave-War, and the Star-Sect",
+   "startLine": 163057,
+   "endLine": 166773,
+   "main": [
+    "Yunshu",
+    "Silas"
+   ],
+   "around": [
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Kaelen",
+    "Alaric",
+    "Mei",
+    "Lian",
+    "Chen",
+    "Jianyu",
+    "Xiao Ran",
+    "Wen"
+   ],
+   "themes": [
+    "I dominate",
+    "War / battle",
+    "Bath",
+    "Restraint",
+    "Separation"
+   ],
+   "summary": "After a pocket-dimension debrief with her colder self, Yunshu takes a commanding form, marches her disciples through bandits and a rave-war at the Iron Pass, and rebuilds her sect before departing west."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 18,
+   "title": "The Western Workshops and Eighty Years of Penance",
+   "startLine": 166774,
+   "endLine": 167382,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen",
+    "Alaric"
+   ],
+   "around": [
+    "Jianyu",
+    "Xiao Ran",
+    "Leo",
+    "Yaolan"
+   ],
+   "themes": [
+    "Separation",
+    "Possessive",
+    "Confession",
+    "Reunion"
+   ],
+   "summary": "Courted in the western workshops while her disciples grovel from afar, Yunshu withdraws to a void palace, imposes eighty years of penance, and reconciles with them only after restoring their modern memories."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 19,
+   "title": "The West Spire Reunion and the Hangzhou Teahouse",
+   "startLine": 167383,
+   "endLine": 168737,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Cyprian",
+    "Leo",
+    "Yaolan"
+   ],
+   "around": [
+    "Silas",
+    "Kaelen",
+    "Alaric",
+    "Yunqi",
+    "Xiao Ran"
+   ],
+   "themes": [
+    "Reunion",
+    "Confession",
+    "Wedding / marriage",
+    "Separation"
+   ],
+   "summary": "Snapping home to a recreated West Spire, the seven revisit their modern marriage and childhood memories, weather a sensory-system collapse, and split between a teahouse vigil and a planned roleplay."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 20,
+   "title": "The Cathedral of the Silver Bloom",
+   "startLine": 168738,
+   "endLine": 170713,
+   "main": [
+    "Yunshu",
+    "Cyprian",
+    "Silas"
+   ],
+   "around": [
+    "Julian",
+    "Alaric",
+    "Kaelen",
+    "Yunqi",
+    "Wei Yan"
+   ],
+   "themes": [
+    "Confession",
+    "Possessive",
+    "Restraint",
+    "Separation",
+    "I dominate"
+   ],
+   "summary": "In an amnesiac high-fantasy roleplay, Yunshu flees a cathedral order's possessive pillars, finds shelter with an imperial envoy, and publicly humiliates her pursuers at the palace gates."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 21,
+   "title": "The High Court, a Western Architect, and the Cell",
+   "startLine": 170714,
+   "endLine": 172581,
+   "main": [
+    "Yunshu",
+    "Julian",
+    "Silas",
+    "Alaric",
+    "Jianyu"
+   ],
+   "around": [
+    "Cyprian",
+    "Wei Yan",
+    "Leo"
+   ],
+   "themes": [
+    "Gala",
+    "Bath",
+    "Restraint",
+    "Praise",
+    "I dominate"
+   ],
+   "summary": "Yunshu reconciles with three of the pillars, tries the fourth before the High Court, negotiates with a western architect over dangerous suturing technology, and ends the simulation on a high note."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 22,
+   "title": "The Amnesiac Audit and the Fallowmoor Simulation",
+   "startLine": 172582,
+   "endLine": 175226,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen",
+    "Alaric"
+   ],
+   "around": [
+    "Leo",
+    "Lian"
+   ],
+   "themes": [
+    "Festival",
+    "Gala",
+    "War / battle",
+    "Rescue",
+    "Exam / graduation",
+    "Possessive"
+   ],
+   "summary": "After auditing the last simulation, the seven enter Fallowmoor with Yunshu amnesiac, where festival, ball, militia tunnels, and shrine trials forge them into a single Hand before the world thins."
+  },
+  {
+   "lifetime": "Guoshi era",
+   "arc": 23,
+   "title": "The West Spire Aftermath: Confession, Library, and the Silk-Reach Workshop",
+   "startLine": 175227,
+   "endLine": 178080,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Kaelen",
+    "Alaric"
+   ],
+   "around": [
+    "Leo",
+    "Yaolan",
+    "Jianyu",
+    "Wei Yan"
+   ],
+   "themes": [
+    "Confession",
+    "Bath",
+    "Praise",
+    "Reunion",
+    "Jealousy"
+   ],
+   "summary": "Back in their true selves, Yunshu confesses what the Hand structure means to her, settles a workshop crisis in the Silk-Reach, and rests with her consorts before the next reincarnation."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 1,
+   "title": "Collection of the Six Stars",
+   "startLine": 178081,
+   "endLine": 181691,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen"
+   ],
+   "around": [
+    "Tie",
+    "Zhao",
+    "Meifeng"
+   ],
+   "themes": [
+    "Rescue"
+   ],
+   "summary": "Amnesiac Elder Yunshu rescues and collects the six dragon-rooted boys named as calamity stars, breaks a trafficking ring, and hides their true roots from the Council through the Mirror trial."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 2,
+   "title": "Training on the Azure Peak",
+   "startLine": 181692,
+   "endLine": 183109,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [
+    "Tie",
+    "Zhao",
+    "Meifeng",
+    "Mei"
+   ],
+   "themes": [
+    "Exam / graduation"
+   ],
+   "summary": "Formally accepted as direct disciples, the six begin their primal paths and harmonic weave, break through together, receive their disciple names and sentient blades, and learn to hide their strength."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 3,
+   "title": "The Autumn Gathering",
+   "startLine": 183110,
+   "endLine": 184167,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [
+    "Tie",
+    "Zhao",
+    "Meifeng"
+   ],
+   "themes": [
+    "Tournament",
+    "Festival"
+   ],
+   "summary": "At the Grand Cloud Arena the six win through the rounds in clumsy disguise, face each other in the semifinals, and are named joint champions after a final exhibition."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 4,
+   "title": "Golden Aftermath and the Nurtured-Root Initiative",
+   "startLine": 184168,
+   "endLine": 184861,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [
+    "Tie",
+    "Xinghe",
+    "Lihua"
+   ],
+   "themes": [
+    "Confession"
+   ],
+   "summary": "In the Gathering's aftermath Yunshu answers the stargazer's question with the full truth, amends the six stars' fate, and backs a new initiative to nurture overlooked roots."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 5,
+   "title": "Union Investigation, Winter Campaign and Convocation",
+   "startLine": 184862,
+   "endLine": 185569,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [
+    "Lihua",
+    "Yan",
+    "Zhen"
+   ],
+   "themes": [
+    "Rescue",
+    "War / battle"
+   ],
+   "summary": "The family investigates the Union's child-trafficking machine, rescues a targeted child, fights the winter campaign, and wins a conviction at the Assembly before Yunshu's seclusion."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 6,
+   "title": "Quiet Years, Second Gathering and the Withdrawal",
+   "startLine": 185570,
+   "endLine": 186482,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [
+    "Xinghe",
+    "Yi"
+   ],
+   "themes": [
+    "Reunion",
+    "Tournament",
+    "Separation"
+   ],
+   "summary": "After nine quiet years of seclusion Yunshu reunites with the grown six, they contest a second Autumn Gathering, and testimony on the Withdrawal leads to a cold-ledger plan using the calamity prophecy."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 7,
+   "title": "Nullification, Hell Realm, Rim and Return",
+   "startLine": 186483,
+   "endLine": 187653,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [
+    "Xinghe",
+    "Yi",
+    "Ju"
+   ],
+   "themes": [
+    "War / battle",
+    "Separation",
+    "Rescue"
+   ],
+   "summary": "Yunshu binds the diviners, rewrites the corridor with seed bodies, triggers the Nullification, endures decades in the hell realm, ascends at the rim, and returns amnesiac to be found by the six gods."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 8,
+   "title": "Siphon, Withdrawal and Return to the Peak",
+   "startLine": 187654,
+   "endLine": 188385,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [],
+   "themes": [
+    "Reunion",
+    "Possessive",
+    "Confession",
+    "Rescue"
+   ],
+   "summary": "The six persuade the amnesiac wanderer into an accord with no cages, the seventeen-year truth and waking Seeds surface, and Yunshu consumes the Withdrawal before resuming her place as their doting master."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 9,
+   "title": "Fluff Era, Family Suitors and the Fox Cave",
+   "startLine": 188386,
+   "endLine": 191204,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [
+    "Yulang"
+   ],
+   "themes": [
+    "Festival",
+    "Bath",
+    "Jealousy",
+    "Possessive",
+    "Praise"
+   ],
+   "summary": "A long soft era of celebration, a family suitor plot, an eighty-year cave vigil and a giant-fox sentence gives way to quiet years grooming four successors."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 10,
+   "title": "Year 81 Dinner and the Metronome",
+   "startLine": 191205,
+   "endLine": 194254,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [
+    "Leo"
+   ],
+   "themes": [
+    "Confession",
+    "Possessive",
+    "Jealousy",
+    "Praise",
+    "Dominance",
+    "Submission",
+    "I'm submissive"
+   ],
+   "summary": "The sentence ends and the six take Yunshu to the Year 81 dinner as a woman rather than a goddess, and the Metronome's arrival raises a return she chooses to postpone."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 11,
+   "title": "Six Small Boys Through the Rift",
+   "startLine": 194255,
+   "endLine": 194680,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [
+    "Leo"
+   ],
+   "themes": [
+    "Rescue",
+    "Separation"
+   ],
+   "summary": "Six small boys tumble through a rift onto the honey-cake pagoda, are doted on for a day of gifts, and are promised a memory wipe before being sent home."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 12,
+   "title": "The Blackened Swap and the Pretending",
+   "startLine": 194681,
+   "endLine": 195995,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [],
+   "themes": [
+    "Possessive",
+    "Jealousy",
+    "Dominance",
+    "Bath",
+    "Separation"
+   ],
+   "summary": "The failed send-off weave has swapped in blackened adult versions of the six, whose profiles are worked out while they pretend to be the soft six through tea, sparring and springs."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 13,
+   "title": "Reveal of Twelve Men and the Merge Plan",
+   "startLine": 195996,
+   "endLine": 196843,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [],
+   "themes": [
+    "Reunion",
+    "Confession",
+    "Jealousy",
+    "Possessive"
+   ],
+   "summary": "A different-rift attempt and the northern node expose the swap, Yunshu pulls the soft six through to face their blackened counterparts, and a vessel-link merge plan is agreed over a shared dream."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 14,
+   "title": "Ruin Timeline Restoration",
+   "startLine": 196844,
+   "endLine": 197099,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [],
+   "themes": [
+    "Rescue",
+    "Reunion",
+    "Separation"
+   ],
+   "summary": "Through karmic reincarnation via the blackened conduits Yunshu restores the ruin timeline, terraforms the crater into a valley, receives a karmic gift, and sleeps a century at the peak."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 15,
+   "title": "Victory Tour and the Starlight Child",
+   "startLine": 197100,
+   "endLine": 198150,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [
+    "Xingyin"
+   ],
+   "themes": [
+    "Bath",
+    "Praise",
+    "Possessive",
+    "Jealousy",
+    "I dominate",
+    "Dominance"
+   ],
+   "summary": "After a bath and seven-day sleep Yunshu tours the restored valley incognito, drafts protective law, names the first valley-born child, and leads a wolf-form chase back to the nest."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 16,
+   "title": "Hell-Realm Swap and the Temporal Knot",
+   "startLine": 198151,
+   "endLine": 198483,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [],
+   "themes": [
+    "Reunion",
+    "Separation",
+    "Confession"
+   ],
+   "summary": "The hell-realm six arrive through a gate opened far in their future, each asks one question, and a double memory wipe leaves only seeds of trust, explaining the failed send-off."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 17,
+   "title": "Barnacle Week, Memory Loss and Solo Governance",
+   "startLine": 198484,
+   "endLine": 199178,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [
+    "Renshui",
+    "Beishi",
+    "Hebian"
+   ],
+   "themes": [
+    "Possessive",
+    "Praise",
+    "Separation",
+    "Massage"
+   ],
+   "summary": "Yunshu clings to the six for eight days while healing and tuning each of them, then wakes with no memory of them and governs remotely through forged jade constructs."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 18,
+   "title": "Invisible Hand, Hunt and Fold",
+   "startLine": 199179,
+   "endLine": 199882,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [],
+   "themes": [
+    "Possessive",
+    "Jealousy",
+    "Separation",
+    "Rescue"
+   ],
+   "summary": "The six track the amnesiac sovereign through her construct governance, an accidental optimization partition is exposed and shatters, and grief gives way to a 5 AM breakfast."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 19,
+   "title": "Hot Springs, Breakfast and the Limpet",
+   "startLine": 199883,
+   "endLine": 199973,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [],
+   "themes": [
+    "Bath",
+    "Possessive",
+    "Praise",
+    "Dominance",
+    "Submission",
+    "I'm submissive",
+    "I dominate"
+   ],
+   "summary": "Hot springs and a returning memory drip lead into super-limpet governance, with Yunshu clinging to the six while still trying to work."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 20,
+   "title": "Week-Long Glue and the Popsicle Harvest",
+   "startLine": 199974,
+   "endLine": 201674,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [],
+   "themes": [
+    "Possessive",
+    "Dominance",
+    "Submission",
+    "I dominate",
+    "I'm submissive",
+    "Praise",
+    "Bath",
+    "Mind break"
+   ],
+   "summary": "The week of glue thaws the magistrate first, then each consort in turn at the hot springs, until the void sync restores Yunshu's full memory."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 21,
+   "title": "The Hunt, Collective Sentencing and the Rules",
+   "startLine": 201675,
+   "endLine": 203271,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [],
+   "themes": [
+    "Restraint",
+    "Possessive",
+    "Dominance",
+    "Submission",
+    "I'm submissive",
+    "Mind break",
+    "Praise"
+   ],
+   "summary": "A warded hunt ends in capture, a sanctum sentencing and collective union, and the first sixteen Rules with a sealing and collar and morning ritual."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 22,
+   "title": "Living Hearth and the Escape",
+   "startLine": 203272,
+   "endLine": 205289,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [
+    "Meifeng"
+   ],
+   "themes": [
+    "Restraint",
+    "Dominance",
+    "Submission",
+    "I'm submissive",
+    "Mind break",
+    "Separation",
+    "Rescue"
+   ],
+   "summary": "Further Rules make Yunshu the living hearth of the peak until malicious compliance and an escape through distant refuges re-tether the Sect-Heart to the leyline."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 23,
+   "title": "Sun-Queen, Spire Audit and Transmigration Planning",
+   "startLine": 205290,
+   "endLine": 206331,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [
+    "Leo",
+    "Meifeng",
+    "Zahir"
+   ],
+   "themes": [
+    "Separation",
+    "Reunion",
+    "Confession",
+    "Wedding / marriage",
+    "Possessive"
+   ],
+   "summary": "Sheltered by the Sun-Queen, Yunshu hears an audit of the interregnum, sweeps the global Cleft, consumes a void-box, and plans transmigration into failing story worlds."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 24,
+   "title": "Cold Palace Transmigration",
+   "startLine": 206332,
+   "endLine": 208137,
+   "main": [
+    "Yunshu"
+   ],
+   "around": [
+    "Leo",
+    "Meili",
+    "Mo",
+    "Feng",
+    "Wei",
+    "Lin",
+    "Yan"
+   ],
+   "themes": [
+    "Rescue",
+    "I dominate",
+    "Dominance",
+    "Coronation",
+    "Separation"
+   ],
+   "summary": "Memory-wiped into a framed consort's dungeon, Yunshu exposes the framing, annexes the salt mines, captures the hidden master, and reaches the silent-empress ending before rejecting the next genre menu."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 25,
+   "title": "The Spirit-Chef's Hearth",
+   "startLine": 208138,
+   "endLine": 217000,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen"
+   ],
+   "around": [
+    "Leo",
+    "Lin",
+    "Zhao",
+    "Han",
+    "Mo",
+    "Mina",
+    "Feng"
+   ],
+   "themes": [
+    "Wedding / marriage",
+    "Restraint",
+    "Stasis / freeze",
+    "Reunion",
+    "Confession",
+    "Possessive",
+    "Festival"
+   ],
+   "summary": "Amnesiac in a spirit-chef simulation, Yunshu adopts six animal strays, builds a hearth tower through banquets and a cook-off, weds, breaks a gilded-cage stasis, and spends five years reading."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 26,
+   "title": "Trope-Hunting: Cold Palace and Beta World",
+   "startLine": 217001,
+   "endLine": 222782,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [
+    "Leo",
+    "Lan",
+    "Chen",
+    "Iron",
+    "Lin"
+   ],
+   "themes": [
+    "Rescue",
+    "I dominate",
+    "Dominance",
+    "Submission",
+    "Restraint",
+    "Possessive",
+    "Confession"
+   ],
+   "summary": "Trope-hunting through dying worlds, Yunshu ends a four-thousand-loop cold palace by consuming its parasitic heaven, then frees a scentless beta and appoints him her immortal advisor."
+  },
+  {
+   "lifetime": "Cang Lan",
+   "arc": 27,
+   "title": "Sector 12, the Wheel and the Design Session",
+   "startLine": 222783,
+   "endLine": 224968,
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Julian",
+    "Cyprian",
+    "Silas",
+    "Alaric",
+    "Kaelen",
+    "Changhuo",
+    "Chenguang",
+    "Hanbing",
+    "Moying",
+    "Bihe",
+    "Xukong"
+   ],
+   "around": [
+    "Lin",
+    "Mei",
+    "Yaolan",
+    "Yunjin",
+    "Yunling",
+    "Yunmei",
+    "Leo"
+   ],
+   "themes": [
+    "Confession",
+    "Reunion",
+    "Separation",
+    "Gala"
+   ],
+   "summary": "Back at the Spire, Yunshu settles her advisor's loose ends and family, installs mental blocks, briefs the soul quartet, and designs a shared reincarnation into a western high-fantasy world of five kingdoms."
+  },
+  {
+   "arc": 1,
+   "around": [
+    "Silas",
+    "Cyprian",
+    "Julian",
+    "Alaric"
+   ],
+   "endLine": 227967,
+   "lifetime": "Aetheris",
+   "main": [
+    "Yunshu",
+    "Yunqi",
+    "Kaelen",
+    "Leo"
+   ],
+   "startLine": 224969,
+   "summary": "Before reincarnation, the five kingdoms, magic system, and seven-stars prophecy of the new world are designed, the consorts learn of the plan and set a one-household condition for the cycle after, and the group says its farewells before entering the wheel without memories.",
+   "themes": [
+    "Possessive",
+    "Confession",
+    "Separation"
+   ],
+   "title": "Designing a World to Be Reborn In"
+  },
+  {
+   "arc": 2,
+   "around": [
+    "Hadrian",
+    "Cora"
+   ],
+   "endLine": 230054,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Trevin"
+   ],
+   "startLine": 227968,
+   "summary": "Reborn as twins in a noble house, the children hide their wind and lightning gifts from the authorities who would claim them, weather a storm and a confrontation with their father, and prepare in secret to test into the academy instead.",
+   "themes": [
+    "Exam / graduation"
+   ],
+   "title": "A Hidden Childhood, a Twin Bond"
+  },
+  {
+   "arc": 3,
+   "around": [
+    "Lucian",
+    "Titus",
+    "Faye"
+   ],
+   "endLine": 231363,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Silas",
+    "Julian",
+    "Cyprian"
+   ],
+   "startLine": 230055,
+   "summary": "The twins pass the academy intake while concealing their true strength, meet the shadow-gifted boy and their first rivals and teachers, and are sent by the Chancellor to rescue the dawn and frost twins from a mana siphon.",
+   "themes": [
+    "Rescue",
+    "Exam / graduation",
+    "Possessive"
+   ],
+   "title": "Academy Intake and the First Rescue"
+  },
+  {
+   "arc": 4,
+   "around": [
+    "Titus",
+    "Lucian"
+   ],
+   "endLine": 232424,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Alaric",
+    "Kaelen"
+   ],
+   "startLine": 231364,
+   "summary": "The rescued twins are settled under cover stories, contact is made with the void star, the tide star is freed from captivity in the south, and all seven children return to the academy with forged identities and rules for hiding in plain sight.",
+   "themes": [
+    "Rescue",
+    "Reunion",
+    "Possessive"
+   ],
+   "title": "Gathering the Seven Stars"
+  },
+  {
+   "arc": 5,
+   "around": [
+    "Faye",
+    "Lucian"
+   ],
+   "endLine": 235305,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Alaric",
+    "Kaelen"
+   ],
+   "startLine": 232425,
+   "summary": "The seven settle into classes and dormitory life while avoiding a watchful classmate, grow into an affectionate pack, and begin secret paired practice of their real powers in a sub-level chamber alongside quiet sabotage of the Chancellor's project.",
+   "themes": [
+    "Possessive"
+   ],
+   "title": "Hiding in Plain Sight, Practicing in Secret"
+  },
+  {
+   "arc": 6,
+   "around": [
+    "Titus"
+   ],
+   "endLine": 237825,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Alaric",
+    "Kaelen",
+    "Hadrian",
+    "Cora"
+   ],
+   "startLine": 235306,
+   "summary": "A winter festival break takes all seven children home to the mountain manor, where the parents welcome the boys, a ward anomaly raises alarms, and the children reveal the Chancellor's illegal machine and their own identities to seal a family pact.",
+   "themes": [
+    "Festival",
+    "Confession",
+    "Possessive"
+   ],
+   "title": "The Winter Homecoming and the Truth Told"
+  },
+  {
+   "arc": 7,
+   "around": [
+    "Hadrian",
+    "Cora",
+    "Titus",
+    "Tomas"
+   ],
+   "endLine": 239024,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Alaric",
+    "Kaelen"
+   ],
+   "startLine": 237826,
+   "summary": "The children enjoy the village festival and unrestricted practice in the gorge, report back to the Chancellor under their cover stories, and pass the following weeks of fortification, politics, and sabotage on the way to the mid-year practicum.",
+   "themes": [
+    "Festival",
+    "Possessive"
+   ],
+   "title": "Festival Days and the Gorge"
+  },
+  {
+   "arc": 8,
+   "around": [
+    "Cora"
+   ],
+   "endLine": 240422,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Alaric",
+    "Kaelen",
+    "Hadrian",
+    "Titus"
+   ],
+   "startLine": 239025,
+   "summary": "At the practicum the children discreetly expose the Chancellor to the inquisitors and are shielded by the family, after which a montage carries them from ages eight to twelve as their bonds, abilities, and political dangers all deepen.",
+   "themes": [
+    "War / battle",
+    "Rescue",
+    "Exam / graduation",
+    "Possessive"
+   ],
+   "title": "The Practicum Trap and Four Years On"
+  },
+  {
+   "arc": 9,
+   "around": [
+    "Trevin",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Alaric",
+    "Kaelen",
+    "Hadrian"
+   ],
+   "endLine": 241399,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Matthias",
+    "Cora"
+   ],
+   "startLine": 240423,
+   "summary": "Courting season opens with the first high-house suitor's visit, which she enjoys while the boys react with unspoken jealousy, closing her end of their shared tether and forcing apologies and a courting strategy with her mother.",
+   "themes": [
+    "Jealousy",
+    "Possessive"
+   ],
+   "title": "The First Suitor"
+  },
+  {
+   "arc": 10,
+   "around": [
+    "Cora",
+    "Hadrian"
+   ],
+   "endLine": 243372,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Alaric",
+    "Kaelen"
+   ],
+   "startLine": 241400,
+   "summary": "Pressed about her father's suspicions, the boys confess years of concealed feelings, and the group works through the shock together before her parents are told and a legal text on multi-person household bonds enters their planning.",
+   "themes": [
+    "Confession",
+    "Jealousy",
+    "Possessive",
+    "Wedding / marriage"
+   ],
+   "title": "What the Tether Was Hiding"
+  },
+  {
+   "arc": 11,
+   "around": [
+    "Silas",
+    "Julian",
+    "Alaric",
+    "Trevin",
+    "Hadrian",
+    "Cora",
+    "Cassian",
+    "Matthias"
+   ],
+   "endLine": 244877,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Kaelen",
+    "Cyprian"
+   ],
+   "startLine": 243373,
+   "summary": "A gradual montage through ages twelve to fourteen covers suitors entertained as cover, court filings researched in secret, a suitor's departure, and the group adjusting as everyone grows and their arrangement must stay discreet.",
+   "themes": [
+    "Wedding / marriage",
+    "Jealousy",
+    "Possessive"
+   ],
+   "title": "Suitors, Court Filings, and Growing Up"
+  },
+  {
+   "arc": 12,
+   "around": [
+    "Rosalind",
+    "Verena",
+    "Theris",
+    "Hadrian"
+   ],
+   "endLine": 245862,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Alaric",
+    "Kaelen"
+   ],
+   "startLine": 244878,
+   "summary": "Academy girls begin noticing the boys, prompting jealousy that matures into gender solidarity as she builds a women's network and petitions for girls' scholarship access despite the personal risk.",
+   "themes": [
+    "Jealousy",
+    "Possessive"
+   ],
+   "title": "The Women's Network"
+  },
+  {
+   "arc": 13,
+   "around": [
+    "Silas",
+    "Cyprian",
+    "Kaelen",
+    "Julian",
+    "Trevin",
+    "Rosalind",
+    "Oksana",
+    "Vendt"
+   ],
+   "endLine": 247100,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Verena",
+    "Theris"
+   ],
+   "startLine": 245863,
+   "summary": "As the boys' protectiveness turns watchful, she begins veiling her thoughts from the tether, accelerates the women's work, and plans a public stage reveal before an anticipated attempt to contain her.",
+   "themes": [
+    "Possessive",
+    "Separation"
+   ],
+   "title": "The Wall and the Contingency"
+  },
+  {
+   "arc": 14,
+   "around": [
+    "Cora",
+    "Hadrian",
+    "Trevin",
+    "Kaelen"
+   ],
+   "endLine": 249119,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Verena",
+    "Theris",
+    "Rosalind",
+    "Vendt",
+    "Oksana"
+   ],
+   "startLine": 247101,
+   "summary": "She reveals her identity and full strength to the twelve women of the network, and together they script a continent-wide broadcast while she counts down the final days, prepares her appearance, and spends a last quiet day before the gala.",
+   "themes": [
+    "Gala",
+    "Confession",
+    "Possessive",
+    "Separation"
+   ],
+   "title": "Six Weeks to the Stage"
+  },
+  {
+   "arc": 15,
+   "around": [
+    "Cora",
+    "Hadrian",
+    "Rosalind"
+   ],
+   "endLine": 250902,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Alaric",
+    "Kaelen"
+   ],
+   "startLine": 249120,
+   "summary": "At the gala she publicly reveals her power and speaks for the women of the continent, then confronts the boys over their surveillance and containment plans and sets terms for six years apart before they meet again as adults.",
+   "themes": [
+    "Gala",
+    "Confession",
+    "Separation",
+    "Possessive"
+   ],
+   "title": "The Gala Reveal and Six Years Apart"
+  },
+  {
+   "arc": 16,
+   "around": [
+    "Trevin",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Alaric",
+    "Kaelen"
+   ],
+   "endLine": 252702,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Hadrian",
+    "Cora"
+   ],
+   "startLine": 250903,
+   "summary": "Back at the manor she briefs her mother privately, builds layered return-to-sender defenses with her father, and impulsively teaches the boys how each might one day match her dominion over an element, then reckons with the fear that gift creates.",
+   "themes": [
+    "Possessive",
+    "Separation"
+   ],
+   "title": "Return-to-Sender Wards and Dangerous Lessons"
+  },
+  {
+   "arc": 17,
+   "around": [
+    "Hadrian",
+    "Cora"
+   ],
+   "endLine": 254353,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Trevin",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Alaric",
+    "Kaelen"
+   ],
+   "startLine": 252703,
+   "summary": "In the childhood practice canyon she spars against all six boys at once, wagers the separation terms on whether they can land a touch, and demands a real explanation of what their containment plan was meant to become.",
+   "themes": [
+    "War / battle",
+    "Possessive"
+   ],
+   "title": "The Canyon Sparring Rounds"
+  },
+  {
+   "arc": 18,
+   "around": [
+    "Trevin",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Alaric",
+    "Kaelen"
+   ],
+   "endLine": 256659,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Cora",
+    "Hadrian"
+   ],
+   "startLine": 254354,
+   "summary": "She sets absolute bottom-line rules and extracts promises, briefs her mother on the network, watches the wards repel the authorities, and oversees a household transition in which the boys are untethered and prepared to leave.",
+   "themes": [
+    "Separation",
+    "Possessive",
+    "Confession"
+   ],
+   "title": "Rules, Guilt, and the Household Transition"
+  },
+  {
+   "arc": 19,
+   "around": [
+    "Trevin",
+    "Silas",
+    "Julian",
+    "Cyprian",
+    "Alaric",
+    "Kaelen"
+   ],
+   "endLine": 258601,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Hadrian",
+    "Cora"
+   ],
+   "startLine": 256660,
+   "summary": "At sixteen, as the boys begin leaving the house, she sweeps the property for hidden resonances, builds loud and subtle wards she can carry, and trains in dissolving into air, speed, and absolute dominion through a forty-day assessment.",
+   "themes": [
+    "Separation",
+    "Possessive"
+   ],
+   "title": "Sixteen: Departures and Dissolving"
+  },
+  {
+   "arc": 20,
+   "around": [
+    "Hadrian",
+    "Cora",
+    "Verena",
+    "Oksana",
+    "Kaelen"
+   ],
+   "endLine": 260117,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Theris",
+    "Vendt"
+   ],
+   "startLine": 258602,
+   "summary": "Checking on the women's network cells, she discovers a coffin-sized crystal tied to stolen magical roots, warns the network, and debates drastic countermeasures and whether the void star's help is worth the risk.",
+   "themes": [
+    "Rescue",
+    "Separation"
+   ],
+   "title": "The Crystal and the Network Cells"
+  },
+  {
+   "arc": 21,
+   "around": [
+    "Cora",
+    "Verena"
+   ],
+   "endLine": 261947,
+   "lifetime": "Aetheris",
+   "main": [
+    "Ysbail",
+    "Kaelen",
+    "Theris",
+    "Vendt",
+    "Hadrian"
+   ],
+   "startLine": 260118,
+   "summary": "With days left before the crystal becomes critical, she seeks expert advice on what a void mage could do to it, weighs her fear of approaching him after the separation, and plans the approach with her father as the file ends mid-preparation.",
+   "themes": [
+    "Rescue",
+    "Possessive",
+    "Separation"
+   ],
+   "title": "Whether to Ask the Void"
+  }
+ ]
+}

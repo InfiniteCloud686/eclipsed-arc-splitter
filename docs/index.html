@@ -117,9 +117,10 @@
 "use strict";
 const STOP=new Set(("the and for with that this from were was are had has have her she him his they them their then than into over under after before when where which while about would could should there here what been being your just like eyes hand hands voice look looks looked says said turn turns turned take takes took feel feels felt still back even upon every first one two three something anything nothing really actually almost already against through around between without within toward towards himself herself themselves another other others same such only also very much more most many well now once again ever never always").split(" "));
 const KNOWN=[[1,"Original Timeline"],[75411,"Widowers"],[98499,"Replay Timeline"],[150777,"Guoshi era"],[178081,"Cang Lan"],[224969,"Aetheris"]];
-let doc=null, arcs=[], tree=[], sceneIndex=null;
+let doc=null, arcs=[], tree=[], sceneIndex=null, arcIndex=null;
 
 const $=id=>document.getElementById(id);
+const wordCount=t=>(t.match(/\S+/g)||[]).length;
 $("drop").onclick=()=>$("file").click();
 $("drop").ondragover=e=>{e.preventDefault();$("drop").classList.add("over")};
 $("drop").ondragleave=()=>$("drop").classList.remove("over");
@@ -198,7 +199,7 @@ function setDoc(name,text,note){
   $("statusCard").hidden=false;
   $("status").textContent=name+"\nPermanent transcript: "+
     lines.length.toLocaleString()+" lines, "+text.length.toLocaleString()+
-    " chars."+(note?"\n"+note:"")+"\nReady.";
+    " chars, "+wordCount(text).toLocaleString()+" words."+(note?"\n"+note:"")+"\nReady.";
   $("run").disabled=false;
 }
 async function load(f){
@@ -244,6 +245,57 @@ function cleanSceneIndex(data){
   if(!clean.length)throw new Error("no valid entries (need startLine/endLine)");
   return clean;
 }
+function cleanArcIndex(data){
+  if(!data||!Array.isArray(data.lifetimes)||!Array.isArray(data.arcs))
+    throw new Error("expected {lifetimes, arcs}");
+  const lifetimes=data.lifetimes.filter(x=>x&&x.name&&Number.isFinite(+x.startLine)&&Number.isFinite(+x.endLine)&&+x.endLine>=+x.startLine)
+    .map(x=>({name:String(x.name),startLine:+x.startLine,endLine:+x.endLine,summary:x.summary?String(x.summary):""}));
+  const arcs=data.arcs.filter(x=>x&&x.lifetime&&Number.isFinite(+x.startLine)&&Number.isFinite(+x.endLine)&&+x.endLine>=+x.startLine)
+    .map(x=>({lifetime:String(x.lifetime),arc:+x.arc||0,title:String(x.title||"Untitled arc"),
+      startLine:+x.startLine,endLine:+x.endLine,
+      main:Array.isArray(x.main)?x.main.map(String):[],
+      around:Array.isArray(x.around)?x.around.map(String):[],
+      themes:Array.isArray(x.themes)?x.themes.map(String):[],
+      summary:x.summary?String(x.summary):""}))
+    .sort((a,b)=>a.startLine-b.startLine);
+  if(!lifetimes.length||!arcs.length)throw new Error("no valid lifetimes/arcs");
+  return {lifetimes,arcs};
+}
+// Build the lifetime/arc tree from manual labels, slicing the loaded
+// transcript by line range. Lines appended past the labeled coverage
+// become one unlabeled continuation arc so nothing is hidden.
+function labeledTree(lines,currentOnly){
+  let lts=arcIndex.lifetimes.filter(lt=>lt.startLine<=lines.length);
+  if(currentOnly&&lts.length)lts=[lts[lts.length-1]];
+  const tree=lts.map(lt=>{
+    const end=Math.min(lt.endLine,lines.length);
+    const ltArcs=arcIndex.arcs.filter(a=>a.lifetime===lt.name&&a.startLine<=lines.length)
+      .map(a=>{
+        const s=a.startLine,e=Math.min(a.endLine,lines.length);
+        const body=lines.slice(s-1,e).join("\n");
+        return {n:a.arc,start:s,end:e,chars:body.length,body,title:a.title,
+          lifetime:lt.name,main:a.main,around:a.around,themes:a.themes,
+          summary:a.summary,labeled:true,names:a.main.join(", "),
+          keywords:a.themes.join(" "),signals:"manually labeled",score:null,
+          opens:(body.split("\n").find(l=>l.trim())||"").trim().slice(0,140)};
+      });
+    return {name:lt.name,start:lt.startLine,end,summary:lt.summary,labeled:true,
+      chars:ltArcs.reduce((x,a)=>x+a.chars,0),arcs:ltArcs};
+  }).filter(lt=>lt.arcs.length);
+  if(tree.length){
+    const last=tree[tree.length-1],lastArc=last.arcs[last.arcs.length-1];
+    if(lastArc&&lastArc.end<lines.length&&(!currentOnly||true)){
+      const s=lastArc.end+1,body=lines.slice(s-1).join("\n");
+      last.arcs.push({n:lastArc.n+1,start:s,end:lines.length,chars:body.length,body,
+        title:"Unlabeled continuation",lifetime:last.name,main:[],around:[],themes:[],
+        summary:"Appended transcript past the manually labeled coverage; not yet labeled.",
+        labeled:false,names:"",keywords:"",signals:"unlabeled tail",score:null,
+        opens:(body.split("\n").find(l=>l.trim())||"").trim().slice(0,140)});
+      last.end=lines.length;last.chars+=body.length;
+    }
+  }
+  return tree;
+}
 async function restorePermanent(){
   // Permanent scene index shipped with the site (manual import overrides).
   try{
@@ -256,6 +308,20 @@ async function restorePermanent(){
         " labeled scene(s). Find scenes will use the index instead of keyword scoring.";
     }
   }catch(e){/* no shipped index (e.g. standalone file): keyword mode */}
+  try{
+    const r=await fetch("arc-index.json",{cache:"no-cache"});
+    if(r.ok){
+      arcIndex=cleanArcIndex(await r.json());
+      $("statusCard").hidden=false;
+      const prev=$("indexStatus").textContent;
+      $("indexStatus").textContent=(prev?prev+"\n":"")+
+        "Permanent arc index loaded: "+arcIndex.arcs.length+
+        " manually labeled arc(s) across "+arcIndex.lifetimes.length+
+        " lifetime(s). Split will use the labeled lifetimes and arcs.";
+      $("indexStatus").style.whiteSpace="pre-wrap";
+      renderFilters();
+    }
+  }catch(e){/* no shipped arc index: automatic segmentation */}
   try{
     const stored=await idbGet();
     if(stored&&stored.text)setDoc(stored.name||"Permanent transcript",stored.text,
@@ -441,6 +507,25 @@ const yieldUI=()=>new Promise(r=>setTimeout(r,0));
 $("run").onclick=async()=>{aborted=false;$("abort").hidden=false;$("run").disabled=true;window._presentCache=null;_castCache.clear();_themeCache.clear();window._sceneCache=null;
   if(!doc)return;
   const t0=performance.now();
+  if(arcIndex){
+    await yieldUI();
+    if(aborted){$("status").textContent="Split aborted.";$("abort").hidden=true;$("run").disabled=false;return;}
+    tree=labeledTree(doc.lines,$("startMode").value==="current");
+    arcs=tree.flatMap(lt=>lt.arcs);
+    arcs.forEach((a,i)=>a.id=i);
+    const curLt=tree[tree.length-1],curArc=arcs[arcs.length-1];
+    $("status").textContent=
+      "Manually labeled: "+tree.length+" lifetime(s), "+arcs.length+" arc(s): "+
+      tree.map(lt=>lt.name+" ("+lt.arcs.length+" arcs)").join(", ")+"\n"+
+      "Split in "+((performance.now()-t0)/1000).toFixed(1)+"s.\n"+
+      "Current lifetime: "+curLt.name+" (from line "+curLt.start.toLocaleString()+")\n"+
+      "Current arc inside it: arc "+curArc.n+", lines "+curArc.start.toLocaleString()+
+      "-"+curArc.end.toLocaleString()+".";
+    $("tools").hidden=false;$("abort").hidden=true;$("run").disabled=false;
+    renderFilters();
+    render(tree);
+    return;
+  }
   let lts=lifetimes(doc.lines);
   if($("startMode").value==="current")lts=[lts[lts.length-1]];
   tree=[];
@@ -486,8 +571,16 @@ function arcKey(a){return a.lifetime+"|"+a.n;}
 function passesFilter(lt,a){
   if(filterLifetimes.size&&!filterLifetimes.has(lt.name))return false;
   if(filterArcs.size&&!filterArcs.has(arcKey(a)))return false;
-  if(filterCharacters.size&&![...filterCharacters].every(n=>a.body.includes(n)))return false;
-  if(filterThemes.size&&!themeMatch(a.body))return false;
+  if(filterCharacters.size){
+    if(a.labeled){if(![...filterCharacters].every(n=>a.main.includes(n)))return false;}
+    else if(![...filterCharacters].every(n=>a.body.includes(n)))return false;
+  }
+  if(filterThemes.size){
+    if(a.labeled){if(![...filterThemes].every(t=>
+      a.themes.some(x=>x.toLowerCase()===t.toLowerCase())||
+      (!THEMES[t]&&a.body.toLowerCase().includes(t.toLowerCase()))))return false;}
+    else if(!themeMatch(a.body))return false;
+  }
   return true;
 }
 function renderFilters(){
@@ -498,7 +591,7 @@ function renderFilters(){
   h+=[["explicit","Explicit / smut"],["smutty","Teasing / possessive"],["tension","Tension"]].map(([t,label])=>'<label style="display:block;font-size:15px;color:var(--ink);margin:4px 0;cursor:pointer"><input type="checkbox" '+(filterSceneTypes.has(t)?"checked":"")+' onchange="toggleSceneType(\''+t+'\')"> '+label+'</label>').join("");
   h+='<button style="margin:8px 0 14px;width:100%" onclick="findScenes()">Find scenes</button></details>';
   h+='<div class="meta" style="margin-bottom:6px">Filter by lifetime (click to include, click again or ✕ to remove):</div>';
-  h+=(tree.length?tree.map(lt=>lt.name):["Original Timeline","Widowers","Replay Timeline","Guoshi era","Cang Lan","Aetheris"]).map(name=>chip(name,"toggleLifetimeFilter('"+name.replace(/'/g,"\\'")+"')",filterLifetimes.has(name))).join("");
+  h+=(tree.length?tree.map(lt=>lt.name):arcIndex?arcIndex.lifetimes.map(lt=>lt.name):["Original Timeline","Widowers","Replay Timeline","Guoshi era","Cang Lan","Aetheris"]).map(name=>chip(name,"toggleLifetimeFilter('"+name.replace(/'/g,"\\'")+"')",filterLifetimes.has(name))).join("");
   if(filterArcs.size){
     h+='<div class="meta" style="margin:8px 0 6px">Arc tags:</div>';
     h+=[...filterArcs].map(k=>{const [lt,n]=k.split("|");return chip(lt+" · Arc "+n,"toggleArcFilter('"+k.replace(/'/g,"\\'")+"')",true);}).join("");
@@ -506,7 +599,8 @@ function renderFilters(){
 
   const CAST=["Yunshu","Yunqi","Hanbing","Xukong","Chenguang","Moying","Bihe","Changhuo","Grim","Bishop","Ysbail","Kaelen","Julian","Silas","Trevin","Cyprian","Alaric","Hadrian","Cora","Verena","Caelum","Vivi","Vivienne","Isolde","Lucian","Elowen","Selene","Helios","Morrigan","Darius","Raiden","Aria","Mistral","Mercer","Roy","Theris","Sorenne"];
   let present=CAST;
-  if(arcs.length){if(!window._presentCache)window._presentCache=CAST.filter(n=>arcs.some(a=>a.body.includes(n)));present=window._presentCache;}
+  if(arcs.length){if(!window._presentCache)window._presentCache=CAST.filter(n=>arcs.some(a=>a.labeled?(a.main.includes(n)||a.around.includes(n)):a.body.includes(n)));present=window._presentCache;}
+  else if(arcIndex){const labeled=new Set(arcIndex.arcs.flatMap(a=>[...a.main,...a.around]));present=CAST.filter(n=>labeled.has(n));}
   if(present.length){
     h+='<details style="margin-top:10px"><summary style="cursor:pointer">Themes / keywords'+(filterThemes.size?" ("+filterThemes.size+" selected)":"")+'</summary>';
     h+='<div class="meta" style="margin:6px 0">All selected themes must appear.</div>';
@@ -555,6 +649,11 @@ function castIn(body){if(_castCache.has(body))return _castCache.get(body);
          around:counts.filter(x=>x[1]<Math.max(2,top*0.35)).map(x=>x[0])};}
   _castCache.set(body,result);return result;
 }
+function labeledCastHtml(a){
+  return '<div class="meta">main: '+esc(a.main.join(", ")||"—")+
+    (a.around.length?"<br>around: "+esc(a.around.join(", ")):"")+"</div>"+
+    (a.themes.length?'<div class="meta">themes: '+esc(a.themes.join(", "))+"</div>":"");
+}
 function castHtml(body){
   const c=castIn(body);if(!c.main.length&&!c.around.length)return"";
   return '<div class="meta">main: '+esc(c.main.join(", ")||"—")+(c.around.length?"<br>around: "+esc(c.around.join(", ")):"")+"</div>";
@@ -563,11 +662,13 @@ function castHtml(body){
 function render(list){
   $("results").innerHTML=list.filter(lt=>!filterLifetimes.size||filterLifetimes.has(lt.name)).map(lt=>
     '<div class="card"><h2 style="margin:0 0 4px;font-weight:normal">'+esc(lt.name)+'</h2>'+
-    '<div class="meta">lines '+lt.start.toLocaleString()+"-"+lt.end.toLocaleString()+" · "+lt.chars.toLocaleString()+" chars · "+lt.arcs.length+' arc(s)</div><div class="btns"><button onclick="downloadLifetime('+tree.indexOf(lt)+')">Download whole lifetime</button></div></div>'+
+    '<div class="meta">lines '+lt.start.toLocaleString()+"-"+lt.end.toLocaleString()+" · "+lt.chars.toLocaleString()+" chars · "+lt.arcs.length+' arc(s)</div>'+
+    (lt.summary?'<div style="margin:6px 0">'+esc(lt.summary)+'</div>':"")+'<div class="btns"><button onclick="downloadLifetime('+tree.indexOf(lt)+')">Download whole lifetime</button></div></div>'+
     lt.arcs.filter(a=>passesFilter(lt,a)).map(a=>
     '<div class="arc"><h3 onclick="openArc('+a.id+')" title="Click to read this arc">'+esc(lt.name)+" · Arc "+a.n+": "+esc(a.title)+'</h3>'+
-    '<div class="meta">lines '+a.start.toLocaleString()+"-"+a.end.toLocaleString()+" · "+a.chars.toLocaleString()+" chars · "+esc(a.signals)+(a.score?" · score "+a.score:"")+"</div>"+
-    castHtml(a.body)+
+    '<div class="meta">lines '+a.start.toLocaleString()+"-"+a.end.toLocaleString()+" · "+a.chars.toLocaleString()+" chars · "+(a.words??(a.words=wordCount(a.body))).toLocaleString()+" words · "+esc(a.signals)+(a.score?" · score "+a.score:"")+"</div>"+
+    (a.summary?'<div style="margin:6px 0">'+esc(a.summary)+"</div>":"")+
+    (a.labeled?labeledCastHtml(a):castHtml(a.body))+
     '<div class="open" onclick="openArc('+a.id+')" title="Click to read this arc">opens: '+esc(a.opens)+"</div>"+
     '<div class="btns"><button onclick="openArc('+a.id+')">Read arc</button>'+
     '<button onclick="downloadArc('+a.id+')">Download arc</button>'+
@@ -758,7 +859,7 @@ function scenePasses(sc){
   if(filterArcs.size&&!filterArcs.has(sc.lifetime+"|"+sc.arc))return false;
   if(sc.indexed){
     if(filterCharacters.size&&![...filterCharacters].every(n=>sc.main.includes(n)))return false;
-    if(filterThemes.size&&![...filterThemes].every(t=>sc.themes.some(x=>x.toLowerCase()===t.toLowerCase())||sc.body.toLowerCase().includes(t.toLowerCase())))return false;
+    if(filterThemes.size&&![...filterThemes].every(t=>sc.themes.some(x=>x.toLowerCase()===t.toLowerCase())||(!THEMES[t]&&sc.body.toLowerCase().includes(t.toLowerCase()))))return false;
     if(filterSceneTypes.size&&![...filterSceneTypes].some(t=>sc.types.includes(t)))return false;
     return true;
   }
@@ -769,7 +870,7 @@ function scenePasses(sc){
 }
 function renderScenes(){
   const indexed=scenes.length&&scenes[0].indexed;
-  if(indexed)scenes.sort((x,y)=>x.lifetime.localeCompare(y.lifetime)||x.arc-y.arc||x.start-y.start);
+  if(indexed)scenes.sort((x,y)=>x.start-y.start);
   else scenes.sort((x,y)=>y.density-x.density);
   const totalFound=scenes.length;
   scenes=scenes.slice(0,300);
@@ -782,11 +883,11 @@ function renderScenes(){
       const signals=[...sc.explicitHits,...sc.smuttyHits,...sc.tensionHits].slice(0,8).join(", ");
       return '<div class="arc"><h3>'+esc(sc.lifetime)+" · Arc "+sc.arc+": "+esc(sc.title)+'</h3>'+
       (sc.indexed
-        ? '<div class="meta">lines '+sc.start.toLocaleString()+"-"+sc.end.toLocaleString()+" · "+sc.body.length.toLocaleString()+" chars · "+esc(sc.types.join(", ")||"unlabeled")+"</div>"+
+        ? '<div class="meta">lines '+sc.start.toLocaleString()+"-"+sc.end.toLocaleString()+" · "+sc.body.length.toLocaleString()+" chars · "+(sc.words??(sc.words=wordCount(sc.body))).toLocaleString()+" words · "+esc(sc.types.join(", ")||"unlabeled")+"</div>"+
           (sc.themes.length?'<div class="meta">themes: '+esc(sc.themes.join(", "))+"</div>":"")+
           '<div class="meta">main: '+esc(sc.main.join(", ")||"—")+(sc.around.length?"<br>around: "+esc(sc.around.join(", ")):"")+"</div>"+
           (sc.note?'<div class="meta">'+esc(sc.note)+"</div>":"")
-        : '<div class="meta">around line '+sc.start.toLocaleString()+" · "+sc.body.length.toLocaleString()+" chars · density "+sc.density+" · "+cats+"</div>"+
+        : '<div class="meta">around line '+sc.start.toLocaleString()+" · "+sc.body.length.toLocaleString()+" chars · "+(sc.words??(sc.words=wordCount(sc.body))).toLocaleString()+" words · density "+sc.density+" · "+cats+"</div>"+
           '<div class="meta">signals: '+esc(signals)+'</div>'+castHtml(sc.body))+
       '<div class="open">opens: '+esc((sc.body.split("\n").find(l=>l.trim())||"").trim().slice(0,160))+'</div>'+
       '<div class="btns"><button onclick="downloadScene('+i+')">Download scene</button>'+
